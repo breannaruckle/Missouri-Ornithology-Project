@@ -149,12 +149,6 @@ nav a:hover {
    BIRD INDEX / GRID / CARDS
    ========================== */
 
-#birdContainer {
-    max-height: 500px;
-    overflow-y: auto;
-    padding-right: 8px;
-}
-
 .bird-grid {
     display: grid;
     grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
@@ -171,7 +165,9 @@ nav a:hover {
 .bird-card img {
     width: 100%;
     height: 150px;
-    object-fit: cover;
+    object-fit: contain;
+    object-position: center;
+    background: #e8eee3;
     border-radius: 8px;
 }
 
@@ -220,16 +216,15 @@ nav a:hover {
    MODAL
    ========================== */
 .modal {
-    display: none;  /* 🔥 KEEP THIS */
+    --modal-inset: clamp(8px, 2vw, 24px);
+    display: none;
     position: fixed;
     inset: 0;
-
+    padding: var(--modal-inset);
     background: rgba(20, 20, 20, 0.55);
     backdrop-filter: blur(14px);
     -webkit-backdrop-filter: blur(14px);
-
     z-index: 9999;
-
     justify-content: center;
     align-items: center;
 }
@@ -239,20 +234,33 @@ nav a:hover {
 }
 
 .modal-content {
-  position: relative;
+    width: min(100%, 1100px);
+    max-height: calc(100vh - var(--modal-inset) - var(--modal-inset));
+    max-height: calc(100dvh - var(--modal-inset) - var(--modal-inset));
+    display: flex;
+    flex-direction: column;
+    background: rgba(255, 255, 255, 0.96);
+    border-radius: 16px;
+    overflow: hidden;
+}
 
-  background: rgba(255, 255, 255, 0.9); /* 🔥 more solid so layout stays stable */
-  
-  width: 90%;
-  max-width: 1100px;
+/* Keep the close control outside the scrollable profile body. */
+.modal-toolbar {
+    display: flex;
+    flex: 0 0 auto;
+    justify-content: flex-end;
+    padding: 4px 8px 0;
+}
 
-  padding: 40px;
-  border-radius: 16px;
-
-  display: flex;
-  gap: 40px;
-
-  align-items: flex-start;
+.modal-scroll {
+    min-height: 0;
+    overflow-y: auto;
+    overscroll-behavior: contain;
+    display: grid;
+    grid-template-columns: minmax(0, 320px) minmax(0, 1fr);
+    gap: clamp(12px, 3vw, 40px);
+    align-items: start;
+    padding: 0 clamp(12px, 3vw, 40px) clamp(16px, 3vw, 40px);
 }
 
 .modal-sections {
@@ -274,36 +282,34 @@ nav a:hover {
 }
 
 #closeModal {
-  position: absolute;
-
-  top: 15px;
-  right: 20px;   /* 🔥 pushes it to top-right corner */
-
-  font-size: 24px;
-  font-weight: bold;
-
-  cursor: pointer;
-  color: #333;
-
-  z-index: 10;   /* 🔥 keeps it above everything */
+    min-width: 44px;
+    min-height: 44px;
+    border: 0;
+    background: transparent;
+    color: #333;
+    font: bold 26px/1 sans-serif;
+    cursor: pointer;
 }
 
 /* ==========================
    MODAL CONTENT
    ========================== */
 .modal-left img {
-    width: 320px;
-    height: 220px;
-    object-fit: cover;
+    display: block;
+    width: 100%;
+    max-width: 320px;
+    aspect-ratio: 16 / 11;
+    object-fit: contain;
+    object-position: center;
+    background: #e8eee3;
     border-radius: 12px;
 }
 
 .modal-right {
-  flex: 1;
-  margin: 0;
-  display: flex;
-  flex-direction: column;
-
+    min-width: 0;
+    overflow-wrap: anywhere;
+    display: flex;
+    flex-direction: column;
 }
 
 .modal-right h2 {
@@ -330,27 +336,24 @@ nav a:hover {
     margin-bottom: 20px;
 }
 
-.info-grid {
+.modal-scroll > .info-grid {
+  grid-column: 1 / -1;
   display: grid;
-  grid-template-columns: repeat(5, 1fr); /* 🔥 equal columns */
-  gap: 18px;
-  margin-top: 30px;
-
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  gap: clamp(4px, 1.2vw, 18px);
 }
 
 .info-box {
-  height: 120px;           /* 🔥 same height for all */
-  padding: 15px;
-
+  min-width: 0;
+  min-height: 110px;
+  padding: 15px 8px;
   border-radius: 12px;
   text-align: center;
-
   display: flex;
   flex-direction: column;
-  justify-content: center; /* 🔥 vertical center */
   align-items: center;
-
   gap: 6px;
+  overflow-wrap: anywhere;
 }
 
 .info-box .label {
@@ -364,11 +367,85 @@ nav a:hover {
   line-height: 1.4;
 }
 
+@media (max-width: 640px) {
+  .info-box {
+    min-height: 95px;
+    padding: 10px 2px;
+    border-radius: 8px;
+  }
+
+  .info-box .label {
+    font-family: 'Saira Condensed', Arial, sans-serif;
+    font-size: clamp(11px, 3.4vw, 16px);
+    line-height: 1.15;
+  }
+
+  .info-box p:last-child {
+    font-size: clamp(11px, 2.9vw, 14px);
+  }
+}
+
 /* COLORS */
 .blue { background: #4a7c96; }
 .green { background: #3c7a5a; }
 .yellow { background: #f2b705; }
 .orange { background: #f28c28; }
-.lightgreen { background: #a8d5ba; 
-    border-left: 6px solid #4e7c52;
+.lightgreen { background: #a8d5ba; }
+
+
+/* Bird Guide: keep the index and its controls usable on narrow screens. */
+.guide-page .filter-bar {
+    flex-wrap: wrap;
+    max-width: 100%;
+}
+
+.guide-page .filter-bar input,
+.guide-page .filter-bar select {
+    max-width: 100%;
+}
+
+@media (max-width: 700px) {
+    .guide-page::after {
+        left: 0;
+        width: 100%;
+    }
+
+    .guide-page .content {
+        margin-left: 0;
+        padding-top: 0;
+    }
+
+    .guide-page header {
+        width: 100%;
+    }
+
+    .guide-page nav {
+        position: static;
+        width: 100%;
+        height: auto;
+    }
+
+    .guide-page #navLogo {
+        width: 80px;
+        height: 80px;
+    }
+
+    .guide-page .submenu {
+        position: static;
+    }
+
+    .guide-page .has-submenu:focus-within > .submenu {
+        display: block;
+    }
+
+    .guide-page .content-card {
+        width: calc(100% - 24px);
+        padding: 16px;
+        margin: 20px auto;
+    }
+
+    .guide-page .bird-grid,
+    .modal-scroll {
+        grid-template-columns: minmax(0, 1fr);
+    }
 }
