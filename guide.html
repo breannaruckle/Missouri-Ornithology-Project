@@ -107,7 +107,11 @@
 <div id="birdModal" class="modal">
   <div class="modal-content guide-style">
 
-    <span id="closeModal">&times;</span>
+    <div class="modal-toolbar">
+      <button id="closeModal" type="button" aria-label="Close bird profile">&times;</button>
+    </div>
+
+    <div class="modal-scroll">
 
     <!-- LEFT: REAL BIRD IMAGE -->
     <div class="modal-left">
@@ -145,36 +149,37 @@
 
       </div>
 
-      <div class="info-grid">
+    </div><!-- .modal-right -->
 
-        <div class="info-box blue">
-          <p class="label">Habitat</p>
-          <p id="modalHabitatBox"></p>
-        </div>
+    <div class="info-grid">
 
-        <div class="info-box green">
-          <p class="label">Food</p>
-          <p id="modalDiet"></p>
-        </div>
+      <div class="info-box blue">
+        <p class="label">Habitat</p>
+        <p id="modalHabitatBox"></p>
+      </div>
 
-        <div class="info-box yellow">
-          <p class="label">Nesting</p>
-          <p id="modalNesting"></p>
-        </div>
+      <div class="info-box green">
+        <p class="label">Food</p>
+        <p id="modalDiet"></p>
+      </div>
 
-        <div class="info-box orange">
-          <p class="label">Behavior</p>
-          <p id="modalBehaviorBox"></p>
-        </div>
+      <div class="info-box yellow">
+        <p class="label">Nesting</p>
+        <p id="modalNesting"></p>
+      </div>
 
-        <div class="info-box lightgreen">
-          <p class="label">Conservation</p>
-          <p id="modalConservation"></p>
-        </div>
+      <div class="info-box orange">
+        <p class="label">Behavior</p>
+        <p id="modalBehaviorBox"></p>
+      </div>
 
+      <div class="info-box lightgreen">
+        <p class="label">Conservation</p>
+        <p id="modalConservation"></p>
       </div>
 
     </div>
+    </div><!-- .modal-scroll -->
 
   </div>
 </div>
