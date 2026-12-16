@@ -169,3 +169,175 @@
 @media (max-width: 375px) {
     .about-page .about-story { font-size: 1.0625rem; }
 }
+
+/* Backyard slideshow. Scoped to About; background artwork is untouched. */
+.about-page .about-slideshow {
+    margin-top: 1.6em;
+    color: var(--about-green);
+}
+
+.about-page .about-slideshow h3 {
+    margin-bottom: .65em;
+    font: 700 clamp(1.35rem, 2.8vw, 1.7rem)/1.2 Georgia, serif;
+}
+
+.about-page .slideshow-frame {
+    display: grid;
+    grid-template-columns: 44px minmax(0, 25rem) 44px;
+    justify-content: center;
+    align-items: center;
+    gap: clamp(5px, 1.75vw, 14px);
+}
+
+.about-page .about-slideshow button {
+    color: var(--about-green);
+    cursor: pointer;
+}
+
+.about-page .slideshow-stage {
+    display: grid;
+    place-items: center;
+    width: 100%;
+    height: clamp(16rem, 58vw, 28rem);
+    overflow: hidden;
+    border: 1px solid var(--about-rule);
+    border-radius: 12px;
+    background: #edf3e8;
+    cursor: zoom-in;
+}
+
+.about-page .slideshow-stage img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    min-height: 0;
+    object-fit: contain;
+}
+
+.about-page .slideshow-prev,
+.about-page .slideshow-next,
+.about-page .slideshow-toggle,
+.about-page .slideshow-dialog button {
+    min-width: 44px;
+    min-height: 44px;
+    border: 1px solid #becfba;
+    border-radius: 8px;
+    padding: 0 .6rem;
+    background: #edf3e8;
+    font: 700 1rem/1.2 Arial, sans-serif;
+}
+
+.about-page .slideshow-prev,
+.about-page .slideshow-next {
+    font-size: 1.55rem;
+}
+
+.about-page .about-slideshow button:focus-visible {
+    outline: 3px solid #56774f;
+    outline-offset: 2px;
+}
+
+.about-page .about-slideshow .slideshow-caption {
+    margin-top: .65em;
+    min-height: 3.2em;
+    text-align: center;
+    font-size: .95rem;
+    line-height: 1.55;
+}
+
+.about-page .slideshow-controls {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: .7rem;
+    margin-block: .4em .65em;
+    font: .95rem/1.4 Arial, sans-serif;
+}
+
+.about-page .slideshow-count {
+    font-variant-numeric: tabular-nums;
+}
+
+.about-page .slideshow-thumbnails {
+    display: flex;
+    gap: .4rem;
+    padding: .25rem .2rem .65rem;
+    overflow-x: auto;
+    overscroll-behavior-inline: contain;
+}
+
+.about-page .slideshow-thumbnails button {
+    flex: 0 0 3.35rem;
+    height: 3.75rem;
+    border: 2px solid transparent;
+    border-radius: 6px;
+    padding: 2px;
+    background: #edf3e8;
+}
+
+.about-page .slideshow-thumbnails button[aria-current="true"] {
+    border-color: #56774f;
+}
+
+.about-page .slideshow-thumbnails img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    border-radius: 3px;
+    object-fit: contain;
+}
+
+.about-page .about-slideshow .slideshow-credit {
+    margin-top: .55em;
+    font: .87rem/1.5 Arial, sans-serif;
+}
+
+.about-page .slideshow-announcement {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip-path: inset(50%);
+    white-space: nowrap;
+}
+
+.about-page .slideshow-dialog {
+    position: fixed;
+    inset: 0;
+    width: min(calc(100% - 24px), 52rem);
+    max-height: calc(100vh - 24px);
+    max-height: calc(100dvh - 24px);
+    margin: auto;
+    padding: 12px;
+    overflow: auto;
+    border: 1px solid #becfba;
+    border-radius: 12px;
+    background: var(--about-paper);
+    color: var(--about-ink);
+}
+
+.about-page .slideshow-dialog::backdrop {
+    background: rgb(20 34 24 / 80%);
+}
+
+.about-page .slideshow-dialog button {
+    display: block;
+    margin: 0 0 .5rem auto;
+}
+
+.about-page .slideshow-dialog img {
+    display: block;
+    width: auto;
+    height: auto;
+    max-width: 100%;
+    max-height: 69vh;
+    max-height: 69dvh;
+    margin-inline: auto;
+}
+
+.about-page .slideshow-dialog figcaption {
+    margin-top: .5em;
+    font-size: .95rem;
+    line-height: 1.4;
+    text-align: center;
+}
