@@ -22,97 +22,92 @@
   "name": "Blue Jay",
   "scientific": "Cyanocitta cristata",
   "image": "images/birds/bluejay.jpg",
-  "description": "The Blue Jay is a bold and intelligent songbird recognized by its bright blue plumage, crest, and loud, varied calls. Its striking coloration and assertive behavior make it a dominant presence in forests and suburban environments. Blue Jays are known for their complex vocal abilities, including mimicking hawks, and their role in spreading oak trees by caching acorns. Their adaptability and intelligence make them one of the most successful birds in eastern North America.",
-
-  "behaviorDetails": "Blue Jays are intelligent and highly social birds known for their complex communication. They can mimic the calls of hawks, possibly to scare away competitors or signal danger to other birds.\n\nThey are also known for caching food, especially acorns, which they store for later use. This behavior plays an important role in forest regeneration, as forgotten seeds can grow into new trees.",
-
-  "habitatDetails": "Blue Jays are most commonly found in forests, particularly those with oak trees, as well as suburban and urban environments. They prefer areas with a mix of trees and open spaces.\n\nThey adapt well to human presence and frequently visit feeders. Their presence is often associated with areas rich in nuts and seeds, especially in fall and winter.",
-
+  "description": "Look for a dark collar around a pale face, black bars across the wings and tail, and white markings that show well when the bird flies. The crest can flatten, so don’t depend on a pointed silhouette. Along with the familiar harsh call, listen for softer whistles or even a convincing imitation of a hawk. A hawk-like cry alone doesn’t identify who made it.",
+  "behaviorDetails": "Spring and summer: Jays breed in wooded neighborhoods, parks, and forests. A loud group scolding from the same tree may be mobbing a predator rather than squabbling over food. Watch from a distance for other birds joining the commotion. Adults also gather insects and other food around trunks, branches, and the ground.\n\nFall: Check oak edges for jays carrying acorns, sometimes more than one at a time. When a jay braces a nut in its feet and pecks it open, you’re seeing it eat. When it flies away with one, it could be going somewhere quiet to eat or leaving it in a cache. You can’t tell which just because it left the frame.\n\nWinter: Missouri still has Blue Jays, but year-round presence doesn’t mean the same birds stay at every feeder. Try watching a tray stocked with peanuts or sunflower seeds alongside what’s happening in the oaks. Cached food gives a bird something to come back for after the season’s easy pickings are gone.\n\nA pair builds a cup nest in a tree. MDC reports two to seven eggs, about 17–18 days to hatch, and roughly three weeks in the nest. After fledging, young jays stay with their family group and continue to forage alongside adults. A loud youngster with a shorter tail can be part of a family still moving through the neighborhood, not necessarily a bird on its own.",
+  "habitatDetails": "Missouri occurrence: Common statewide year-round; some individuals migrate.\n\nFrom an oak’s perspective, a jay that carries away an acorn isn’t always taking a seed out of circulation. Some buried acorns aren’t retrieved and can sprout away from the parent tree. One food-storage habit can help move oaks into new places.",
   "type": "Songbird",
   "season": "Resident",
-  "habitat": "Forests, suburban areas",
-  "diet": "Nuts, seeds, insects",
-  "behavior": "Aggressive, intelligent",
-  "nesting": "Trees",
-
-  "conservation": "Low Concern"
+  "habitat": "Woodlands & parks",
+  "diet": "Acorns, seeds & insects",
+  "behavior": "Caches food",
+  "nesting": "Cup in trees",
+  "conservation": "Least Concern globally",
+  "shortDescription": "A crested blue-and-white bird that can announce itself with a sharp call, then quietly carry an acorn away to stash.",
+  "family": "Corvidae",
+  "order": "Passeriformes"
 },
 {
   "name": "American Goldfinch",
   "scientific": "Spinus tristis",
   "image": "images/birds/americangoldfinch.jpg",
-  "description": "The American Goldfinch is a small, vibrant songbird known for its bright yellow plumage during the breeding season and its cheerful, bouncing flight. Males display brilliant yellow feathers with contrasting black wings, while females appear more muted in color. These birds are highly specialized seed eaters and are often seen clinging to plants or visiting feeders. Their late breeding season, timed with peak seed availability, makes them unique among many North American birds.",
-
-  "behaviorDetails": "American Goldfinches are social birds often found in flocks, especially outside of the breeding season. Their flight is distinctive, with a bouncing pattern accompanied by musical calls.\n\nUnlike many birds, they breed later in the summer when seeds are abundant. This timing ensures a reliable food source for feeding their young.",
-
-  "habitatDetails": "Goldfinches prefer open habitats such as fields, meadows, and gardens where seed-producing plants are abundant. They are commonly found in areas with thistles and sunflowers.\n\nThey are frequent visitors to backyard feeders, particularly those offering nyjer (thistle) seed. Their adaptability allows them to thrive in both rural and suburban environments.",
-
+  "description": "The breeding male is lemon yellow with a black forehead and black wings marked in white. Females are more olive or yellowish, and winter males trade the brilliant body color for a much duller coat. Look for the small conical bill and contrasting wing markings instead of relying only on yellow. A short, repeated call often accompanies the flock’s rising-and-falling flight.",
+  "behaviorDetails": "Spring: As males turn brighter, it’s tempting to assume they’re about to nest. In Missouri, goldfinches are conspicuously late breeders. Watch them feed in open fields and at feeders long before many pairs start raising young.\n\nSummer: Check thistles, coneflowers, and sunflowers as seed heads develop. A goldfinch can sit on the plant and pull seeds out directly. July and August are important nesting months in Missouri, when the same plants can offer both food and fluffy nesting material.\n\nFall and winter: After breeding, look for small groups working through standing seed heads or visiting feeders. The birds may be much duller than they were in July. Nyjer and sunflower are both useful feeder choices; leaving some garden seed heads standing gives them another place to forage.\n\nA female weaves a close-fitting cup and lines it with soft plant fibers, including thistle or milkweed down. MDC reports two to seven eggs, about two weeks of incubation, and 11–17 days before the young leave. Instead of bringing mostly insects, as many songbirds do, goldfinch parents feed their chicks regurgitated seeds. This helps explain why seed-producing plants matter not just to adults but to the timing of the whole nesting season.",
+  "habitatDetails": "Missouri occurrence: Common statewide year-round.\n\nA native-plant garden can do its best work for goldfinches after the flowers fade. The seed heads that look finished to us are feeding stations to a flock, and fluffy seed fibers can become part of a nest. A patch with a few stems left standing offers something a feeder alone doesn’t.",
   "type": "Songbird",
   "season": "Resident",
-  "habitat": "Fields, meadows, backyards",
-  "diet": "Seeds",
-  "behavior": "Active, social",
-  "nesting": "Shrubs and trees",
-
-  "conservation": "Low Concern"
+  "habitat": "Open fields & gardens",
+  "diet": "Mostly seeds",
+  "behavior": "Feeds on seed heads",
+  "nesting": "Plant-fiber cup",
+  "conservation": "Least Concern globally",
+  "shortDescription": "A small finch that bounces through the air and clings to seed heads; the bright yellow spring male looks markedly different in winter.",
+  "family": "Fringillidae",
+  "order": "Passeriformes"
 },
 {
   "name": "Red-tailed Hawk",
   "scientific": "Buteo jamaicensis",
   "image": "images/birds/redtailedhawk.jpg",
-  "description": "The Red-tailed Hawk is one of the most widespread and recognizable birds of prey in North America. It is often seen soaring high above open landscapes, using rising air currents to glide effortlessly. Its reddish tail, visible in flight, is a key identifying feature. As a powerful predator, it plays an important role in controlling populations of small mammals and maintaining ecological balance.",
-
-  "behaviorDetails": "Red-tailed Hawks are powerful predators that rely on keen eyesight to locate prey from high above. They often soar in wide circles or perch on elevated structures while scanning for movement.\n\nThey are territorial birds and will defend their nesting areas vigorously. Their distinctive screech is often associated with open landscapes and is commonly used in media to represent birds of prey.",
-
-  "habitatDetails": "These hawks inhabit a wide variety of environments including open fields, deserts, forests, and urban areas. They prefer locations with open ground for hunting and tall perches for scanning.\n\nThey are commonly seen along highways perched on poles or trees. Their adaptability has allowed them to thrive across much of North America.",
-
+  "description": "In flight, start with the broad wings and short, wide tail. Many birds show dark marks on the leading edge of the underwing, close to the body, and a band of streaks across a paler belly. Plumage varies, so a belly band may be hard to see. The rusty adult tail is useful when the light catches it, but a young bird’s brown tail can fool you if red is the only clue you use. The long, raspy scream is the one movies often give to eagles.",
+  "behaviorDetails": "Spring: MDC reports nesting beginning around mid-March. Look for a pair near a tall nest tree overlooking open land. They may repair a stick nest from earlier years rather than start over.\n\nSummer: Watch a hawk use two different hunting approaches. It can circle overhead or hang back on a perch and drop toward movement in the grass. Small mammals such as voles, mice, and rabbits make up much of its diet. By the time young hawks are out of the nest, you may see them practicing flight near the adults rather than ranging far on their own.\n\nFall and winter: Migrants add to the birds that already live in Missouri. Check poles, fenceposts, and solitary field-edge trees, especially in winter. The most noticeable part of the habitat might be a tall perch with a clear view of short grass, not the nest woods.\n\nA pair typically raises its young in a broad stick nest high in a tree. MDC reports that two or three eggs are usual and that young leave the nest at around six weeks. At first, the adults bring prey and tear it into pieces the chicks can handle. Fledglings still receive food while building the coordination and experience they need to hunt for themselves.",
+  "habitatDetails": "Missouri occurrence: Common resident and migrant statewide; more numerous in winter.\n\nA roadside hawk illustrates how two habitats meet: the tree or pole offers a lookout, and the field or grassy strip holds prey. Red-tails are part of the predator community that keeps small mammals in check, even in places that don’t look especially wild from the car.",
   "type": "Raptor",
   "season": "Resident",
-  "habitat": "Open fields, woodlands",
-  "diet": "Small mammals, birds",
-  "behavior": "Soaring, hunting",
-  "nesting": "Tall trees or cliffs",
-
-  "conservation": "Low Concern"
+  "habitat": "Open fields & edges",
+  "diet": "Mostly small mammals",
+  "behavior": "Hunts from perches",
+  "nesting": "High stick nest",
+  "conservation": "Least Concern globally",
+  "shortDescription": "A broad-winged hawk of Missouri’s field edges; adults often show a rusty tail, but young birds can have a brown, barred one.",
+  "family": "Accipitridae",
+  "order": "Accipitriformes"
 },
 {
   "name": "Mourning Dove",
   "scientific": "Zenaida macroura",
   "image": "images/birds/mourningdove.jpg",
-  "description": "The Mourning Dove is a slender, soft-gray bird known for its gentle appearance and haunting, cooing call. Its long, pointed tail and smooth, fast flight give it an elegant look in motion. These birds are extremely widespread across North America and are often seen perched on wires or feeding on the ground. Their calm behavior and adaptability make them a familiar presence in both rural and suburban environments.",
-
-  "behaviorDetails": "Mourning Doves are calm, social birds often seen in pairs or small groups. They spend much of their time foraging on the ground, searching for seeds.\n\nTheir flight is fast and direct, producing a soft whistling sound from their wings. During courtship, males perform display flights to attract females and establish bonds.",
-
-  "habitatDetails": "These birds prefer open habitats such as fields, grasslands, and suburban areas. They require open ground for feeding and nearby perches for resting.\n\nThey are highly adaptable and commonly found near human settlements. Their ability to use a wide range of environments makes them one of the most widespread birds in North America.",
-
+  "description": "Look for dark spots on folded wings and a tail that narrows to a point, with white showing at its edges in flight. A Eurasian Collared-Dove tends to look grayer, with a dark band behind the neck rather than spots on the wings. The Mourning Dove’s low coo is easy to mistake for an owl at a distance. If it takes off suddenly, listen for a separate sound: a sharp whistle made by its wings.",
+  "behaviorDetails": "Spring and summer: Watch a wire above a yard or farm field, then look down for birds walking where seeds are visible on bare ground. They’ll pick up weed seeds and spilled grain, often beneath rather than on a feeder. Near water, a dove can drink with its bill down without throwing its head back after every sip.\n\nFall: Birds gather in flocks, and many head south as colder weather approaches. An open harvested field near trees can offer both seed and a place to perch or roost.\n\nWinter: Some stay where food and shelter are available, especially in the southeast. Look for them on the ground near a feeder or field edge. A dove can collect seeds quickly in its crop and process them later; grit in the gizzard helps grind the hard seeds.\n\nThe nest can be a surprisingly thin platform of twigs. A pair usually lays two eggs, incubates for about two weeks, and may start another nesting attempt after those young fledge. Both parents make crop milk in the lining of the crop, a pouch that ordinarily stores food. They feed it to newly hatched chicks, called squabs, and gradually introduce more seeds as the chicks grow. A young dove typically leaves the nest around two weeks after hatching.",
+  "habitatDetails": "Missouri occurrence: Common migrant and summer resident statewide; more common in southeastern Missouri in winter than elsewhere.\n\nA dove uses two pieces of habitat together: open ground to find food and nearby vegetation to nest or hide in. A field edge with both can be more useful than a solid wall of tall grass. Doves also feed local predators; eggs and young can be taken by snakes, hawks, and mammals.",
   "type": "Songbird",
   "season": "Resident",
-  "habitat": "Open areas, suburban yards",
-  "diet": "Seeds",
-  "behavior": "Calm, ground-feeding",
-  "nesting": "Trees, ledges",
-
-  "conservation": "Low Concern"
+  "habitat": "Fields, farms & yards",
+  "diet": "Mostly seeds",
+  "behavior": "Ground foraging",
+  "nesting": "Twig platform",
+  "conservation": "Least Concern globally",
+  "shortDescription": "A slender gray-brown dove with spotted wings, a long tapered tail, and the soft coo often heard from a wire or rooftop.",
+  "family": "Columbidae",
+  "order": "Columbiformes"
 },
 
 {
   "name": "Downy Woodpecker",
   "scientific": "Dryobates pubescens",
   "image": "images/birds/downywoodpecker.jpg",
-  "description": "The Downy Woodpecker is the smallest woodpecker in North America and a common sight in forests and backyard feeders. It has a distinctive black-and-white pattern, with males showing a small red patch on the back of the head. Despite its small size, it is an active and agile climber, frequently seen moving along tree trunks and branches in search of insects.",
-
-  "behaviorDetails": "Downy Woodpeckers are energetic foragers that spend much of their time tapping and probing tree bark for insects and larvae. Their pecking is softer and less forceful than larger woodpeckers, reflecting their smaller size and preference for thinner branches.\n\nThey are generally non-aggressive and often join mixed-species flocks during winter months. Their drumming is used for communication and territory marking rather than feeding, and they can often be heard tapping rhythmically on trees or even metal surfaces.",
-
-  "habitatDetails": "These woodpeckers are found in a wide variety of wooded habitats, including deciduous forests, orchards, parks, and suburban areas. They prefer areas with plenty of small trees and branches where they can easily forage.\n\nThey are highly adaptable and commonly visit backyard feeders, especially those offering suet. Their ability to thrive in both natural and human-altered environments makes them one of the most widespread woodpeckers in North America.",
-
+  "description": "A Downy Woodpecker has a white stripe down its back and a dark, checkered wing pattern. An adult male usually has a small red patch on the back of the head; a female lacks it. A Hairy Woodpecker can look almost identical at first. Compare the bill to the head: a Downy’s bill looks neat and short, while a Hairy’s is noticeably longer and heavier. Small dark marks on the white outer tail feathers can be a second clue when you can see them.",
+  "behaviorDetails": "Spring: Listen for drumming as well as calls. A fast burst on resonant wood can be a signal to other birds; the quieter tapping you hear as a bird moves along bark may be feeding. Near woods, parks, or an orchard, look for pairs investigating branches with softened wood for a nest hole.\n\nSummer: A downy is small enough to work fine branches and even sturdy weed stems where a heavier woodpecker wouldn’t perch much. Watch it pause over a spot in the bark or stem, then pick at it for insects. Adults can use the trees in a yard as well as those in a larger patch of woods.\n\nFall and winter: The bird stays in Missouri. It can search bark for insects hidden through the winter and visit feeders for suet or sunflower seeds. Also watch the trees just beyond the feeder: downies can move with mixed groups of small winter birds rather than spending the whole day on the suet cage.\n\nBoth adults help excavate the nest in softened wood, often a dead or dying limb rather than the trunk of a large live tree. MDC describes four or five eggs as typical and about 12 days to hatch. Cornell reports about 18–21 days in the nest. Parents feed the chicks in the cavity. Before you ever see a youngster outside, you might notice adults repeatedly bringing food to the same small opening.",
+  "habitatDetails": "Missouri occurrence: Common statewide year-round.\n\nDead wood isn’t wasted space in a woodland. A single softened limb can contain hidden insects, offer a place for a woodpecker to carve a nest, and later provide a shelter for an animal that can’t excavate its own. That’s a different kind of contribution than the Cardinal spreading seeds: the woodpecker creates a feature another animal can use.",
   "type": "Woodpecker",
   "season": "Resident",
-  "habitat": "Forests, parks, backyards",
-  "diet": "Insects, seeds",
-  "behavior": "Climbing, pecking",
-  "nesting": "Tree cavities",
-
-  "conservation": "Low Concern"
+  "habitat": "Woodlands & yards",
+  "diet": "Insects, seeds & suet",
+  "behavior": "Probes bark and stems",
+  "nesting": "Excavated cavity",
+  "conservation": "Least Concern globally",
+  "shortDescription": "A small black-and-white woodpecker with a stubby bill, often probing fine branches or clinging to a suet feeder.",
+  "family": "Picidae",
+  "order": "Piciformes"
 },
 
 {
@@ -2312,17 +2307,23 @@
     "nesting": "Ground"
   },
   {
-    "name": "Northern Bobwhite",
-    "scientific": "Colinus virginianus",
-    "image": "images/birds/northernbobwhite.jpg",
-    "description": "Small quail with a distinctive call.",
-    "type": "Gamebird",
-    "season": "Resident",
-    "habitat": "Grasslands",
-    "diet": "Seeds, insects",
-    "behavior": "Ground dwelling",
-    "nesting": "Ground"
-  },
+  "name": "Northern Bobwhite",
+  "scientific": "Colinus virginianus",
+  "image": "images/birds/northernbobwhite.jpg",
+  "description": "A male has a bright white eyebrow and throat against a dark face. A female has a softer buff eyebrow and throat; both are mottled brown enough to disappear among dried stems. Listen for the upward emphasis on the second note of the familiar call. A mimic can imitate it, so look for a quail on a low perch or at the edge of cover before calling an uncertain sighting.",
+  "type": "Gamebird",
+  "season": "Resident",
+  "habitat": "Brushy grassland edges",
+  "diet": "Seeds & insects",
+  "behavior": "Forms coveys",
+  "nesting": "Hidden ground nest",
+  "shortDescription": "A mottled ground-dwelling quail often heard before it’s seen, giving its clear two-note whistle from a Missouri grassland edge.",
+  "behaviorDetails": "Spring: As the winter groups break up, males can start whistling from fenceposts or other low, exposed perches. Look for places where open ground and weeds meet thickets. Old standing vegetation left over from the previous year can provide cover for early nests.\n\nSummer: Broods need openings at ground level, with broad-leaved plants above to attract insects and provide cover. A solid mat of grass can be hard for tiny chicks to move through. Insects are important while the young grow, so a scruffy, flower-rich patch can be better brood habitat than a tidy grass-only field.\n\nFall and winter: Bobwhites regroup into coveys, which feed and shelter together. Their menu shifts toward seeds such as ragweed, foxtail, and partridge pea. Look for weedy strips that meet low shrubs: the birds can feed on the open side and retreat quickly into the brush.\n\nThe nest is on the ground, hidden in vegetation. Either parent can incubate a clutch, and the eggs take about 23 days to hatch. The young can walk away from the nest within about a day, but the attending adult still provides warmth and protection. Chicks pick up much of their own food, including insects. That means a nest that hatches successfully still needs good feeding cover close by.",
+  "habitatDetails": "Missouri occurrence: Resident in suitable habitat; Missouri populations have declined.\n\nMissouri’s official state game bird depends on a patchwork of nesting cover, open ground, food plants, and shrubby escape cover. Losing even one of those can make a field less useful. MDC links the statewide decline mainly to habitat loss and land-use changes; a local site with good management can fare differently from the state as a whole.\n\nMissouri conservation: Declining in Missouri.",
+  "conservation": "Near Threatened globally",
+  "family": "Odontophoridae",
+  "order": "Galliformes"
+},
 {
   "name": "Canada Goose",
   "scientific": "Branta canadensis",
