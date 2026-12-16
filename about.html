@@ -8,6 +8,7 @@
     <link rel="stylesheet" href="styles.css">
     <link rel="stylesheet" href="about.css">
     <link href="https://fonts.googleapis.com/css2?family=Saira+Condensed:wght@400;700&family=Montserrat:wght@400&display=swap" rel="stylesheet">
+    <script src="about-slideshow.js" defer></script>
 </head>
 <body class="about-page">
     <div class="content">
@@ -27,7 +28,45 @@
                     <h2 id="blue-jays">A Special Place for Blue Jays</h2>
                     <p>While I enjoy observing all kinds of birds, Blue Jays hold a particularly special place in my heart. Their intelligence, curiosity, vocalizations, and bold personalities are some of the many reasons I find them so fascinating.</p>
                     <p>The more time I spend watching birds, the more I realize how much there is to learn about them. They are far more complex than many people give them credit for.</p>
-                    <!-- A personal photo can be added here as a figure.about-photo with alt text and a caption. -->
+                    <section class="about-slideshow" aria-labelledby="backyard-slideshow-title">
+                        <h3 id="backyard-slideshow-title">At My Backyard Feeder</h3>
+                        <div class="slideshow-frame">
+                            <button type="button" class="slideshow-prev" aria-label="Previous photo"><span aria-hidden="true">‹</span></button>
+                            <button type="button" class="slideshow-stage" aria-haspopup="dialog" aria-label="Enlarge photo 1: A Blue Jay and a Northern Cardinal face each other at the feeder.">
+                                <img src="images/about-feeder/feeder-01.webp" alt="A red male cardinal and a Blue Jay sit opposite each other on a seed tray, both with open beaks." loading="lazy" decoding="async">
+                            </button>
+                            <button type="button" class="slideshow-next" aria-label="Next photo"><span aria-hidden="true">›</span></button>
+                        </div>
+                        <p class="slideshow-caption">A Blue Jay and a Northern Cardinal face each other at the feeder.</p>
+                        <div class="slideshow-controls">
+                            <span class="slideshow-count">1 / 16</span>
+                            <button type="button" class="slideshow-toggle">Pause slideshow</button>
+                        </div>
+                        <div class="slideshow-thumbnails" role="group" aria-label="Choose a backyard photo">
+                            <button type="button" aria-label="Photo 1: A Blue Jay and a Northern Cardinal face each other at the feeder." aria-current="true" data-caption="A Blue Jay and a Northern Cardinal face each other at the feeder." data-alt="A red male cardinal and a Blue Jay sit opposite each other on a seed tray, both with open beaks."><img src="images/about-feeder/feeder-01.webp" alt="" loading="lazy" decoding="async"></button>
+                            <button type="button" aria-label="Photo 2: A close look at the patterned wing." data-caption="A close look at the patterned wing." data-alt="The folded wing of a Blue Jay shows blue, black, and white feather markings."><img src="images/about-feeder/feeder-02.webp" alt="" loading="lazy" decoding="async"></button>
+                            <button type="button" aria-label="Photo 3: A Blue Jay with a whole peanut." data-caption="A Blue Jay with a whole peanut." data-alt="A Blue Jay perches on the edge of the tray with a peanut in its shell held in its bill."><img src="images/about-feeder/feeder-03.webp" alt="" loading="lazy" decoding="async"></button>
+                            <button type="button" aria-label="Photo 4: A bite at the feeder on a snowy day." data-caption="A bite at the feeder on a snowy day." data-alt="A Blue Jay holds food in its bill with a snowy yard behind it."><img src="images/about-feeder/feeder-04.webp" alt="" loading="lazy" decoding="async"></button>
+                            <button type="button" aria-label="Photo 5: A male Northern Cardinal at the tray." data-caption="A male Northern Cardinal at the tray." data-alt="A red cardinal with a black face and orange bill perches over the seeds."><img src="images/about-feeder/feeder-05.webp" alt="" loading="lazy" decoding="async"></button>
+                            <button type="button" aria-label="Photo 6: A female Northern Cardinal at the tray." data-caption="A female Northern Cardinal at the tray." data-alt="A tan cardinal with an orange bill and red accents sits at the feeder."><img src="images/about-feeder/feeder-06.webp" alt="" loading="lazy" decoding="async"></button>
+                            <button type="button" aria-label="Photo 7: A watchful bird of prey on a wire." data-caption="A watchful bird of prey on a wire." data-alt="A barred bird of prey perches above leafy branches under a blue sky."><img src="images/about-feeder/feeder-07.webp" alt="" loading="lazy" decoding="async"></button>
+                            <button type="button" aria-label="Photo 8: Looking back from the feeder." data-caption="Looking back from the feeder." data-alt="A Blue Jay looks over its shoulder, showing its folded wings and long tail."><img src="images/about-feeder/feeder-08.webp" alt="" loading="lazy" decoding="async"></button>
+                            <button type="button" aria-label="Photo 9: Two visitors on opposite sides of the tray." data-caption="Two visitors on opposite sides of the tray." data-alt="A dark speckled bird faces a Blue Jay across the seed tray."><img src="images/about-feeder/feeder-09.webp" alt="" loading="lazy" decoding="async"></button>
+                            <button type="button" aria-label="Photo 10: Two Blue Jays at the same tray." data-caption="Two Blue Jays at the same tray." data-alt="Two Blue Jays perch on the feeder rim, one holding a bite of food."><img src="images/about-feeder/feeder-10.webp" alt="" loading="lazy" decoding="async"></button>
+                            <button type="button" aria-label="Photo 11: Three Blue Jays around the peanuts." data-caption="Three Blue Jays around the peanuts." data-alt="Two Blue Jays face one another in front of the tray while another is in the background."><img src="images/about-feeder/feeder-11.webp" alt="" loading="lazy" decoding="async"></button>
+                            <button type="button" aria-label="Photo 12: Two Blue Jays at the feeder in low sunlight." data-caption="Two Blue Jays at the feeder in low sunlight." data-alt="Sunlight catches the feathers of two Blue Jays standing side by side at a seed tray."><img src="images/about-feeder/feeder-12.webp" alt="" loading="lazy" decoding="async"></button>
+                            <button type="button" aria-label="Photo 13: Two Blue Jays and a cardinal in the distance." data-caption="Two Blue Jays and a cardinal in the distance." data-alt="Two Blue Jays stand at the feeder, with a red cardinal visible behind them."><img src="images/about-feeder/feeder-13.webp" alt="" loading="lazy" decoding="async"></button>
+                            <button type="button" aria-label="Photo 14: A Blue Jay arrives with its wings spread." data-caption="A Blue Jay arrives with its wings spread." data-alt="One Blue Jay approaches the tray as two others face it from the rim."><img src="images/about-feeder/feeder-14.webp" alt="" loading="lazy" decoding="async"></button>
+                            <button type="button" aria-label="Photo 15: A quick moment above the feeder." data-caption="A quick moment above the feeder." data-alt="A speckled bird lifts above the tray with a Blue Jay just to its left."><img src="images/about-feeder/feeder-15.webp" alt="" loading="lazy" decoding="async"></button>
+                            <button type="button" aria-label="Photo 16: Two birds in midair over the tray." data-caption="Two birds in midair over the tray." data-alt="A dark bird and a Blue Jay are caught in the air above a seed tray."><img src="images/about-feeder/feeder-16.webp" alt="" loading="lazy" decoding="async"></button>
+                        </div>
+                        <p class="slideshow-credit">Photography by Bre Ruckle. Select the large image to enlarge it.</p>
+                        <p class="slideshow-announcement" aria-live="polite" aria-atomic="true"></p>
+                        <dialog class="slideshow-dialog" aria-label="Enlarged backyard photo">
+                            <button type="button" autofocus>Close photo</button>
+                            <figure><img alt=""><figcaption></figcaption></figure>
+                        </dialog>
+                    </section>
                 </section>
 
                 <section class="about-section" aria-labelledby="sharing-with-my-children">
