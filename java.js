@@ -315,10 +315,18 @@ fetch("birds.json")
     });
 
     // 🔥 THEN DISPLAY
-    displayBirds(birds);
+    const typeFilter = document.getElementById("typeFilter");
+    if (!typeFilter) return;
+    const initialType = new URLSearchParams(window.location.search).get("type");
     populateFamilyFilter(birds);
+    if (initialType && Array.from(typeFilter.options).some(option => option.value === initialType)) {
+        typeFilter.value = initialType;
+        filterBirds();
+    } else {
+        displayBirds(birds);
+    }
     document.getElementById("searchInput").addEventListener("input", filterBirds);
-    document.getElementById("typeFilter").addEventListener("change", filterBirds);
+    typeFilter.addEventListener("change", filterBirds);
     document.getElementById("familyFilter").addEventListener("change", filterBirds);
   });
 
