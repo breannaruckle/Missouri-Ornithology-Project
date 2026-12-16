@@ -311,18 +311,19 @@
   "name": "Cedar Waxwing",
   "scientific": "Bombycilla cedrorum",
   "image": "images/birds/cedarwaxwing.jpg",
-  "description": "The Cedar Waxwing is a sleek, elegant bird with smooth brown plumage, a silky crest, and distinctive red wax-like tips on its wings. Often seen in flocks, it is known for its gentle appearance and soft, high-pitched calls. Its diet of berries makes it a key species in seed dispersal.",
-
-  "behaviorDetails": "Cedar Waxwings are highly social birds that travel and feed in flocks. They often pass berries between each other in a cooperative feeding behavior.\n\nThey are primarily fruit-eaters but will also catch insects during the breeding season. Their calm, graceful movements and flocking behavior make them unique among songbirds.",
-
-  "habitatDetails": "They prefer open woodlands, orchards, and areas with abundant fruiting trees and shrubs. Berry-producing plants are essential to their survival.\n\nThey are nomadic and move in response to food availability, sometimes appearing suddenly in large numbers. They are common in suburban areas with ornamental fruit trees.",
-
+  "description": "Look for a swept-back crest, a black mask, and a bright yellow band at the tail tip. Some birds show red, waxlike tips on the wings; these can be subtle or absent. Young birds have streaked underparts rather than the smooth adult pattern. Listen for thin, high calls in a moving flock. Bohemian Waxwing is a rare Missouri comparison; among other differences, it has rusty undertail coverts rather than the Cedar Waxwing’s pale ones.",
+  "behaviorDetails": "Spring: Moving flocks may pause wherever fruit is available. Watch treetops and wooded stream edges; waxwings can also fly out for insects over water. It is often easier to find a flock by its calls than to pick out one bird among leaves.\n\nSummer: Missouri nesting is less frequent than migration sightings. Pairs can separate from flocks to breed. Watch for insects caught in short aerial sorties as well as fruit carried to a tree; a waxwing’s summer diet is not all berries.\n\nFall and winter: Flocks travel in search of fruit, sometimes appearing suddenly in a yard with ripe berries and disappearing once that crop has been eaten. Eastern red cedar is a good Missouri tree to check in winter. The blue “berries” on a cedar are actually fleshy cones.\n\nA courting pair may pass a berry or another small item back and forth. The female builds a cup in a tree; incubation takes about 11–13 days. Both parents deliver food. Insects can be important early, with more fruit as chicks grow. Nestlings typically leave after about 14–18 days, still looking streaky rather than like small copies of the adults.",
+  "habitatDetails": "Missouri occurrence: Common migrant; uncommon in winter and a relatively scarce summer breeder in much of Missouri.\n\nWaxwings swallow many small fruits whole and can deposit the seeds elsewhere. That helps plants spread, not just the native ones: the same movement can transport seeds of invasive fruiting shrubs. To watch the relationship play out, note which tree the flock feeds in and where the birds fly next.",
   "type": "Songbird",
   "season": "Migratory",
-  "habitat": "Woodlands, orchards",
-  "diet": "Fruits, insects",
-  "behavior": "Flocking, social",
-  "nesting": "Trees"
+  "habitat": "Fruiting trees & edges",
+  "diet": "Fruit & insects",
+  "behavior": "Roaming flocks",
+  "nesting": "Cup in a tree",
+  "shortDescription": "A silky crested bird with a black mask and yellow tail tip, often heard as a thin whisper before a flock settles in a fruiting tree.",
+  "conservation": "Least Concern globally",
+  "family": "Bombycillidae",
+  "order": "Passeriformes"
 },
 {
   "name": "Chimney Swift",
@@ -398,18 +399,19 @@
   "name": "Red-breasted Nuthatch",
   "scientific": "Sitta canadensis",
   "image": "images/birds/redbreastednuthatch.jpg",
-  "description": "The Red-breasted Nuthatch is a small bird with a black eye stripe and rusty underparts. It is known for its nasal calls and its ability to climb down tree trunks headfirst.",
-
-  "behaviorDetails": "These nuthatches are active foragers that search bark for insects and seeds. They often wedge seeds into crevices and hammer them open.\n\nThey are irruptive migrants, appearing in large numbers some winters. Their nasal 'yank-yank' call is a key identifier.",
-
-  "habitatDetails": "They prefer coniferous forests but move south when food is scarce.\n\nThey are often seen in mixed flocks and frequently visit feeders during winter months, especially those offering sunflower seeds.",
-
+  "description": "Look for the black stripe through the eye with a bright white eyebrow above it, blue-gray back, and rusty wash below. The White-breasted Nuthatch is larger with a much plainer white face and pale underparts. A Red-breasted Nuthatch can move headfirst down a trunk, but that move alone identifies a nuthatch, not the species. Listen for a thin, higher-pitched nasal call, often repeated from the upper part of a pine.",
+  "behaviorDetails": "Fall: Numbers tend to build from September. Some years more birds move south when northern conifer seed crops are poor. That irregular influx is called an *irruption*: it explains why a pine stand that was quiet last winter could hold several birds this year.\n\nWinter: Watch pines and other conifers for birds prying seeds from cones. They also take sunflower seeds, suet, or peanuts at feeders. A bird can wedge a seed into bark and peck it open, or hide it to use later; carrying one away is not enough by itself to tell which happened.\n\nSpring and summer: Numbers drop as birds move back toward breeding areas, and most are gone from Missouri by mid-May. On breeding grounds, insects and other small arthropods become more important. A summer report here deserves a careful look, especially where other nuthatches occur.\n\nOn its usual breeding grounds, the female often excavates a cavity in rotten wood. The adults can smear conifer resin around the opening, a distinctive behavior sometimes performed with a piece of bark. The female incubates for about 12–13 days. Both parents feed the young; they leave the nest around three weeks after hatching and can still receive food afterward.",
+  "habitatDetails": "Missouri occurrence: Uncommon, irregular winter visitor; breeding is exceptional, not expected.\n\nThe bird’s winter presence links a local pine stand to food supplies much farther north. It can join chickadees and titmice while probing bark and cones in its own way. A few mature conifers in a yard can give you a place to look even without a feeder.",
   "type": "Songbird",
   "season": "Irruptive",
-  "habitat": "Coniferous forests",
-  "diet": "Insects, seeds",
-  "behavior": "Tree-climbing",
-  "nesting": "Tree cavities"
+  "habitat": "Pine & mixed woods",
+  "diet": "Conifer seeds & insects",
+  "behavior": "Climbs headfirst down",
+  "nesting": "Small tree cavity",
+  "shortDescription": "A tiny trunk-climber with a white eyebrow, rusty belly, and nasal call, most likely near Missouri conifers in fall or winter.",
+  "conservation": "Least Concern globally",
+  "family": "Sittidae",
+  "order": "Passeriformes"
 },
 {
   "name": "Snowy Owl",
@@ -449,18 +451,19 @@
   "name": "Dark-eyed Junco",
   "scientific": "Junco hyemalis",
   "image": "images/birds/darkeyedjunco.jpg",
-  "description": "The Dark-eyed Junco is a small gray bird often called a “snowbird” because of its arrival in winter. It is commonly seen hopping on the ground in flocks, especially in backyards and forest edges.",
-
-  "behaviorDetails": "Juncos are ground-feeding birds that forage for seeds and insects. They move in small flocks and are constantly active while feeding.\n\nThey are relatively tame and frequently visit feeders. Their soft calls and subtle coloration make them a quiet but common winter presence.",
-
-  "habitatDetails": "They breed in northern forests but migrate south for winter.\n\nIn Missouri, they are found in yards, forests, and brushy areas, especially where seed sources are available.",
-
+  "description": "Look for a pale pink bill, a white belly without streaks, and white edges to the tail, especially when a bird flies up from the ground. Slate-colored birds predominate in Missouri, but some have brown coloring or a sharply contrasting dark hood. A brown bird with that clean belly and white tail flash can still be a junco. Listen for short ticks from low cover; the breeding song is a more sustained trill.",
+  "behaviorDetails": "Fall: Birds begin turning up as the weather cools. Check brushy woodland edges and weedy patches where seed has fallen. Small groups can be easier to spot when one bird flits up and its neighbors follow.\n\nWinter: A feeder can draw them, but look below it rather than at the hanging ports. Juncos also feed naturally on fallen seeds from plants such as chickweed and sorrel. Watch a flock work the ground, then disappear into cover when disturbed. A yard with low shrubs and standing seed heads offers more than one place to look for them.\n\nSpring and summer: Most leave Missouri as spring arrives. On the breeding grounds, many in northern forests or at higher elevations, adults add more insects to their seed-heavy diet and bring animal food to growing young. The bird that seems almost synonymous with winter here has a very different summer.\n\nThe female builds a cup of grasses and other fine material, usually tucked into a ground niche near roots, a bank, or a ledge. Incubation takes about 12–13 days. Both parents feed the nestlings, which often leave after about 10–13 more days. Young have streaked plumage, unlike the clean-bellied adults Missouri birders usually see in winter.",
+  "habitatDetails": "Missouri occurrence: Common statewide in winter; not a regular Missouri breeder.\n\nLeaf litter, weedy edges, and low shelter make a useful winter feeding area together. Ground-foraging juncos eat small seeds that might otherwise germinate; the tiny seed crop beneath a plant is part of this bird’s habitat, even when the plant looks dead aboveground.",
   "type": "Songbird",
   "season": "Winter",
-  "habitat": "Forests, yards",
-  "diet": "Seeds, insects",
-  "behavior": "Ground feeding",
-  "nesting": "Ground"
+  "habitat": "Brushy edges & yards",
+  "diet": "Seeds & insects",
+  "behavior": "Ground-feeding flocks",
+  "nesting": "Sheltered ground cup",
+  "shortDescription": "Missouri’s “snowbird” hops under shrubs for seeds and flashes white outer tail feathers when it flies.",
+  "conservation": "Least Concern globally",
+  "family": "Passerellidae",
+  "order": "Passeriformes"
 },
 
  {
@@ -1461,17 +1464,23 @@
   "order": "Charadriiformes"
 },
   {
-    "name": "Eastern Phoebe",
-    "scientific": "Sayornis phoebe",
-    "image": "images/birds/easternphoebe.jpg",
-    "description": "Small gray flycatcher that wags its tail. Often nests on buildings and bridges.",
-    "type": "Songbird",
-    "season": "Summer",
-    "habitat": "Woodlands, near water",
-    "diet": "Insects",
-    "behavior": "Tail wagging",
-    "nesting": "Structures"
-  },
+  "name": "Eastern Phoebe",
+  "scientific": "Sayornis phoebe",
+  "image": "images/birds/easternphoebe.jpg",
+  "description": "A dark head stands out against an otherwise gray-brown bird with a pale belly. Look for a slim dark bill and an almost plain wing. The tail often dips when the bird settles. An Eastern Wood-Pewee usually shows more obvious wing bars, and its whistled song sounds different. A phoebe’s own two-part phrase has a rough, emphatic quality. Tail, wing, and voice together are more useful than color alone.",
+  "type": "Songbird",
+  "season": "Summer",
+  "habitat": "Stream edges & yards",
+  "diet": "Flying insects & some fruit",
+  "behavior": "Tail-dips on perches",
+  "nesting": "Sheltered mud cup",
+  "shortDescription": "Listen for a raspy “fee-bee” and watch for a dipping tail on this Missouri flycatcher near creeks, bridges, and porches.",
+  "behaviorDetails": "Spring: Phoebes arrive as early as March, before many other flycatchers. Watch a low branch over a creek or open patch. The bird may dart out for a flying insect, turn sharply, and come back to the same perch.\n\nSummer: Flies, wasps, beetles, and other insects are important prey. A partly wooded stream gives the bird both open air to hunt in and sheltered places to nest. Bridges and protected porch ledges can serve the same purpose as a rock overhang. One or two broods may be raised in a season.\n\nFall and winter: Many remain into October. Small fruits can supplement insects when available prey changes. Most birds winter to our south, though an occasional phoebe remains in far southern Missouri. A flycatcher in winter here is unusual; the tail dip and a good look are worth more than the date alone.\n\nThe female builds a mud-based cup with moss and plant fibers on a sheltered ledge. The eggs hatch after about 15 days, and nestlings typically leave around 16–20 days after hatching. Both adults bring food and can keep feeding fledglings as the youngsters begin catching some prey themselves.",
+  "habitatDetails": "Missouri occurrence: Common summer resident across much of the state; less frequent in the southeast. Rare in winter, chiefly in the far south.\n\nLook for three things near a productive creek: a perch, a clear route through the air, and a protected ledge. The phoebe uses each differently. A bridge may supply the ledge, but the branches and insect-rich water below still matter.",
+  "conservation": "Least Concern globally",
+  "family": "Tyrannidae",
+  "order": "Passeriformes"
+},
   {
     "name": "Great Crested Flycatcher",
     "scientific": "Myiarchus crinitus",
@@ -1617,29 +1626,41 @@
     "nesting": "Cliffs"
   },
   {
-    "name": "Turkey Vulture",
-    "scientific": "Cathartes aura",
-    "image": "images/birds/turkeyvulture.jpg",
-    "description": "Large dark bird that soars on thermals.",
-    "type": "Raptor",
-    "season": "Resident",
-    "habitat": "Open areas",
-    "diet": "Carrion",
-    "behavior": "Soaring",
-    "nesting": "Ground"
-  },
+  "name": "Turkey Vulture",
+  "scientific": "Cathartes aura",
+  "image": "images/birds/turkeyvulture.jpg",
+  "description": "Adults have a small bare red head, but youngsters’ heads are gray. At a distance, the wings supply better clues: the underside is dark in front and silvery across much of the flight feathers. A Black Vulture has a shorter tail and pale patches concentrated at its wingtips, rather than along most of the trailing wing. Turkey Vultures are largely quiet in flight; close to a roost or shared food source they can hiss or grunt.",
+  "type": "Raptor",
+  "season": "Resident",
+  "habitat": "Open country & bluffs",
+  "diet": "Carrion",
+  "behavior": "Soars in a shallow V",
+  "nesting": "Sheltered crevice",
+  "shortDescription": "Look for long wings held in a shallow V and a gentle side-to-side rock as this scavenger soars over Missouri.",
+  "behaviorDetails": "Spring: Watch open country or bluffs after the ground warms. Vultures can ride columns of rising warm air, then glide to look for food without sustained flapping.\n\nSummer: A bird may roost with other vultures but search alone. Its sense of smell helps it locate carrion even when vegetation hides a carcass from view. Roadsides draw scavengers where animals have been struck, but you can watch the same searching flight from a field edge without stopping by a road.\n\nFall and winter: Family groups stay together into fall, when migrating birds can be conspicuous in the sky. Many move south. For a winter observation, record what the wings and tail actually show rather than relying on season or the color of a distant head.\n\nInstead of building a stick platform, a pair can lay eggs on the floor of a sheltered cave, crevice, or hollow. A clutch often has two eggs. Both parents incubate and later feed the young by regurgitation. MDC describes incubation of about 30–40 days and parental feeding for about 10–11 weeks. The young grow from helpless, downy chicks into dark-headed fliers; a gray head is normal in a juvenile.",
+  "habitatDetails": "Missouri occurrence: Common migrant and summer resident across much of the state; not equally common everywhere, especially as a breeder in the largely open Mississippi Lowlands.\n\nVultures remove animal remains from fields, woods, and roadsides. They also interact with one another: Black Vultures can use the descent of a Turkey Vulture as a clue to food found by smell. Watching which bird arrives first can be as interesting as identifying the two species.",
+  "conservation": "Least Concern globally",
+  "family": "Cathartidae",
+  "order": "Cathartiformes"
+},
   {
-    "name": "Northern Flicker",
-    "scientific": "Colaptes auratus",
-    "image": "images/birds/northernflicker.jpg",
-    "description": "Brown woodpecker with black spots and a white rump.",
-    "type": "Woodpecker",
-    "season": "Resident",
-    "habitat": "Forests, fields",
-    "diet": "Ants, insects",
-    "behavior": "Ground feeding",
-    "nesting": "Tree cavities"
-  },
+  "name": "Northern Flicker",
+  "scientific": "Colaptes auratus",
+  "image": "images/birds/northernflicker.jpg",
+  "description": "This is a brown woodpecker with a spotted belly and a bold black crescent across the chest. Look for the white rump as it flies away. In Missouri the typical Yellow-shafted form flashes yellow under the wings and tail; males of that form have a black cheek stripe. Listen for a loud series of repeated notes or a shorter, emphatic call. A flicker on the ground can look surprisingly un-woodpecker-like until it bounds away.",
+  "type": "Woodpecker",
+  "season": "Resident",
+  "habitat": "Open woods & lawns",
+  "diet": "Ants, fruit & seeds",
+  "behavior": "Feeds on the ground",
+  "nesting": "Excavated tree cavity",
+  "shortDescription": "Missouri’s familiar ground-feeding woodpecker flashes a white rump and yellow underwings when it lifts off from an ant-rich lawn.",
+  "behaviorDetails": "Spring: Listen along woodland edges and open areas with scattered trees. Drumming and calling can announce a territory. A flicker may feed in short grass minutes before flying back to a tree with suitable wood for a cavity.\n\nSummer: Ants are a major food. Watch a bird probing the ground rather than assuming a woodpecker will always be on a trunk. Nearby trees still matter for shelter and raising young. MDC reports one brood as typical in Missouri.\n\nFall and winter: Check grassy edges when ground is exposed and fruiting trees or shrubs when insects are harder to find. Flickers can switch to more fruit and seeds. Birds also move through Missouri during migration, so a flock or sudden increase need not mean the local breeding population has grown.\n\nA pair usually excavates a tree cavity; both parents incubate and feed the nestlings. The chicks get food brought back by the adults and usually leave the hole about four weeks after hatching. They are still fed at first and can follow adults to feeding areas.",
+  "habitatDetails": "Missouri occurrence: Found statewide in suitable habitat; occurs year-round, with seasonal movement and turnover.\n\nA flicker needs the ground and the trees: open soil or short grass for ants, and wood soft enough for excavation. After a flicker leaves a hole, another cavity user may move in. The combination is why a grassy field with old trees around it can be more useful than either habitat alone.",
+  "conservation": "Least Concern globally",
+  "family": "Picidae",
+  "order": "Piciformes"
+},
   {
     "name": "Red-headed Woodpecker",
     "scientific": "Melanerpes erythrocephalus",
