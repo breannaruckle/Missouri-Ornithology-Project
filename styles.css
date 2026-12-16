@@ -449,3 +449,64 @@ nav a:hover {
         grid-template-columns: minmax(0, 1fr);
     }
 }
+
+
+/* Discover the gallery without changing the existing About link. */
+nav .site-about-item {
+    position: relative;
+}
+
+nav .site-about-item > a {
+    padding-inline: 44px;
+}
+
+nav .site-about-more {
+    position: absolute;
+    inset: 0 0 auto auto;
+    z-index: 1;
+}
+
+nav .site-about-more summary {
+    display: grid;
+    place-items: center;
+    min-width: 44px;
+    min-height: 44px;
+    border-radius: 6px;
+    list-style: none;
+    color: #121212;
+    cursor: pointer;
+}
+
+nav .site-about-more summary::-webkit-details-marker {
+    display: none;
+}
+
+nav .site-about-more summary:focus-visible {
+    outline: 2px solid #244c35;
+    outline-offset: -2px;
+}
+
+nav .site-about-more[open] summary,
+nav .site-about-more summary:hover {
+    background: rgba(255,255,255,0.2);
+}
+
+nav .site-about-links {
+    position: absolute;
+    top: 100%;
+    right: 0;
+    min-width: 174px;
+    padding: 4px;
+    border: 1px solid #4e7c52;
+    border-radius: 8px;
+    background: #a4c3a0;
+    box-shadow: 0 5px 14px rgba(0,0,0,0.19);
+}
+
+nav .site-about-links li {
+    margin: 0;
+}
+
+nav .site-about-links a:hover {
+    transform: none;
+}
