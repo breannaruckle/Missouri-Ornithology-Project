@@ -119,120 +119,114 @@
   "name": "Barn Swallow",
   "scientific": "Hirundo rustica",
   "image": "images/birds/barnswallow.jpg",
-  "description": "The Barn Swallow is a graceful, fast-flying bird recognized by its deeply forked tail and glossy blue upperparts. It is often seen darting through the air as it catches insects mid-flight. Known for its close association with human structures, it frequently nests in barns, bridges, and other sheltered areas.",
-
-  "behaviorDetails": "Barn Swallows are highly aerial birds, spending much of their time in flight as they hunt insects. Their agile movements and sharp turns allow them to capture prey efficiently in mid-air.\n\nThey are social birds that often nest in colonies. During the breeding season, they are frequently seen perching on wires or structures, and their cheerful, twittering calls add to their lively presence.",
-
-  "habitatDetails": "These swallows prefer open areas such as fields, meadows, and farmland where flying insects are abundant. They require nearby structures for nesting, often choosing buildings, bridges, or cliffs.\n\nThey are strongly associated with human environments and have adapted well to agricultural landscapes. During migration, they travel long distances to wintering grounds in Central and South America.",
-
+  "description": "An adult looks blue-black above in good light, with a rusty throat, pale to warm underparts, and two long outer tail feathers. The long fork is often easier to see than color when a bird darts past. Young birds have shorter tail streamers and are generally paler below. A Cliff Swallow has a much squarer tail and often shows a pale rump. Listen for quick chatter and short, sharp calls around barns or bridges.",
+  "behaviorDetails": "Spring: Birds arrive mainly in March and April. In a single morning you might see them catching insects over a pond and dropping down to a muddy bank for nest material. An overhang near both open air and mud is a useful place to watch from a distance.\n\nSummer: Follow their flight over pasture, water, or farmyards. They catch insects in the air, including flies and flying beetles, rather than picking seed off the ground. A nesting pair makes repeated trips between that open hunting space and its sheltered mud cup.\n\nFall and winter: Flocks build in late summer before southbound migration. Look for birds on wires or over wetlands in late summer and early fall. By the end of October most Missouri birds have moved on toward wintering grounds in Central and South America.\n\nAdults bring mouthfuls of wet mud to a ledge or rough wall and build an open cup, then line it with softer material. Eaves and bridges now supply many of the sheltered sites they use. Both parents bring insects to the nestlings. Young typically leave the cup about three weeks after hatching and still receive food for a short time while their flight and hunting skills develop. Missouri pairs often raise two broods.",
+  "habitatDetails": "Missouri occurrence: Common summer resident statewide, most conspicuous April through September.\n\nA farm pond or stream edge can supply both mud for the nest and flying insects for the young. The building or bridge is only one piece of that nursery. If you’re comparing nests from a distance, the Barn Swallow’s open cup contrasts with the Cliff Swallow’s more enclosed mud nest and small entrance.",
   "type": "Songbird",
   "season": "Summer",
-  "habitat": "Open fields, farmland",
+  "habitat": "Fields, ponds & farms",
   "diet": "Flying insects",
-  "behavior": "Aerial feeding, social",
-  "nesting": "Structures, barns",
-
-  "conservation": "Low Concern"
+  "behavior": "Low, agile flight",
+  "nesting": "Sheltered mud cup",
+  "conservation": "Least Concern globally",
+  "shortDescription": "Look for a forked tail and rusty throat on this swallow as it skims Missouri ponds and pastures for flying insects.",
+  "family": "Hirundinidae",
+  "order": "Passeriformes"
 },
 
 {
   "name": "Ruby-throated Hummingbird",
   "scientific": "Archilochus colubris",
   "image": "images/birds/rubythroatedhummingbird.jpg",
-  "description": "The Ruby-throated Hummingbird is a tiny, iridescent bird known for its rapid wingbeats and ability to hover in place. Males display a brilliant red throat that flashes in the light, while females have a more subdued appearance. Despite their small size, these birds are capable of long-distance migrations.",
-
-  "behaviorDetails": "These hummingbirds are highly energetic and spend most of their day feeding. They hover in front of flowers to drink nectar and also consume small insects for protein.\n\nThey are solitary and territorial, especially around feeding areas. Males will aggressively defend flower patches or feeders from other hummingbirds and even larger birds.",
-
-  "habitatDetails": "Ruby-throated Hummingbirds are found in a variety of habitats including woodlands, gardens, and forest edges. They prefer areas with abundant flowering plants that provide nectar.\n\nThey are common in suburban areas where feeders are available. During migration, they travel across the Gulf of Mexico, making one of the most remarkable journeys for a bird of their size.",
-
+  "description": "Look for a needlelike bill, metallic green back, and the ability to pause in midair or back away from a flower. A male’s throat can look nearly black until the angle changes and it flashes red. An adult female has a pale throat and white tips on the outer tail feathers; young males may develop scattered red flecks by autumn. Listen for high chips and the buzz of the wings, especially when birds chase each other past a flower patch.",
+  "behaviorDetails": "Spring: Birds begin arriving in early April. Where flowers are scarce, they may visit sap wells opened by sapsuckers. Eastern red columbine is one native flower whose bloom coincides with the returning birds.\n\nSummer: Nectar from tubular flowers fuels flight, but spiders and small insects are important too, especially during nesting. Trumpet creeper and cardinal flower are examples of Missouri plants they visit. A bird guarding a feeder is defending a food source, not necessarily nesting nearby. For a feeder, MDC recommends four parts water to one part white granulated sugar, no dye, and keeping the feeder clean and solution fresh.\n\nFall and winter: August can bring both local birds and migrants from farther north. Most ruby-throats have left Missouri by early October, and most winter in Mexico or Central America. Leaving a clean feeder up in fall does not stop migration. A hummingbird seen unusually late is worth a closer look rather than assuming it must be a ruby-throat.\n\nThe female builds a tiny cup on a branch with soft plant material, spider silk, and lichen on the outside. She usually lays two eggs and handles incubation and feeding without the male. After hatching, the young depend on her for food, including small arthropods. They leave the nest after roughly three weeks. A late-summer bird with a pale throat may therefore be a new youngster, not necessarily an adult female.",
+  "habitatDetails": "Missouri occurrence: Common spring and fall migrant and summer resident statewide; the hummingbird Missouri birders see regularly.\n\nA ruby-throat can pick up pollen while reaching down a flower and carry it to the next bloom. Planting a sequence of native flowers can provide nectar as the season changes; leaving room for small insects supplies food that sugar water cannot. Although the species visits yards, trees at a woodland edge or near a stream can provide nesting habitat away from the feeder.",
   "type": "Songbird",
   "season": "Summer",
-  "habitat": "Gardens, forests",
-  "diet": "Nectar, insects",
-  "behavior": "Hovering, territorial",
-  "nesting": "Trees",
-
-  "conservation": "Low Concern"
+  "habitat": "Woodland edges & gardens",
+  "diet": "Nectar & tiny arthropods",
+  "behavior": "Hovers at flowers",
+  "nesting": "Tiny cup on branch",
+  "conservation": "Least Concern globally",
+  "shortDescription": "A tiny green hoverer that drinks from Missouri wildflowers, with a male’s red throat that flashes only when the light hits it.",
+  "family": "Trochilidae",
+  "order": "Apodiformes"
 },
 
 {
   "name": "Carolina Chickadee",
   "scientific": "Poecile carolinensis",
   "image": "images/birds/carolinachickadee.jpg",
-  "description": "The Carolina Chickadee is a small, active bird with a distinctive black cap and bib contrasted by white cheeks. Its cheerful “chick-a-dee-dee-dee” call makes it one of the most recognizable birds in its range. Despite its size, it is bold and curious, often approaching feeders closely.",
-
-  "behaviorDetails": "Carolina Chickadees are highly active and constantly moving as they search for food. They are known for their curiosity and will readily investigate feeders and human activity.\n\nThey store food for later use, hiding seeds in bark or crevices. Their vocalizations vary in complexity and can signal different levels of danger to other birds.",
-
-  "habitatDetails": "These birds inhabit forests, woodlands, and suburban areas with plenty of trees. They prefer mixed woodlands where they can find both food and nesting sites.\n\nThey are frequent visitors to backyard feeders and adapt well to human presence. Their small size allows them to forage efficiently in tight spaces among branches and foliage.",
-
+  "description": "A black cap, white cheeks, and a small black bib make a chickadee easy to recognize, but not necessarily to name. Compared with a Black-capped Chickadee, the Carolina usually shows plainer gray wings and a sharper lower edge to the bib. Its common whistled song often has four notes. Use a combination of sound, plumage, and range; in the zone where the two meet, it is reasonable to leave a brief sighting at “chickadee.”",
+  "behaviorDetails": "Spring: Listen in wooded neighborhoods, parks, and forest edges. A pair may investigate soft, decaying wood or an existing cavity. As leaves open and insects become easier to find, watch for the birds to pick small prey from twigs and foliage.\n\nSummer: Caterpillars and other small invertebrates are important food. At a nest site, an adult making repeated trips with food is a better clue to breeding than simply finding a bird at a feeder.\n\nFall and winter: Seeds and other plant foods become more important alongside insects and spiders. Watch a winter flock move between trees with titmice, nuthatches, or woodpeckers. At a feeder, sunflower seed or suet can bring chickadees into view, but a quick feeder visit is still not a reliable way to separate the two Missouri species.\n\nBoth members of the pair can work on a cavity in punky wood or choose an existing hole or nest box. The female makes a soft cup inside, commonly using hair or plant fibers. Eggs incubate for roughly two weeks. Both adults feed the nestlings, which usually leave the cavity about two weeks after hatching. A cluster of young birds being attended nearby is an extension of the nesting season, not a sign the cavity has failed.",
+  "habitatDetails": "Missouri occurrence: Common year-round in southern Missouri; the Black-capped Chickadee is generally the expected species farther north.\n\nSoft dead wood, a bark crevice, and a leafy twig may all matter to the same chickadee. In winter, look closely at where each flock member feeds: a chickadee can pick tiny prey from fine branches while a woodpecker works a trunk or larger limb. They can travel together without looking in exactly the same places for food.",
   "type": "Songbird",
   "season": "Resident",
-  "habitat": "Forests, suburban areas",
-  "diet": "Insects, seeds",
-  "behavior": "Active, curious",
-  "nesting": "Tree cavities",
-
-  "conservation": "Low Concern"
+  "habitat": "Woods & wooded yards",
+  "diet": "Insects, spiders & seeds",
+  "behavior": "Mixed winter flocks",
+  "nesting": "Small tree cavity",
+  "conservation": "Least Concern globally",
+  "shortDescription": "A tiny black-capped bird with white cheeks and a quick four-note whistle, most expected in southern Missouri woods and yards.",
+  "family": "Paridae",
+  "order": "Passeriformes"
 },
 
 {
   "name": "Tufted Titmouse",
   "scientific": "Baeolophus bicolor",
   "image": "images/birds/tuftedtitmouse.jpg",
-  "description": "The Tufted Titmouse is a small gray bird with a distinctive crest and large dark eyes. It is often seen at feeders and is known for its clear, whistling calls. Its friendly appearance and active behavior make it a favorite among birdwatchers.",
-
-  "behaviorDetails": "Tufted Titmice are energetic and inquisitive birds that move quickly through trees and shrubs. They often join mixed-species flocks, especially during colder months.\n\nThey frequently take seeds from feeders and carry them away to crack open. Like chickadees, they also cache food for later use, demonstrating strong memory and foraging skills.",
-
-  "habitatDetails": "These birds are commonly found in deciduous forests, woodlands, and suburban areas. They prefer habitats with mature trees that provide nesting cavities.\n\nThey are well adapted to living near humans and are frequent visitors to backyard feeders. Their presence is often associated with wooded neighborhoods and parks.",
-
+  "description": "Look for a soft gray back, pale belly, rusty-peach flanks, and a small dark patch above the bill. The crest gives even a backlit bird a distinctive shape. Listen for the strong repeated two-part whistle often described as “peter, peter.” A titmouse can also give harsher scolds. The clear whistle carries farther than you might expect from a bird this size, so check branches beyond the closest feeder.",
+  "behaviorDetails": "Spring: A calling pair may stay near a wooded territory and investigate a hollow tree or nest box. Unlike a woodpecker, a titmouse relies on a hole that already exists.\n\nSummer: Adults search trees for insects, including caterpillars, and bring food to developing young. Watch for the difference between a bird taking a sunflower seed off to crack for itself and an adult repeatedly ferrying insects toward a cavity.\n\nFall and winter: A titmouse may carry a seed to a branch, hold it with its feet, and hammer it open. It can also tuck food away for later. On a walk, look for pairs foraging alongside chickadees, nuthatches, and woodpeckers as a mixed flock moves through the trees. A pair can keep its territory while joining those short foraging trips.\n\nThe female lines the nest cavity with soft materials such as hair. She incubates the eggs, typically for about two weeks, and the male brings food. Both adults feed the growing nestlings; the young leave the cavity roughly another two weeks later. Young can stay with the parents for weeks after fledging. Occasionally an older offspring remains with the family long enough to help with a later brood.",
+  "habitatDetails": "Missouri occurrence: Common resident year-round; often easiest to notice in winter.\n\nThe bird that makes a cavity and the bird that raises young in it don’t have to be the same species. A titmouse might use a natural hollow or a woodpecker hole from an earlier season. In winter, its voice can also help you find a whole mixed flock in the bare trees. Watch how the birds spread out across branches and trunks instead of all working the same patch of bark.",
   "type": "Songbird",
   "season": "Resident",
-  "habitat": "Woodlands, backyards",
-  "diet": "Seeds, insects",
-  "behavior": "Curious, active",
-  "nesting": "Tree cavities",
-
-  "conservation": "Low Concern"
+  "habitat": "Woods, parks & yards",
+  "diet": "Insects, seeds & berries",
+  "behavior": "Stores seeds",
+  "nesting": "Existing cavity",
+  "conservation": "Least Concern globally",
+  "shortDescription": "This small gray bird with a pointed crest and peach-colored sides whistles “peter, peter” from Missouri woods and backyard trees.",
+  "family": "Paridae",
+  "order": "Passeriformes"
 },
 
 {
   "name": "American Crow",
   "scientific": "Corvus brachyrhynchos",
   "image": "images/birds/americancrow.jpg",
-  "description": "The American Crow is a large, all-black bird known for its intelligence, adaptability, and loud cawing calls. It is one of the most widespread birds in North America and is commonly seen in fields, forests, and urban environments. Its problem-solving abilities and complex social behavior make it one of the most fascinating birds to observe.",
-
-  "behaviorDetails": "American Crows are highly intelligent and capable of advanced problem-solving, including using tools and recognizing human faces. They communicate using a wide variety of calls and often work together to locate food or warn others of danger.\n\nThey are extremely social and form large flocks, especially in winter. At night, they gather in communal roosts that can contain thousands of individuals, demonstrating complex social structures and cooperation.",
-
-  "habitatDetails": "American Crows are found in a wide range of habitats including forests, farmland, wetlands, and urban areas. They are especially common near human activity where food is easy to find.\n\nTheir adaptability allows them to thrive in cities as well as rural landscapes. They often nest in tall trees and take advantage of open spaces for foraging.",
-
+  "description": "Look for a stout bill, broad wings, and a tail with a rounded rather than wedge-shaped end. An adult’s familiar caw carries from treetops, fields, and neighborhoods. Near water, listen for the more nasal, often two-part voice of a Fish Crow. Voice usually helps more than size, but young American Crows can sound nasal too; a single unfamiliar call isn’t always enough to settle it.",
+  "behaviorDetails": "Spring: Pairs and family groups use trees for nesting and nearby open ground for food. Watch for adults carrying sticks high into a tree rather than looking for the finished nest from below.\n\nSummer: Crows walk through yards and fields to find insects and other small animals. They also take fruit, eggs, and nestlings. A noisy group following a hawk from tree to tree may be mobbing it: calling and approaching together until it moves on.\n\nFall and winter: Agricultural river bottoms are worth scanning for groups feeding in open fields. Grain and other available foods help sustain them, and groups may travel to communal roosts toward dusk. You might see birds crossing the same stretch of sky in small parties long before you see where they all settle.\n\nA pair builds a stick nest in a tree, adding a softer lining for the eggs. Missouri’s field guide reports that hatching takes about 16–18 days. Young leave the nest several weeks later and may remain with their family beyond the summer. Older offspring sometimes help raise a later brood. That cooperation is one reason a crow family is often more than two breeding adults and their newest chicks.",
+  "habitatDetails": "Missouri occurrence: Common year-round statewide.\n\nCrows aren’t simply scavengers or crop raiders. On the same farm they can eat insect pests and grain; along a road or field edge they may find carrion. They also serve as conspicuous neighbors: a burst of crow calls can draw your attention to a hawk you might otherwise miss.",
   "type": "Songbird",
   "season": "Resident",
-  "habitat": "Urban, fields, forests",
-  "diet": "Omnivore",
-  "behavior": "Highly intelligent, social",
-  "nesting": "Trees",
-
-  "conservation": "Low Concern"
+  "habitat": "Fields & scattered trees",
+  "diet": "Insects, grain & carrion",
+  "behavior": "Family groups",
+  "nesting": "Stick nest in tree",
+  "conservation": "Least Concern globally",
+  "shortDescription": "A heavy-billed black bird with a clear, carrying caw, often seen crossing Missouri fields or gathering with other crows near dusk.",
+  "family": "Corvidae",
+  "order": "Passeriformes"
 },
 
 {
   "name": "American Robin",
   "scientific": "Turdus migratorius",
   "image": "images/birds/americanrobin.jpg",
-  "description": "The American Robin is one of the most familiar birds in North America, easily recognized by its bright orange breast and cheerful song. It is often seen hopping across lawns in search of worms and is commonly associated with the arrival of spring.",
-
-  "behaviorDetails": "American Robins are active ground foragers that rely on sight and sound to locate earthworms and insects. They frequently pause, tilt their heads, and then quickly pull prey from the soil.\n\nDuring breeding season, robins become territorial and defend their nesting areas aggressively. Their early morning singing is a key part of their behavior, used to attract mates and establish territory.",
-
-  "habitatDetails": "Robins are highly adaptable and can be found in forests, fields, parks, and suburban lawns. They prefer areas with open ground for feeding and nearby trees or shrubs for nesting.\n\nThey are especially common in residential areas where lawns provide ideal foraging conditions. Their flexibility allows them to thrive in both natural and human-developed environments.",
-
+  "description": "An adult robin has a rusty breast, gray-brown back, and a broken white ring around the eye. The breast of a newly fledged robin is patterned with dark spots; that unfamiliar marking is one reason people mistake young robins for a different bird. Listen for short, tuneful phrases with little pauses between them. If the bird is alarmed, the sound is more like a series of sharp ticks than its smooth dawn song.",
+  "behaviorDetails": "Spring: Singing birds perch in trees or on roofs. On open lawns or playing fields, a robin may run a few steps, stop, and stare at the ground before pulling out a worm. Watch after rain, when worms can be easier to find at the surface.\n\nSummer: Lawns and other grassy openings provide worms, grubs, and insects, while trees and shrubs offer nest sites and fruit. An adult with a bill full of food that keeps returning toward the same tree may be feeding young. You don't need to find the nest to recognize what's happening.\n\nFall and winter: Fruit becomes much more important. A winter flock can be easy to miss if you look only at the grass; check fruit-bearing trees and shrubs instead. Robins are in Missouri year-round, but that doesn't mean the same birds stay in the same yard.\n\nThe female shapes a cup with grasses and mud and lines it with finer material. Missouri’s field guide gives a typical clutch of three to five blue eggs. The young hatch after about two weeks; both parents bring food. Around two weeks later, youngsters start leaving the nest, but the adults still feed them. A spotted youngster perched low and calling may be a normal fledgling with a parent nearby.",
+  "habitatDetails": "Missouri occurrence: Common breeding bird statewide; present in winter too, when flocks can be less conspicuous around lawns.\n\nA robin connects the open ground where it finds worms with the woody cover it uses for shelter and fruit. By swallowing fruit, it can move seeds away from the parent plant. Its shift from lawns in the breeding season to fruiting cover later in the year is a useful reminder that a bird's habitat includes more than where you see it most often.",
   "type": "Songbird",
   "season": "Resident",
-  "habitat": "Lawns, forests",
-  "diet": "Worms, insects, berries",
-  "behavior": "Ground foraging",
-  "nesting": "Trees",
-
-  "conservation": "Low Concern"
+  "habitat": "Lawns & woodland edges",
+  "diet": "Worms, insects & fruit",
+  "behavior": "Run-and-stop foraging",
+  "nesting": "Mud-lined cup",
+  "conservation": "Least Concern globally",
+  "shortDescription": "Watch this rusty-breasted thrush run, stop, and tip its head on Missouri lawns, then listen for its rolling whistles at dawn.",
+  "family": "Turdidae",
+  "order": "Passeriformes"
 },
 
 {
