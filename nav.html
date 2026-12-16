@@ -3,18 +3,20 @@
     <ul>
         <li><a href="index.html">Home</a></li>
         
-        <li class="has-submenu">
+        <li class="site-nav-item">
             <a href="guide.html">Bird Guide</a>
-            <ul class="submenu">
-                <li><a href="#">Songbirds</a></li>
-                <li><a href="#">Raptors</a></li>
-                <li><a href="#">Waterfowl</a></li>
+            <button type="button" class="site-nav-toggle" popovertarget="bird-guide-links" aria-label="Bird Guide categories"><span aria-hidden="true">▾</span></button>
+            <ul class="site-nav-menu" id="bird-guide-links" popover="auto">
+                <li><a href="guide.html?type=Songbird">Songbirds</a></li>
+                <li><a href="guide.html?type=Raptor">Raptors</a></li>
+                <li><a href="guide.html?type=Waterfowl">Waterfowl</a></li>
             </ul>
         </li>
 
-        <li class="has-submenu">
+        <li class="site-nav-item">
             <a href="habitats.html">Habitats and Seasons</a>
-            <ul class="submenu">
+            <button type="button" class="site-nav-toggle" popovertarget="habitat-links" aria-label="Habitat subpages"><span aria-hidden="true">▾</span></button>
+            <ul class="site-nav-menu" id="habitat-links" popover="auto">
                 <li><a href="habitats.html">Overview</a></li>
                 <li><a href="forests.html">Forests</a></li>
                 <li><a href="wetlands.html">Wetlands</a></li>
@@ -22,14 +24,12 @@
             </ul>
         </li>
 
-        <li class="site-about-item">
+        <li class="site-nav-item">
             <a href="about.html">About</a>
-            <details class="site-about-more">
-                <summary aria-label="About subpages"><span aria-hidden="true">▾</span></summary>
-                <ul class="site-about-links">
-                    <li><a href="gallery.html">Backyard Gallery</a></li>
-                </ul>
-            </details>
+            <button type="button" class="site-nav-toggle" popovertarget="about-links" aria-label="About subpages"><span aria-hidden="true">▾</span></button>
+            <ul class="site-nav-menu" id="about-links" popover="auto">
+                <li><a href="gallery.html">Backyard Gallery</a></li>
+            </ul>
         </li>
         <li><a href="security.html">Staying Safe</a></li>
     </ul>
