@@ -326,6 +326,15 @@ fetch("birds.json")
 // DISPLAY BIRDS
 // ==========================
 
+function showProfileText(id, content) {
+    const target = document.getElementById(id);
+    target.replaceChildren();
+    String(content ?? "").split(/\n\n+/).forEach((part, i) => {
+        if (i) target.append(document.createElement("br"), document.createElement("br"));
+        target.append(document.createTextNode(part));
+    });
+}
+
 function displayBirds(birdList) {
     let container = document.getElementById("birdContainer");
     if (!container) return;
@@ -336,11 +345,14 @@ function displayBirds(birdList) {
         let card = document.createElement("div");
         card.classList.add("bird-card");
 
-        card.innerHTML = `
-            <img src="${bird.image}" alt="${bird.name}">
-            <h4>${bird.name}</h4>
-            <p>${bird.description}</p>
-        `;
+        const img = document.createElement("img");
+        img.src = bird.image;
+        img.alt = bird.name;
+        const h = document.createElement("h4");
+        h.textContent = bird.name;
+        const p = document.createElement("p");
+        p.textContent = bird.shortDescription?.trim() || bird.description || "";
+        card.append(img, h, p);
 
     // CLICK EVENT → OPEN MODAL
     card.addEventListener("click", () => {
@@ -354,9 +366,9 @@ function displayBirds(birdList) {
         document.getElementById("modalFamily").textContent = bird.family;
 
         /* sections */
-        document.getElementById("modalDescription").textContent = bird.description;
-        document.getElementById("modalBehaviorText").textContent = bird.behaviorDetails;
-        document.getElementById("modalHabitatText").textContent = bird.habitatDetails;
+        showProfileText("modalDescription", bird.description);
+        showProfileText("modalBehaviorText", bird.behaviorDetails);
+        showProfileText("modalHabitatText", bird.habitatDetails);
 
         /* info boxes */
         document.getElementById("modalHabitatBox").textContent = bird.habitat;
