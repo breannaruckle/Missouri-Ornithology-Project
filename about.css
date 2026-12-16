@@ -1,14 +1,11 @@
 /* About Me only. The rest of the site continues to use styles.css as-is. */
 .about-page {
-    --about-paper: #fbf8ef;
+    --about-paper: #fafbf6;
     --about-ink: #25372d;
     --about-green: #244c35;
-    --about-rule: #d9d1be;
-    --about-clay: #75452e;
-    --about-walnut: #523c2e;
-    /* Tint the existing illustration on this page without changing the asset. */
-    background-color: #b69568;
-    background-blend-mode: luminosity;
+    --about-rule: #cbd9cb;
+    --about-olive: #3e5833;
+    --about-forest: #294d38;
 }
 
 .about-page .about-editorial {
@@ -29,7 +26,7 @@
     border-bottom: 1px solid var(--about-rule);
     border-radius: 19px 19px 0 0;
     background: radial-gradient(ellipse at 95% 0%, #c9dfcb, transparent 64%),
-                linear-gradient(145deg, #e8f0e4, #f3ead8);
+                linear-gradient(145deg, #e8f0e4, #f5f7ef);
 }
 
 .about-page .about-editorial h1,
@@ -68,19 +65,19 @@
 }
 
 .about-page .about-section--jays h2 {
-    color: var(--about-clay);
+    color: var(--about-olive);
 }
 
 .about-page .about-section.about-section--technical {
     padding: clamp(16px, 3.5vw, 28px);
-    border: 1px solid #d5c6af;
-    border-inline-start: 4px solid #966348;
+    border: 1px solid #becfba;
+    border-inline-start: 4px solid #56774f;
     border-radius: 12px;
-    background: #f2ebdf;
+    background: #edf3e8;
 }
 
 .about-page .about-section--technical h2 {
-    color: var(--about-walnut);
+    color: var(--about-forest);
 }
 
 .about-page .about-work {
@@ -103,7 +100,7 @@
 .about-page .about-architecture figcaption {
     margin-bottom: 0.75em;
     font-weight: 700;
-    color: var(--about-walnut);
+    color: var(--about-forest);
 }
 
 .about-page .about-architecture dl {
@@ -115,9 +112,9 @@
 .about-page .about-architecture dl > div {
     min-width: 0;
     padding: 0.65em 0.75em;
-    border: 1px solid #cdbc9f;
+    border: 1px solid #b8cab4;
     border-radius: 7px;
-    background: #fbf8ef;
+    background: #fafbf6;
 }
 
 .about-page .about-architecture dl > div:last-child {
@@ -161,7 +158,6 @@
 
 /* Match the existing Bird Guide's mobile navigation breakpoint. */
 @media (max-width: 700px) {
-    .about-page::after { left: 0; width: 100%; }
     .about-page .content { margin-left: 0; padding-top: 0; }
     .about-page header { width: 100%; }
     .about-page nav { position: static; width: 100%; height: auto; }
