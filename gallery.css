@@ -17,6 +17,14 @@
     color: #244c35;
 }
 
+.gallery-page .backyard-intro {
+    max-width: 52ch;
+    margin: .75rem auto 0;
+    text-align: center;
+    color: #25372d;
+    font: 1.06rem/1.6 Georgia, serif;
+}
+
 .gallery-page .backyard-byline {
     margin: .6rem 0 clamp(20px, 4vw, 34px);
     text-align: center;
