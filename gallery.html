@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1.0">
+    <title>Backyard Gallery | Missouri Ornithology Project</title>
+    <link rel="icon" type="image/png" href="images/icons/navlogo.png">
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="gallery.css">
+    <link href="https://fonts.googleapis.com/css2?family=Saira+Condensed:wght@400;700&family=Montserrat:wght@400&display=swap" rel="stylesheet">
+</head>
+<body class="about-page gallery-page">
+    <div class="content">
+        <header>
+            <div id="nav-placeholder"></div>
+        </header>
+        <main class="backyard-gallery">
+            <h1>Backyard Gallery</h1>
+            <p class="backyard-byline">Photographs by Bre Ruckle</p>
+            <ul class="backyard-feed" aria-label="Backyard bird photographs">
+                <li><img src="images/about-feeder/feeder-01.webp" alt="A red male cardinal and a Blue Jay sit opposite each other on a seed tray, both with open beaks." width="905" height="1500" fetchpriority="high" decoding="async"></li>
+                <li><img src="images/about-feeder/feeder-02.webp" alt="The folded wing of a Blue Jay shows blue, black, and white feather markings." width="866" height="1500" loading="lazy" decoding="async"></li>
+                <li><img src="images/about-feeder/feeder-03.webp" alt="A Blue Jay perches on the edge of the tray with a peanut in its shell held in its bill." width="842" height="1500" loading="lazy" decoding="async"></li>
+                <li><img src="images/about-feeder/feeder-04.webp" alt="A Blue Jay holds food in its bill with a snowy yard behind it." width="842" height="1500" loading="lazy" decoding="async"></li>
+                <li><img src="images/about-feeder/feeder-05.webp" alt="A red cardinal with a black face and orange bill perches over the seeds." width="855" height="1500" loading="lazy" decoding="async"></li>
+                <li><img src="images/about-feeder/feeder-06.webp" alt="A tan cardinal with an orange bill and red accents sits at the feeder." width="890" height="1500" loading="lazy" decoding="async"></li>
+                <li><img src="images/about-feeder/feeder-07.webp" alt="A barred bird of prey perches above leafy branches under a blue sky." width="629" height="839" loading="lazy" decoding="async"></li>
+                <li><img src="images/about-feeder/feeder-08.webp" alt="A Blue Jay looks over its shoulder, showing its folded wings and long tail." width="471" height="839" loading="lazy" decoding="async"></li>
+                <li><img src="images/about-feeder/feeder-09.webp" alt="A dark speckled bird faces a Blue Jay across the seed tray." width="488" height="839" loading="lazy" decoding="async"></li>
+                <li><img src="images/about-feeder/feeder-10.webp" alt="Two Blue Jays perch on the feeder rim, one holding a bite of food." width="500" height="839" loading="lazy" decoding="async"></li>
+                <li><img src="images/about-feeder/feeder-11.webp" alt="Two Blue Jays face one another in front of the tray while another is in the background." width="539" height="839" loading="lazy" decoding="async"></li>
+                <li><img src="images/about-feeder/feeder-12.webp" alt="Sunlight catches the feathers of two Blue Jays standing side by side at a seed tray." width="504" height="839" loading="lazy" decoding="async"></li>
+                <li><img src="images/about-feeder/feeder-13.webp" alt="Two Blue Jays stand at the feeder, with a red cardinal visible behind them." width="471" height="839" loading="lazy" decoding="async"></li>
+                <li><img src="images/about-feeder/feeder-14.webp" alt="One Blue Jay approaches the tray as two others face it from the rim." width="512" height="839" loading="lazy" decoding="async"></li>
+                <li><img src="images/about-feeder/feeder-15.webp" alt="A speckled bird lifts above the tray with a Blue Jay just to its left." width="492" height="839" loading="lazy" decoding="async"></li>
+                <li><img src="images/about-feeder/feeder-16.webp" alt="A dark bird and a Blue Jay are caught in the air above a seed tray." width="489" height="839" loading="lazy" decoding="async"></li>
+            </ul>
+        </main>
+
+    <footer>
+        Bre Ruckle | Missouri Ornithology Project | © 2026
+    </footer>
+    </div>
+    <script>
+        fetch("nav.html")
+            .then(response => {
+                if (!response.ok) throw new Error("Navigation could not be loaded.");
+                return response.text();
+            })
+            .then(markup => {
+                const target = document.getElementById("nav-placeholder");
+                target.innerHTML = markup;
+                target.querySelector('a[href="gallery.html"]')?.setAttribute("aria-current", "page");
+            })
+            .catch(error => console.error(error));
+    </script>
+</body>
+</html>
