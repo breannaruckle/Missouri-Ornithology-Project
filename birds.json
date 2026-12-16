@@ -293,18 +293,19 @@
   "name": "Carolina Wren",
   "scientific": "Thryothorus ludovicianus",
   "image": "images/birds/carolinawren.jpg",
-  "description": "The Carolina Wren is a small, warm-brown songbird with a bold white eyebrow stripe and an incredibly loud, ringing voice. Despite its small size, it is often heard before it is seen, delivering clear, repeated songs that carry across forests and neighborhoods. It is a year-round resident and a familiar presence in brushy habitats and backyards.",
-
-  "behaviorDetails": "Carolina Wrens are highly energetic and curious birds that constantly explore dense vegetation in search of insects and spiders. They often hop along branches and logs, probing crevices for hidden prey.\n\nThey are strongly territorial and maintain pair bonds year-round. Their loud, repeated songs are used to defend territory, and they are known to nest in unusual places such as mailboxes, flowerpots, and sheds.",
-
-  "habitatDetails": "These wrens prefer dense vegetation including shrublands, forest edges, and overgrown gardens. Thick cover is essential for both protection and nesting.\n\nThey are highly adaptable and frequently found near human homes, especially where brush piles or dense landscaping provide shelter. Mild winters have helped expand their range northward.",
-
+  "description": "Look for the bold white stripe over the eye, warm buff underparts, and a tail often cocked up above the back. The bill curves down slightly, useful when probing cracks. The male’s bright repeated whistle is often rendered as “teakettle, teakettle, teakettle,” though the rhythm can vary. A Northern House Wren looks less warmly colored and has a much subtler eyebrow. If the song seems to be coming from nowhere, check near the ground or inside a brush pile before looking higher.",
+  "behaviorDetails": "Spring: Pairs use dense shrubs and wooded edges and may start nesting near people. Look for an adult slipping repeatedly into cover or bringing bits of plant material toward a sheltered nook.\n\nSummer: Wrens work close to the ground, searching leaf litter, decaying wood, and crevices for insects and spiders. A shaded ravine, brushy fence line, or backyard with low cover can be as useful to them as a larger block of forest. A pair may raise more than one brood.\n\nFall and winter: Instead of making a regular long-distance migration, the pair often stays on its territory. Wrens look for invertebrates in bark and sheltered places and can visit suet. A brush pile or dense shrub is a good place to notice one on a quiet winter morning; severe cold can make life difficult for this small resident.\n\nThe pair builds a bulky nest with plant material, often with a roof and side entrance. Natural hollows and roots work, but a sheltered planter or porch nook can also be selected. The female incubates, and both adults help feed the young. Young typically leave after about two weeks in the nest; adults continue tending fledglings. A wren slipping in and out of the same corner with food is a better clue to a family than the conspicuous song alone.",
+  "habitatDetails": "Missouri occurrence: Common year-round in brushy or wooded places; harsh winters can reduce local numbers.\n\nWhat looks untidy to people, such as tangled stems, fallen limbs, and leaf litter, provides many of the small hiding places this wren searches for food. The loud song and low foraging style tell different parts of its story: you can hear it from across the yard, but it may spend much of its time under the shrubs at your feet.",
   "type": "Songbird",
   "season": "Resident",
-  "habitat": "Shrublands, forests, backyards",
-  "diet": "Insects, spiders",
-  "behavior": "Loud, territorial",
-  "nesting": "Cavities, nooks"
+  "habitat": "Thickets & wooded yards",
+  "diet": "Insects & spiders",
+  "behavior": "Probes low cover",
+  "nesting": "Sheltered domed nest",
+  "shortDescription": "A small rusty-brown wren with a white eyebrow and a ringing song that can carry across a Missouri backyard.",
+  "conservation": "Least Concern globally",
+  "family": "Troglodytidae",
+  "order": "Passeriformes"
 },
 {
   "name": "Cedar Waxwing",
@@ -344,35 +345,37 @@
   "name": "Common Grackle",
   "scientific": "Quiscalus quiscula",
   "image": "images/birds/commongrackle.jpg",
-  "description": "The Common Grackle is a large blackbird with iridescent plumage that shines purple and green in sunlight. Its long tail and piercing yellow eyes give it a striking appearance. It is commonly seen in large flocks, especially outside the breeding season.",
-
-  "behaviorDetails": "Common Grackles are highly adaptable and opportunistic feeders. They forage on the ground and in trees, eating insects, grains, and even small animals.\n\nThey are social birds that form large flocks, often mixing with other blackbird species. Their loud, varied calls contribute to their noisy presence in open areas.",
-
-  "habitatDetails": "They are found in a wide variety of habitats including fields, urban areas, wetlands, and woodlands. They prefer open spaces with nearby trees.\n\nThey thrive in human-altered environments such as parking lots and agricultural fields, where food is plentiful.",
-
+  "description": "The male’s glossy head can flash blue or purple in sunlight and look plain black in shade. Look for a long tail, sometimes folded into a keel in flight, and a light eye on an adult. Females tend to be smaller and less glossy. A European Starling is shorter-tailed, with a different bill shape and often speckling. A Great-tailed Grackle, where the two overlap, has a more exaggerated tail, and its females are notably brown. Listen for a rusty, creaking call rather than assuming every black bird with a loud voice is a crow.",
+  "behaviorDetails": "Spring: Noisy flocks move through or settle into breeding areas in March and April. Watch for a male standing tall, fluffing up, and spreading his tail during display. Bushy trees, including evergreens, may hold several nests in one small area.\n\nSummer: Adults forage on the ground in pastures, lawns, and farm lots. They take insects and grubs, especially when they have growing young, but also eat seeds and other available foods. A newly fledged grackle following an adult on the ground may be waiting for food rather than feeding entirely on its own.\n\nFall and winter: Flocks may mix with other blackbirds and starlings. Grain, seeds, and other foods in agricultural settings can draw them; open fields near trees or wet cover are good places to pause and look. Some groups stay through winter, even as many northern breeders shift farther south.\n\nA female builds a bulky cup of plant material, often reinforced with mud. MDC gives about 11–15 days to hatch and another 10–17 before the young leave. Fledglings can continue following adults where the family forages. At this stage, listen for begging from a bird that looks almost grown but hasn't yet acquired an adult’s glossy colors.",
+  "habitatDetails": "Missouri occurrence: Common during the breeding season; also winters in Missouri, less commonly in the north.\n\nGrackles can eat crop grain and also catch the insects that feed on crops. Where they eat berries, they can carry seeds between patches. Their familiarity in parks and farm country is not proof they are doing well everywhere: the global Near Threatened assessment reflects population declines across a wider range.",
   "type": "Songbird",
   "season": "Resident",
-  "habitat": "Fields, urban areas",
-  "diet": "Insects, grains",
-  "behavior": "Flocking, noisy",
-  "nesting": "Trees"
+  "habitat": "Fields, parks & shores",
+  "diet": "Insects, grain & fruit",
+  "behavior": "Mixed-species flocks",
+  "nesting": "Bulky tree cup",
+  "shortDescription": "A long-tailed blackbird whose pale eye and blue-purple sheen stand out as it strides across Missouri lawns and fields.",
+  "conservation": "Near Threatened globally",
+  "family": "Icteridae",
+  "order": "Passeriformes"
 },
 {
   "name": "Eastern Bluebird",
   "scientific": "Sialia sialis",
   "image": "images/birds/easternbluebird.jpg",
-  "description": "The Eastern Bluebird is a small thrush with bright blue upperparts and a warm orange chest. It is often seen perched on fences or branches, scanning for insects. Its gentle appearance and soft song make it a favorite among birdwatchers.",
-
-  "behaviorDetails": "Eastern Bluebirds are calm and methodical foragers, often dropping from perches to catch insects on the ground.\n\nThey are social and may form small groups outside the breeding season. They readily use nest boxes and benefit from conservation efforts.",
-
-  "habitatDetails": "They prefer open habitats such as fields, orchards, and meadows with scattered trees.\n\nThey are commonly found in rural and suburban areas, especially where nest boxes are available. Their populations have rebounded due to conservation programs.",
-
+  "description": "The male’s blue head, back, and wings frame a warm rusty chest and white belly. A female is grayer, with blue best seen in the wings and tail. Young birds have spotted breasts even after they start to show blue in their wings. A breeding male Indigo Bunting is blue below as well as above; the bluebird’s rusty chest and habit of dropping from an open perch are useful clues. Listen for soft, short, slightly slurred calls from a fence or low branch.",
+  "behaviorDetails": "Spring: Look for pairs inspecting cavities along fence lines, fields, and open parkland. A low branch over short grass makes a hunting perch: a bluebird can watch the ground, swoop to take a beetle or caterpillar, and return to the same spot.\n\nSummer: Adults make frequent insect deliveries while raising young. Open grass supplies prey and nearby trees, posts, or boxes provide shelter and perches. If you see an adult waiting with food, stand back and watch from farther away rather than approaching a nest box.\n\nFall and winter: Some birds leave and some winter in Missouri, especially in the south. Fruiting plants become more important as insects are harder to find. Wild grapes and deciduous holly are examples from MDC; watch the shrubby edges rather than just the open grass where you found birds in summer.\n\nBluebirds use an existing cavity, often an old woodpecker hole or a suitable nest box. The female builds a cup of grasses or similar soft material. Eggs hatch after roughly two weeks, and the nestlings spend another two to three weeks in the cavity before leaving it. Both parents bring food. A spotted fledgling that can fly a short way is not yet independent; it can continue begging while its parents may start a second brood.",
+  "habitatDetails": "Missouri occurrence: Common statewide in the breeding season; less numerous in winter, especially in northern Missouri. Missouri’s state bird.\n\nNest-box programs helped restore populations, but a box is only one part of the habitat. A pair still needs open areas to hunt, perches from which to see prey, and space from competing cavity nesters. An old tree or woodpecker hole at the field edge can be as meaningful to the birds as the box on the fence line.",
   "type": "Songbird",
   "season": "Resident",
-  "habitat": "Fields, orchards",
-  "diet": "Insects, berries",
-  "behavior": "Perching, calm",
-  "nesting": "Cavities, boxes"
+  "habitat": "Open fields & edges",
+  "diet": "Insects & wild fruit",
+  "behavior": "Drops from a perch",
+  "nesting": "Cavity or nest box",
+  "shortDescription": "Missouri’s state bird watches open ground from fence posts, flashing blue wings and a rusty breast when it drops after an insect.",
+  "conservation": "Least Concern globally",
+  "family": "Turdidae",
+  "order": "Passeriformes"
 },
 {
   "name": "Purple Finch",
@@ -1440,17 +1443,23 @@
     "nesting": "Trees"
   },
   {
-    "name": "Killdeer",
-    "scientific": "Charadrius vociferus",
-    "image": "images/birds/killdeer.jpg",
-    "description": "Brown shorebird with two black chest bands. Known for its loud call and broken-wing display.",
-    "type": "Shorebird",
-    "season": "Resident",
-    "habitat": "Open fields, shorelines",
-    "diet": "Insects",
-    "behavior": "Ground nesting, distraction displays",
-    "nesting": "Ground"
-  },
+  "name": "Killdeer",
+  "scientific": "Charadrius vociferus",
+  "image": "images/birds/killdeer.jpg",
+  "description": "A Killdeer has a brown back, white underparts, and two black bands across its chest. On the ground it runs a few steps, pauses, then moves again. In flight, listen for the sharp call that sounds like its name, often repeated as it circles; you may hear it long before you find the bird. The smaller Semipalmated Plover typically shows just one breast band, and is more closely associated with wet feeding areas in migration.",
+  "type": "Shorebird",
+  "season": "Resident",
+  "habitat": "Bare ground & mudflats",
+  "diet": "Insects & other invertebrates",
+  "behavior": "Run-stop foraging",
+  "nesting": "Ground scrape",
+  "shortDescription": "Two dark chest bands and a loud, rising call give away this plover on Missouri gravel, short grass, and mudflats.",
+  "behaviorDetails": "Spring: Look across short-grass fields, open gravel, or muddy margins. Killdeer can begin using a nest site where the surface looks almost bare to us. Keep an eye out for still, camouflaged adults as well as birds running in the open.\n\nSummer: Adults and young hunt insects and other invertebrates on exposed ground. Missouri’s river floodplains and Bootheel offer good habitat, but a gravel lot or playing field can also hold a family. Give any adult calling insistently or showing a distraction display extra space.\n\nFall and winter: Migrants pass through in fall. Receding water and muddy flats can expose feeding areas; dry open ground can also be productive. In midwinter, a bird is more likely in southern Missouri than in the north, though a sighting is possible in either.\n\nA Killdeer nest is a shallow scrape, often ringed with small stones or bits of debris. Both parents incubate, usually for about four weeks. The chicks hatch downy, with their eyes open, and can get up and follow the adults soon after. Unlike a robin nestling, a Killdeer chick picks up its own food early. The parents still guard and warm the chicks. An adult dragging a wing can be performing a distraction display to draw a threat away; back away rather than following it.",
+  "habitatDetails": "Missouri occurrence: Common migrant and summer resident statewide; uncommon in southern Missouri in winter and rarer farther north.\n\nThis is a shorebird you can find far from shore. Gravel and close-cropped grass mimic some of the openness it needs, but the same lots and fields bring vehicles, mowing, and foot traffic close to eggs that are hard to see. It can be familiar locally and still face broader declines, reflected in BirdLife’s 2024 move from Least Concern to Near Threatened.",
+  "conservation": "Near Threatened globally",
+  "family": "Charadriidae",
+  "order": "Charadriiformes"
+},
   {
     "name": "Eastern Phoebe",
     "scientific": "Sayornis phoebe",
@@ -1692,17 +1701,23 @@
     "nesting": "Trees"
   },
   {
-    "name": "Red-bellied Woodpecker",
-    "scientific": "Melanerpes carolinus",
-    "image": "images/birds/redbelliedwoodpecker.jpg",
-    "description": "Medium-sized woodpecker with a red cap.",
-    "type": "Woodpecker",
-    "season": "Resident",
-    "habitat": "Forests, backyards",
-    "diet": "Insects, nuts",
-    "behavior": "Climbing",
-    "nesting": "Tree cavities"
-  },
+  "name": "Red-bellied Woodpecker",
+  "scientific": "Melanerpes carolinus",
+  "image": "images/birds/redbelliedwoodpecker.jpg",
+  "description": "Look for black-and-white barring across the back, a pale face, and a red patch behind the head. Males have red extending forward over the crown; females usually show a gray crown between red areas. The faint belly blush can be surprisingly hard to see on a bird pressed against a trunk. The Red-headed Woodpecker, in contrast, has a solid red head as an adult and bold white wing patches rather than a ladder back. Listen for a rolling, nasal call. Drumming is another sound, made by striking a surface, not by the throat.",
+  "type": "Woodpecker",
+  "season": "Resident",
+  "habitat": "Woods & mature trees",
+  "diet": "Insects, acorns & fruit",
+  "behavior": "Probes bark & stores food",
+  "nesting": "Excavated cavity",
+  "shortDescription": "A black-and-white ladder back and bright red nape are easier to see than the belly of this familiar Missouri woodpecker.",
+  "behaviorDetails": "Spring: Pairs use standing dead trees or decaying limbs for nest excavations. A series of taps may be a bird chipping wood for food or a cavity, while a rapid, repeated roll can be drumming to communicate. Watching what the bird does after the sound helps tell those activities apart.\n\nSummer: Adults forage along trunks and major branches for insects and spiders. They can also take fruit. Watch one pause over a crevice: it can use a long tongue to reach prey the tip of its bill cannot get to.\n\nFall and winter: Acorns, seeds, and other plant foods matter along with hidden insects. The woodpecker can wedge or store some foods in crevices, and it may visit sunflower seed or suet feeders. In winter, a wooded yard with mature trees makes it easier to see that feeder trips are only part of the bird’s daily round.\n\nA pair excavates a cavity, often in decaying wood that is soft enough to remove. Both parents help incubate and feed. MDC puts hatching at about 12 days and fledging roughly 24–27 days later. The adults continue to feed young after they leave. A juvenile has a duller head than its parents, so a bird following an adult may lack the very red patch many people expect.",
+  "habitatDetails": "Missouri occurrence: Common year-round in wooded habitats and neighborhoods statewide.\n\nAn old woodpecker cavity can become a nest site for another species that cannot dig its own. In that sense, the hole remains useful after its builders have left. A standing dead tree or dead limb can support that sequence where it is safe to leave it. The habitat value isn’t limited to the living canopy.",
+  "conservation": "Least Concern globally",
+  "family": "Picidae",
+  "order": "Piciformes"
+},
   {
     "name": "Eastern Wood-Pewee",
     "scientific": "Contopus virens",
@@ -2064,17 +2079,23 @@
     "nesting": "Tree cavities"
   },
   {
-    "name": "House Finch",
-    "scientific": "Haemorhous mexicanus",
-    "image": "images/birds/housefinch.jpg",
-    "description": "Small finch with a red face and chest. Common at feeders and in urban areas.",
-    "type": "Songbird",
-    "season": "Resident",
-    "habitat": "Urban areas",
-    "diet": "Seeds",
-    "behavior": "Flocking",
-    "nesting": "Structures"
-  },
+  "name": "House Finch",
+  "scientific": "Haemorhous mexicanus",
+  "image": "images/birds/housefinch.jpg",
+  "description": "An adult male often shows red on the forehead and breast, with brown streaks along the sides. The color varies; some males look orange or yellowish rather than red. A female is brown and streaky without a strong pale eyebrow. A Purple Finch can look more raspberry-colored overall if male, or more boldly striped on the head if female. Look beyond the first flash of red and listen for the House Finch’s long, tumbling warble.",
+  "type": "Songbird",
+  "season": "Resident",
+  "habitat": "Towns & gardens",
+  "diet": "Seeds, buds & fruit",
+  "behavior": "Social feeder visits",
+  "nesting": "Sheltered cup",
+  "shortDescription": "A streaky feeder finch with a rounded bill and bubbling song; males often show red across the face and upper chest.",
+  "behaviorDetails": "Spring: Singing males perch on roofs, wires, or trees. Pairs may use sheltered ledges and hanging planters for nesting, as well as trees or shrubs. A finch carrying grass across a porch is a clue that an ordinary corner is providing something it needs.\n\nSummer: Birds feed on seeds and also take buds and fruit. Young may be seen fluttering their wings and begging as they follow an adult. Unlike many familiar songbirds, House Finches feed their nestlings primarily plant food.\n\nFall and winter: Small groups can gather around seed sources and feeders. Black-oil sunflower seed is one way to watch them, and leaving seed heads on plants offers a different place to find them. Crowding at feeders can spread illness among finches; clean feeders regularly and follow [Cornell FeederWatch guidance](https://feederwatch.org/learn/feeding-birds/sick-birds-and-bird-diseases/) if you see birds with swollen or crusted eyes.\n\nThe female builds a cup and incubates the eggs, usually two to six, for about two weeks. The male can feed the female during incubation, and both adults feed the growing young. In about two more weeks the nestlings begin leaving the cup. Their streaked appearance and begging behavior can help you tell them apart from nearby adults.",
+  "habitatDetails": "Missouri occurrence: Common year-round, particularly near buildings, gardens, and feeders. Originally native farther west; now established in Missouri.\n\nHuman buildings and gardens help explain where you see these finches. Their eastern population began with birds released in New York in the twentieth century, and MDC documents their spread into Missouri. That history is distinct from their global conservation status; a bird can be widespread today without having always lived in the places where people now know it.",
+  "conservation": "Least Concern globally",
+  "family": "Fringillidae",
+  "order": "Passeriformes"
+},
   {
     "name": "Pine Siskin",
     "scientific": "Spinus pinus",
