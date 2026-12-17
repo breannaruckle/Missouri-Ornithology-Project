@@ -1,0 +1,67 @@
+/* Gallery only. Reuses the original About page artwork through styles.css. */
+.gallery-page .backyard-gallery {
+    position: relative;
+    z-index: 1;
+    width: min(calc(100% - 40px), 57rem);
+    margin: 28px auto 32px;
+    padding: clamp(12px, 3.2vw, 32px);
+    border: 1px solid #cbd9cb;
+    border-radius: 16px;
+    background: #fafbf6;
+    box-shadow: 0 10px 26px rgb(24 58 33 / 15%);
+}
+
+.gallery-page .backyard-gallery h1 {
+    font: 700 clamp(2.5rem, 6vw, 4.1rem)/1.08 "Saira Condensed", "Trebuchet MS", sans-serif;
+    text-align: center;
+    color: #244c35;
+}
+
+.gallery-page .backyard-intro {
+    max-width: 52ch;
+    margin: .75rem auto 0;
+    text-align: center;
+    color: #25372d;
+    font: 1.06rem/1.6 Georgia, serif;
+}
+
+.gallery-page .backyard-byline {
+    margin: .6rem 0 clamp(20px, 4vw, 34px);
+    text-align: center;
+    color: #3e5833;
+    font: 1rem/1.5 Georgia, serif;
+}
+
+.gallery-page .backyard-feed {
+    --gallery-gutter: clamp(8px, 1.35vw, 14px);
+    columns: 2;
+    column-gap: var(--gallery-gutter);
+    padding: 0;
+    list-style: none;
+}
+
+.gallery-page .backyard-feed li {
+    display: block;
+    break-inside: avoid;
+    margin-bottom: var(--gallery-gutter);
+}
+
+.gallery-page .backyard-feed img {
+    display: block;
+    width: 100%;
+    height: auto;
+}
+
+@media (max-width: 560px) {
+    .gallery-page .backyard-gallery { max-width: 30rem; }
+    .gallery-page .backyard-feed { columns: 1; }
+}
+
+@media (max-width: 700px) {
+    .gallery-page .content { margin-left: 0; padding-top: 0; }
+    .gallery-page header { width: 100%; }
+    .gallery-page nav { position: static; width: 100%; height: auto; }
+    .gallery-page #navLogo { width: 80px; height: 80px; }
+    .gallery-page .submenu { position: static; }
+    .gallery-page .backyard-gallery { width: calc(100% - 20px); margin-top: 16px; }
+}

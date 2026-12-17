@@ -1,0 +1,171 @@
+/* About Me only. The rest of the site continues to use styles.css as-is. */
+.about-page {
+    --about-paper: #fafbf6;
+    --about-ink: #25372d;
+    --about-green: #244c35;
+    --about-rule: #cbd9cb;
+    --about-olive: #3e5833;
+    --about-forest: #294d38;
+}
+
+.about-page .about-editorial {
+    position: relative;
+    z-index: 1;
+    width: min(calc(100% - 48px), 56rem);
+    margin: 28px auto 32px;
+    border: 1px solid var(--about-rule);
+    border-radius: 20px;
+    background: var(--about-paper);
+    color: var(--about-ink);
+    box-shadow: 0 12px 32px rgb(24 58 33 / 18%);
+    overflow-wrap: break-word;
+}
+
+.about-page .about-hero {
+    padding: clamp(28px, 5vw, 62px) clamp(20px, 6vw, 76px);
+    border-bottom: 1px solid var(--about-rule);
+    border-radius: 19px 19px 0 0;
+    background: radial-gradient(ellipse at 95% 0%, #c9dfcb, transparent 64%),
+                linear-gradient(145deg, #e8f0e4, #f5f7ef);
+}
+
+.about-page .about-editorial h1,
+.about-page .about-editorial h2 {
+    font-family: "Saira Condensed", "Trebuchet MS", sans-serif;
+    font-weight: 700;
+    color: var(--about-green);
+    line-height: 1.08;
+}
+
+.about-page .about-editorial h1 {
+    margin: 0;
+    font-size: clamp(3rem, 7vw, 5rem);
+}
+
+.about-page .about-editorial h2 {
+    margin: 0 0 0.65em;
+    font-size: clamp(1.85rem, 4vw, 2.65rem);
+}
+
+.about-page .about-story {
+    max-width: 48rem;
+    margin-inline: auto;
+    padding: clamp(20px, 4.5vw, 52px);
+    font: 1.125rem/1.75 Georgia, "Times New Roman", serif;
+}
+
+.about-page .about-section + .about-section {
+    margin-top: clamp(24px, 4vw, 42px);
+    padding-top: clamp(24px, 4vw, 42px);
+    border-top: 1px solid var(--about-rule);
+}
+
+.about-page .about-section p + p {
+    margin-top: 0.95em;
+}
+
+.about-page .about-section--jays h2 {
+    color: var(--about-olive);
+}
+
+.about-page .about-section.about-section--technical {
+    padding: clamp(16px, 3.5vw, 28px);
+    border: 1px solid #becfba;
+    border-inline-start: 4px solid #56774f;
+    border-radius: 12px;
+    background: #edf3e8;
+}
+
+.about-page .about-section--technical h2 {
+    color: var(--about-forest);
+}
+
+.about-page .about-work {
+    margin-block: 0.75em 1.1em;
+    padding-inline-start: 1.25em;
+    font: 1rem/1.6 Arial, sans-serif;
+}
+
+.about-page .about-work li + li {
+    margin-top: 0.35em;
+}
+
+.about-page .about-architecture {
+    margin-top: 1.4em;
+    padding-top: 1em;
+    border-top: 1px solid var(--about-rule);
+    font: 0.95rem/1.5 Arial, sans-serif;
+}
+
+.about-page .about-architecture figcaption {
+    margin-bottom: 0.75em;
+    font-weight: 700;
+    color: var(--about-forest);
+}
+
+.about-page .about-architecture dl {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 9rem), 1fr));
+    gap: 0.55em;
+}
+
+.about-page .about-architecture dl > div {
+    min-width: 0;
+    padding: 0.65em 0.75em;
+    border: 1px solid #b8cab4;
+    border-radius: 7px;
+    background: #fafbf6;
+}
+
+.about-page .about-architecture dl > div:last-child {
+    border-style: dashed;
+}
+
+.about-page .about-architecture dt {
+    color: var(--about-green);
+    font-weight: 700;
+}
+
+.about-page .about-architecture dd {
+    margin-top: 0.3em;
+}
+
+.about-page .about-closing {
+    color: var(--about-green);
+    font-weight: 700;
+    font-style: italic;
+}
+
+.about-page .about-photo {
+    margin-block: 1.25em 0;
+}
+
+.about-page .about-photo img {
+    display: block;
+    max-width: 100%;
+    height: auto;
+    border-radius: 12px;
+}
+
+.about-page .about-photo figcaption {
+    margin-top: 0.4em;
+    font-size: 0.95rem;
+}
+
+.about-page nav .has-submenu:focus-within > .submenu {
+    display: block;
+}
+
+/* Match the existing Bird Guide's mobile navigation breakpoint. */
+@media (max-width: 700px) {
+    .about-page .content { margin-left: 0; padding-top: 0; }
+    .about-page header { width: 100%; }
+    .about-page nav { position: static; width: 100%; height: auto; }
+    .about-page #navLogo { width: 80px; height: 80px; }
+    .about-page .submenu { position: static; }
+    .about-page .about-editorial { width: calc(100% - 24px); margin-top: 20px; }
+}
+
+@media (max-width: 375px) {
+    .about-page .about-story { font-size: 1.0625rem; }
+}
