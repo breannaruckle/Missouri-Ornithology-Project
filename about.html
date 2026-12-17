@@ -1,101 +1,115 @@
-<!--
-      JavaScript 7th Edition
-      Chapter 1
-      Indivdual Project
-
-      Author: Bre Ruckle
-      Date:   03/01/2026
-
-      Filename: about.html
-   -->
-
-
 <!DOCTYPE html>
 <html lang="en">
-    <head>
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1.0">
+    <title>About Me | Missouri Ornithology Project</title>
+    <link rel="icon" type="image/png" href="images/icons/navlogo.png">
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="about.css">
+    <link href="https://fonts.googleapis.com/css2?family=Saira+Condensed:wght@400;700&family=Montserrat:wght@400&display=swap" rel="stylesheet">
+</head>
+<body class="about-page">
+    <div class="content">
+        <header>
+            <div id="nav-placeholder"></div>
+        </header>
+        <main class="about-editorial">
+            <div class="about-hero"><h1>About Me</h1></div>
+            <div class="about-story">
+                <section class="about-section" aria-labelledby="behind-the-project">
+                    <h2 id="behind-the-project">The Person Behind the Project</h2>
+                    <p>Hi, I'm Bre, a Computer Information Systems student with a focus in cybersecurity, a mother, and someone who has developed a deep appreciation for the birds that surround us every day.</p>
+                    <p>What started with feeding birds in my backyard has grown into a significant part of my daily life. I feed, observe, photograph, and record birds regularly, throughout every season. I enjoy learning about their individual behaviors, personalities, calls, feeding habits, and interactions with one another. There is almost always something new to notice, even among the same birds I see every day.</p>
+                </section>
 
-        <meta charset="utf-8">
-        <meta name="viewport" content="width=device-width,initial-scale=1.0">
-        <link rel="icon" type="image/png" href="images/icon.png">
-        <link rel="stylesheet" href="styles.css">
-        <title>About</title>
-        <script src="java.js" defer></script>
-        <link href="https://fonts.googleapis.com/css2?family=Saira+Condensed:wght@400;700&family=Montserrat:wght@400&display=swap" rel="stylesheet">
+                <section class="about-section about-section--jays" aria-labelledby="blue-jays">
+                    <h2 id="blue-jays">A Special Place for Blue Jays</h2>
+                    <p>While I enjoy observing all kinds of birds, Blue Jays hold a particularly special place in my heart. Their intelligence, curiosity, vocalizations, and bold personalities are some of the many reasons I find them so fascinating.</p>
+                    <p>The more time I spend watching birds, the more I realize how much there is to learn about them. They are far more complex than many people give them credit for.</p>
+                    <!-- A personal photo can be added here as a figure.about-photo with alt text and a caption. -->
+                </section>
 
-    </head>
+                <section class="about-section" aria-labelledby="sharing-with-my-children">
+                    <h2 id="sharing-with-my-children">Sharing My Passion With My Children</h2>
+                    <p>One of my favorite aspects of birdwatching is sharing it with my children. I love teaching them how to recognize different species, observe their behaviors, and understand the roles birds play within our environment.</p>
+                    <p>I want them to grow up appreciating the natural world, understanding that even the smallest creatures contribute to much larger and interconnected ecosystems. Birds help disperse seeds, control insect populations, and contribute to the health and biodiversity of the environments we share with them.</p>
+                    <p>I hope to encourage their curiosity and teach them that learning does not always require a classroom. Sometimes, it simply requires looking outside and paying attention.</p>
+                </section>
 
-    <body class="about-page">
-        <div class="content">
-    <header>
-        <div id="nav-placeholder"></div>
-    </header>
+                <section class="about-section" aria-labelledby="learning-to-slow-down">
+                    <h2 id="learning-to-slow-down">Learning to Slow Down</h2>
+                    <p>We live in a world where we are constantly surrounded by distractions, responsibilities, and technology. It is easy to overlook the incredible amount of life existing right outside our windows.</p>
+                    <p>I believe more people would benefit from taking a few moments out of their day to simply stop and watch the birds around them. Observe how they communicate, interact with one another, search for food, and adapt to their surroundings.</p>
+                    <p>There is an entire world of complex life happening around us every single day, much of which goes unnoticed. Birdwatching has given me a greater appreciation for that world and the importance of protecting it.</p>
+                    <p>Through this website, I hope to share some of that appreciation with others, whether they are experienced birdwatchers, curious beginners, parents teaching their children, or simply someone wondering what kind of bird just landed outside their window.</p>
+                </section>
 
-    <main class="content-card">
-        <h2>Purpose and Vision of This Educational Project</h2>
-        <p>
-            The Missouri Ornithology Project is an educational initiative dedicated to exploring and 
-            highlighting the diverse bird species found throughout the state. Its mission is to provide 
-            clear, organized, and accessible information about native birds, their habitats, and their 
-            seasonal behaviors. By focusing on Missouri’s unique ecosystems, the project aims to help 
-            visitors better understand and appreciate the ecological importance of birds and the 
-            environments that support them.
-        </p>
-        
-        <p>
-            Through research, observation, and curated content, the Missouri Ornithology Project 
-            emphasizes the connection between wildlife and habitat conservation. The organization 
-            seeks to promote awareness of how natural landscapes such as forests, prairies, and 
-            wetlands support bird populations throughout the year. By presenting information in a 
-            structured and engaging way, the project encourages individuals to take an active 
-            interest in local wildlife and environmental stewardship.
-        </p>
+                <section class="about-section about-section--technical" aria-labelledby="nature-meets-technology">
+                    <h2 id="nature-meets-technology">Where Nature Meets Technology</h2>
+                    <p>The Missouri Ornithology Project is also a personal, long-term technical development project that brings together two of my greatest interests: technology and birds.</p>
+                    <p>As a Computer Information Systems student specializing in cybersecurity, I wanted to create something meaningful that would allow me to apply the concepts I learn throughout my education while independently exploring technologies beyond my coursework.</p>
+                    <p>The website began as a front-end development project using HTML, CSS, and JavaScript. As it continues to evolve, I am expanding its architecture beyond a traditional static website and exploring how front-end applications communicate with backend services and databases.</p>
+                    <p>My technical work on this project includes:</p>
+                    <ul class="about-work">
+                        <li>Front-end web development and responsive design</li>
+                        <li>Interactive search and filtering functionality</li>
+                        <li>Relational database design and SQL Server</li>
+                        <li>Data organization, validation, and management</li>
+                        <li>Python and Flask backend development</li>
+                        <li>API development and database connectivity</li>
+                        <li>Version control and software development workflows</li>
+                        <li>Secure application design and cybersecurity considerations</li>
+                    </ul>
+                    <p>One of the project's major ongoing developments is BirdDB, a relational database designed to store and organize information about Missouri's bird species. I am developing and testing backend services that will eventually allow the website to retrieve information directly from a structured database rather than relying exclusively on static data files.</p>
+                    <p>This project provides me with an opportunity to better understand how the individual components of an application work together, from the interface visitors interact with to the underlying systems responsible for storing, processing, securing, and delivering information.</p>
+                    <p>Rather than treating this website as a finished product, I consider it an evolving learning environment. As my technical knowledge grows, so will the capabilities, architecture, and content of the project.</p>
+                    <figure class="about-architecture">
+                        <figcaption>BirdDB architecture: live, in development, and planned</figcaption>
+                        <dl>
+                            <div>
+                                <dt>Live website</dt>
+                                <dd>HTML, CSS, and JavaScript read a static JSON file on GitHub Pages.</dd>
+                            </div>
+                            <div>
+                                <dt>Tested locally</dt>
+                                <dd>A Python/Flask API reads species records from BirdDB in SQL Server.</dd>
+                            </div>
+                            <div>
+                                <dt>Planned integration</dt>
+                                <dd>The public guide would retrieve records through a hosted API instead of relying only on static JSON.</dd>
+                            </div>
+                        </dl>
+                    </figure>
+                </section>
 
-        <p>
-            As the project continues to grow, it aims to expand its educational resources, including 
-            detailed species information, habitat guides, and conservation highlights. The long-term 
-            goal is to serve as a reliable and informative resource for anyone interested in learning 
-            more about Missouri’s native birds and the ecosystems they depend on.
-        </p>
-
-<!-- ==========================
-     ABOUT THE CREATOR (NEW SECTION)
-     ========================== -->
-    <h2>About the Creator</h2>
-
-    <p>
-        This website was developed from a personal interest in birds, wildlife, and conservation. 
-        About two years ago, the creator began feeding birds in a backyard setting and has continued 
-        the hobby ever since, observing bird activity throughout all seasons. This consistent 
-        interaction with local bird populations sparked a deeper appreciation for how birds behave, 
-        adapt, and rely on their environments.
-    </p>
-
-    <p>
-        Through regularly feeding and watching birds, the creator became more aware of the importance 
-        of maintaining natural habitats and supporting wildlife in both urban and rural settings. 
-        These everyday observations helped highlight how small actions, such as providing food and 
-        safe spaces, can contribute to the well-being of bird populations.
-    </p>
-
-    <p>
-        This project reflects a desire to share knowledge about birds while encouraging others to 
-        take notice of the wildlife around them. By focusing on conservation and awareness, the 
-        site aims to promote a better understanding of how people can positively interact with and 
-        support local ecosystems.
-    </p>
-
-</main>
-
-    </main>
+                <section class="about-section" aria-labelledby="looking-ahead">
+                    <h2 id="looking-ahead">Looking Ahead</h2>
+                    <p>My long-term vision for the Missouri Ornithology Project is to create an accessible, educational, and continuously expanding resource dedicated to the birds of Missouri.</p>
+                    <p>I want this project to reflect both my personal appreciation for wildlife and my development as a technology professional. It is a place where I can experiment, learn, solve problems, share knowledge, and create something that has personal meaning beyond the technical skills it demonstrates.</p>
+                    <p>Above all, I hope this website encourages others to become a little more curious about the life surrounding them.</p>
+                    <p class="about-closing">Sometimes, all it takes is looking outside.</p>
+                </section>
+            </div>
+        </main>
 
     <footer>
         Bre Ruckle | Missouri Ornithology Project | © 2026
     </footer>
     </div>
-
-    </body>
-
-
-
-
+    <script>
+        // Keep the shared navigation without loading the Bird Guide's controls on this page.
+        fetch("nav.html")
+            .then(response => {
+                if (!response.ok) throw new Error("Navigation could not be loaded.");
+                return response.text();
+            })
+            .then(markup => {
+                const target = document.getElementById("nav-placeholder");
+                target.innerHTML = markup;
+                target.querySelector('a[href="about.html"]')?.setAttribute("aria-current", "page");
+            })
+            .catch(error => console.error(error));
+    </script>
+</body>
 </html>
