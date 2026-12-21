@@ -22,6 +22,8 @@
         <link rel="stylesheet" href="styles.css">
         <link rel="stylesheet" href="phase-one.css">
         <script src="site-nav.js" defer></script>
+        <link rel="stylesheet" href="home-phase-two.css">
+        <script src="home-seasons.js" defer></script>
     </head>
 
     <body class="home-page">
@@ -42,7 +44,115 @@
             </div>
             <a class="hero-scroll" href="#discover">Scroll to discover<span aria-hidden="true"></span></a>
         </section>
-        <section class="home-discover" id="discover" aria-labelledby="discover-title" tabindex="-1">
+        <section class="home-chapter home-diversity" id="discover" aria-labelledby="home-diversity-title" tabindex="-1">
+            <div class="home-chapter-inner home-diversity-layout">
+                <div class="home-diversity-copy">
+                    <p class="phase-kicker">02 / Missouri birds</p>
+                    <h2 id="home-diversity-title">Avian Diversity</h2>
+                    <p>From colorful migrants to year-round residents, Missouri’s birds make their homes in forests, wetlands, prairies, and backyards. Get to know the field marks, voices, and habits that make each species distinct.</p>
+                    <a class="home-chapter-link" href="guide.html">Explore the Bird Guide <span aria-hidden="true">→</span></a>
+                </div>
+                <div class="home-bird-mosaic">
+                    <figure class="home-bird-lead">
+                        <img src="images/home-phase-two/easternbluebird.webp" alt="Eastern Bluebird with a blue back and warm orange breast" loading="lazy" decoding="async">
+                        <figcaption>Eastern Bluebird</figcaption>
+                    </figure>
+                    <figure>
+                        <img src="images/home-phase-two/northerncardinal.webp" alt="Northern Cardinal with bright red plumage and a pointed crest" loading="lazy" decoding="async">
+                        <figcaption>Northern Cardinal</figcaption>
+                    </figure>
+                    <figure>
+                        <img src="images/home-phase-two/redbelliedwoodpecker.webp" alt="Red-bellied Woodpecker with a red crown and black-and-white barred back" loading="lazy" decoding="async">
+                        <figcaption>Red-bellied Woodpecker</figcaption>
+                    </figure>
+                </div>
+            </div>
+        </section>
+        <section class="home-chapter home-landscapes" aria-labelledby="home-landscapes-title">
+            <div class="home-chapter-inner">
+                <p class="phase-kicker">03 / Landscapes through the year</p>
+                <h2 id="home-landscapes-title">Habitats &amp; Seasons</h2>
+                <div class="home-landscapes-layout">
+                    <div class="home-habitat-list">
+                        <a class="home-habitat has-photo" href="forests.html">
+                            <img src="images/home-phase-two/pileatedwoodpecker.webp" alt="" loading="lazy" decoding="async">
+                            <h3>Forests <span aria-hidden="true">→</span></h3>
+                            <p>Follow wooded slopes, stream corridors, and the edges where fields meet trees.</p>
+                            <p class="home-photo-pending">Pictured: Pileated Woodpecker · Landscape photo pending</p>
+                        </a>
+                        <a class="home-habitat has-photo" href="wetlands.html">
+                            <img src="images/home-phase-two/woodduck.webp" alt="" loading="lazy" decoding="async">
+                            <h3>Wetlands <span aria-hidden="true">→</span></h3>
+                            <p>Explore marshes, river edges, and floodplains that connect land and water.</p>
+                            <p class="home-photo-pending">Pictured: Wood Duck · Landscape photo pending</p>
+                        </a>
+                        <a class="home-habitat has-photo" href="prairies.html">
+                            <img src="images/home-phase-two/easternmeadowlark.webp" alt="" loading="lazy" decoding="async">
+                            <h3>Prairies <span aria-hidden="true">→</span></h3>
+                            <p>Discover open grasslands shaped by tall grasses and seasonal wildflowers.</p>
+                            <p class="home-photo-pending">Pictured: Eastern Meadowlark · Landscape photo pending</p>
+                        </a>
+                    </div>
+                    <div class="home-seasons">
+                        <div class="home-season-tabs" aria-label="Missouri birding by season" hidden>
+                            <button type="button" id="tab-spring" data-season="season-spring">Spring</button>
+                            <button type="button" id="tab-summer" data-season="season-summer">Summer</button>
+                            <button type="button" id="tab-fall" data-season="season-fall">Fall</button>
+                            <button type="button" id="tab-winter" data-season="season-winter">Winter</button>
+                        </div>
+                        <article class="home-season" id="season-spring">
+                            <figure>
+                                <div class="home-season-photo"><img src="images/home-phase-two/blackthroatedgreenwarbler.webp" alt="Black-throated Green Warbler with a yellow face and black throat on a leafy branch" loading="lazy" decoding="async"></div>
+                                <figcaption>Black-throated Green Warbler</figcaption>
+                            </figure>
+                            <div class="home-season-copy">
+                                <h3>Spring: Above the leafing canopy</h3>
+                                <p>Northbound warblers pause in Missouri to feed before continuing to their breeding grounds.</p>
+                                <p class="home-season-note"><strong>What to watch for:</strong> Look high in open woodland for Black-throated Green Warblers. A brief song may be your first clue.</p>
+                                <a class="home-season-source" href="https://mdc.mo.gov/discover-nature/field-guide/black-throated-green-warbler">MDC field guide: Black-throated Green Warbler</a>
+                            </div>
+                        </article>
+                        <article class="home-season" id="season-summer">
+                            <figure>
+                                <div class="home-season-photo"><img src="images/home-phase-two/indigobunting.webp" alt="Blue male Indigo Bunting perched on a chain" loading="lazy" decoding="async"></div>
+                                <figcaption>Indigo Bunting</figcaption>
+                            </figure>
+                            <div class="home-season-copy">
+                                <h3>Summer: Songs from the edges</h3>
+                                <p>As breeding birds raise young, brushy openings and hedgerows are good places to slow down and listen.</p>
+                                <p class="home-season-note"><strong>What to watch for:</strong> Look for an Indigo Bunting singing from an exposed perch. In summer, buntings also hunt insects to feed their growing young.</p>
+                                <a class="home-season-source" href="https://mdc.mo.gov/discover-nature/field-guide/indigo-bunting">MDC field guide: Indigo Bunting</a>
+                            </div>
+                        </article>
+                        <article class="home-season" id="season-fall">
+                            <figure>
+                                <div class="home-season-photo"><img src="images/home-phase-two/yellowrumpedwarbler.webp" alt="Yellow-rumped Warbler perched on the tip of a twig" loading="lazy" decoding="async"></div>
+                                <figcaption>Yellow-rumped Warbler</figcaption>
+                            </figure>
+                            <div class="home-season-copy">
+                                <h3>Fall: A second wave of travelers</h3>
+                                <p>Southbound migrants pass through Missouri again. The birds you see may change from one visit to the next.</p>
+                                <p class="home-season-note"><strong>What to watch for:</strong> Watch for Yellow-rumped Warblers in trees and shrubs. They are common Missouri migrants in both spring and fall.</p>
+                                <a class="home-season-source" href="https://mdc.mo.gov/discover-nature/field-guide/yellow-rumped-warbler">MDC field guide: Yellow-rumped Warbler</a>
+                            </div>
+                        </article>
+                        <article class="home-season" id="season-winter">
+                            <figure>
+                                <div class="home-season-photo"><img src="images/home-phase-two/baldeagle.webp" alt="Adult Bald Eagle in flight with its white head and tail visible" loading="lazy" decoding="async"></div>
+                                <figcaption>Bald Eagle</figcaption>
+                            </figure>
+                            <div class="home-season-copy">
+                                <h3>Winter: Life along open water</h3>
+                                <p>Missouri’s rivers and lakes offer winter foraging habitat for Bald Eagles, including birds that migrate here for the season.</p>
+                                <p class="home-season-note"><strong>What to watch for:</strong> Scan perches and shorelines near open water for eagles. Watch from a distance so they can feed undisturbed.</p>
+                                <a class="home-season-source" href="https://mdc.mo.gov/discover-nature/field-guide/bald-eagle">MDC field guide: Bald Eagle</a>
+                            </div>
+                        </article>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section class="home-discover" aria-labelledby="discover-title">
         <div class="discover-inner">
         <p class="phase-kicker">Missouri’s avian world</p>
         <h2 id="discover-title">Welcome to Missouri Birding Guide</h2>
