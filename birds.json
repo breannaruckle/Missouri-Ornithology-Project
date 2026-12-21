@@ -378,18 +378,20 @@
   "name": "Purple Finch",
   "scientific": "Haemorhous purpureus",
   "image": "images/birds/purplefinch.jpg",
-  "description": "The Purple Finch is a rosy-colored songbird that appears irregularly in winter. Males are washed in raspberry tones, while females are streaked brown. Despite its name, it is more red than purple.",
+  "description": "The male isn’t purple like a violet. His head, chest, and much of the back look washed with raspberry red, with relatively little dark streaking down the sides. A male House Finch generally concentrates its red around the head and upper chest and keeps heavier brown flank streaks. Female and young Purple Finches may show no red; check for their strong pale eyebrow and dark jaw stripe. A fairly thick bill and a distinctly notched tail help round out the identification. Listen for a soft, quick call or a lively, slurred warble. Neither color nor call should carry the identification by itself.",
 
-  "behaviorDetails": "Purple Finches are social birds often seen in small flocks during winter. They forage for seeds and berries both in trees and at feeders.\n\nThey are considered irruptive, meaning their numbers vary year to year depending on food availability in northern forests.",
+  "behaviorDetails": "Purple Finches forage on the ground and in trees, prying into cones and cracking seeds with a stout, tapered bill. They also eat tree buds, fruit, and some insects. In a winter flock at a sunflower feeder, birds are worth checking one at a time: a streaky brown bird might be a Purple Finch even if the brightest red male nearby is a House Finch. The same bill that makes quick work of a sunflower hull is useful in the canopy, where a finch can pick between cone scales.\n\nMissouri isn’t a regular breeding area. Farther north, the female generally builds a twig-and-rootlet cup in a tree, often a conifer. She incubates for about 13 days, and both adults feed nestlings until they leave around two weeks after hatching. Don’t take the global Least Concern label as proof that numbers never fall: Cornell summarizes a long-term continental survey decline even though the bird can still be conspicuous during a local influx.",
 
-  "habitatDetails": "They breed in coniferous and mixed forests but move south during winter in search of food.\n\nThey are frequently found at feeders during irruption years, especially where sunflower seeds are available.",
+  "habitatDetails": "The state checklist calls it a common migrant and uncommon winter resident. Check woodland margins, farmsteads, parks, and neighborhood feeders from fall into spring; the numbers you see can vary considerably from one winter to the next. A reddish finch at a Missouri feeder in midsummer is much more likely to be a House Finch.",
 
   "type": "Songbird",
   "season": "Irruptive",
-  "habitat": "Forests, feeders",
-  "diet": "Seeds, berries",
-  "behavior": "Irruptive, social",
-  "nesting": "Trees"
+  "habitat": "Woods, edges, and feeders",
+  "diet": "Seeds, buds, fruit, and insects",
+  "behavior": "Cracks seeds; flocks in winter",
+  "nesting": "Tree cup, often in conifer",
+  "shortDescription": "At a winter feeder, look for raspberry color across a male’s head and back, or a brown finch with a pale eyebrow and a dark streak beside the throat.",
+  "conservation": "IUCN Least Concern"
 },
 {
   "name": "Red-breasted Nuthatch",
@@ -484,52 +486,58 @@
   "name": "Brown Creeper",
   "scientific": "Certhia americana",
   "image": "images/birds/browncreeper.jpg",
-  "description": "The Brown Creeper is a small, well-camouflaged bird that blends perfectly with tree bark. It is known for its unique habit of spiraling up tree trunks while searching for insects. Its thin, curved bill allows it to probe into bark crevices with precision.",
+  "description": "A Brown Creeper looks almost stitched into the trunk. Its brown, streaked back matches rough bark, and its narrow, downcurved bill can seem to disappear against the same background. Look for a white belly as it changes sides or angles out from the tree. Its long, stiff tail braces against the bark, like a woodpecker’s. A nuthatch has a grayer back and often works headfirst downhill without leaning on its tail. The creeper’s very high, thin calls are easy to miss; its short, delicate song is a better possibility on breeding grounds than during a Missouri winter walk.",
 
-  "behaviorDetails": "Brown Creepers forage by starting at the base of a tree and spiraling upward, picking insects from the bark as they go. Once they reach the top, they fly down to another tree and repeat the process.\n\nThey are quiet and inconspicuous, often overlooked due to their camouflage. Their high-pitched calls are subtle and can be difficult to detect.",
+  "behaviorDetails": "A typical search starts near the base of a tree. The bird climbs around the trunk in a loose spiral, slipping the tip of its bill into crevices for spiders, insect eggs, and other small prey. At the top of its search it usually flies low to another tree and starts again. If you lose one on a trunk, look toward the foot of a nearby large tree rather than continuing to search the canopy. This is a good example of two species sharing the same tree but searching it in different ways.\n\nMissouri nesting records are exceptional; MDC highlights Mississippi River island forests north of St. Louis as promising breeding habitat. A nest is often tucked behind a loose flap of bark on a dead or dying trunk, with the nest supported in the gap. The female incubates about 14–17 days and both adults feed the young, which typically leave in about two weeks. Large living trees and standing dead ones provide different resources; preserving one does not replace the other.",
 
-  "habitatDetails": "They inhabit mature forests with large trees that provide ample bark for foraging.\n\nIn winter, they can be found in mixed woodlands and sometimes join mixed-species flocks. Their reliance on tree bark makes forested habitats essential.",
+  "habitatDetails": "Creepers pass through wooded areas statewide in spring and fall. Fewer remain in winter, with birds more widespread in the southern third of the state. MDC notes that in January cold snaps some appear to shift from upland forests into wooded river and stream valleys. Try mature woods with big, rough-barked trunks and watch each trunk for movement before stepping on to the next.",
 
   "type": "Songbird",
   "season": "Winter",
-  "habitat": "Forests",
-  "diet": "Insects",
-  "behavior": "Tree-climbing",
-  "nesting": "Tree bark crevices"
+  "habitat": "Mature woods and river forests",
+  "diet": "Bark insects, larvae, and spiders",
+  "behavior": "Spirals up tree trunks",
+  "nesting": "Cup behind loose bark",
+  "shortDescription": "Look for a flake of bark that seems to climb uphill, then flies down to the base of the next tree to start over.",
+  "conservation": "IUCN Least Concern"
 },
 {
   "name": "Winter Wren",
   "scientific": "Troglodytes hiemalis",
   "image": "images/birds/winterwren.jpg",
-  "description": "The Winter Wren is a tiny, round-bodied bird with a very short tail and a surprisingly loud, complex song. Its rich, musical voice contrasts with its small size, making it a remarkable species to hear in dense forests.",
+  "description": "Look down, not up. A Winter Wren is a tiny, rounded bird with a very short upright tail, a fine bill, and brown barring that continues across the flanks and tail. The eyebrow is faint compared with the bold white eyebrow of the larger Carolina Wren. The Winter Wren’s short body and tail are also useful when separating it from a Northern House Wren. On a Missouri winter walk, a sharp double call is a more likely clue than the long, remarkably intricate song associated with the breeding season.",
 
-  "behaviorDetails": "Winter Wrens are highly secretive and prefer to stay hidden in dense vegetation. They forage close to the ground, searching for insects among roots, logs, and leaf litter.\n\nDespite their secretive nature, males produce loud, intricate songs that echo through the forest. These songs are among the most complex of any North American bird.",
+  "behaviorDetails": "It moves through a brushpile more like a mouse than a bird, disappearing into one opening and turning up in another. Instead of chasing larger flying insects, it searches low roots, decaying wood, and the folds of streambanks for small prey such as beetles, larvae, spiders, and mites. The slight body-bobbing after a hop is a useful clue when all you can see is a brown shape. Pause near the edge of a logjam; the bird often comes back into view without needing to be flushed.\n\nOn northern and Appalachian breeding grounds, males may build more than one mossy, roofed nest. The female chooses a site, often tucked into a decaying log, bank, or exposed root mass, and incubates for about two weeks. Sources put nest departure around two to nearly three weeks after hatching. The same downed wood that helps conceal a breeding nest elsewhere gives a winter visitor a place to hide and forage here. Leaving fallen branches in out-of-the-way places helps keep that small-scale variety on the forest floor.",
 
-  "habitatDetails": "They prefer dense forests with thick undergrowth, fallen logs, and moist environments.\n\nDuring winter, they are found in sheltered areas such as brush piles and wooded ravines where they can find protection and food.",
+  "habitatDetails": "The Missouri checklist calls it an uncommon migrant and an uncommon winter resident in southern Missouri, but rare in winter farther north. Seek sheltered ravines, wooded creek bottoms, dense brush, and places with downed trunks or undercut banks. An Ozark creek edge with roots hanging over the water offers the kind of layered cover to scan slowly. Summer records are exceptional and are not evidence of regular breeding here.\n\nTaxonomy note: The guide currently stores Troglodytes hiemalis. The 2026 Clements update and Missouri checklist now use Nannus hiemalis for the same species. No data has been changed.",
 
   "type": "Songbird",
   "season": "Winter",
-  "habitat": "Dense forests",
-  "diet": "Insects",
-  "behavior": "Secretive, vocal",
-  "nesting": "Ground cavities"
+  "habitat": "Brushy ravines and creek woods",
+  "diet": "Insects, spiders, and other small prey",
+  "behavior": "Searches roots and downed wood",
+  "nesting": "Domed moss nest or cavity",
+  "shortDescription": "A thumb-sized brown bird with its tail cocked high slips through roots and fallen wood, often giving its presence away with two sharp ticks.",
+  "conservation": "IUCN Least Concern"
 },
 {
   "name": "Yellow-rumped Warbler",
   "scientific": "Setophaga coronata",
   "image": "images/birds/yellowrumpedwarbler.jpg",
-  "description": "The Yellow-rumped Warbler is one of the most widespread warblers and one of the few that can be seen in winter. It has gray plumage with distinctive yellow patches on its sides and rump, making it easy to identify.",
+  "description": "Missouri birds are usually the white-throated Myrtle form. Spring males show crisp gray and black with yellow on the rump and sides, while many fall and winter birds look browner. Wait for the bird to turn or flick its tail to check the rump. A short, hard check call often gives away a feeding flock.\n\nCheck the rump when the bird turns rather than trusting the face alone. A fall bird may have so little yellow on its side that it looks like an ordinary brown streaked songbird head-on. The bright patch above the tail can persist through that seasonal change. In a flock, a burst of calls often comes as several birds move to the next tree.",
 
-  "behaviorDetails": "These warblers are highly active, constantly moving through trees and shrubs in search of insects. In winter, they switch to eating berries, which allows them to survive in colder climates.\n\nThey are often seen flicking their tails and making short flights between branches. Their adaptability makes them more resilient than many other warbler species.",
+  "behaviorDetails": "This is mainly a migration and winter bird in Missouri, not a regular local breeder. In the breeding range, the female builds a cup on a conifer branch, and adults feed the nestlings insects. Young leave the cup before becoming fully independent. Present that as breeding-range behavior, not as something visitors should expect to see in Missouri.",
 
-  "habitatDetails": "They inhabit a wide range of environments including forests, parks, and suburban areas.\n\nDuring winter, they are commonly found in areas with berry-producing plants such as wax myrtle and juniper.",
+  "habitatDetails": "It’s common on passage, with spring and fall peaks, and winters most regularly in southern Missouri. Search woodland edges or stands with fruiting eastern red cedars. Insects are important when available; birds may make brief sallies from a branch. In cooler months they switch toward fruit, including the cedar’s fleshy cones. A fruiting tree with birds moving in and out is worth watching.\n\nMDC describes April and October passage peaks. In a warm spring spell, look for birds picking insects from foliage and sometimes dashing out to catch them in the air. In fall and winter, search eastern red cedars with fruitlike cones or the edges of other fruit-bearing cover; birds in the south are more regular through winter than those in the north. Their reliance on fruit isn’t just a response to fewer insects. They can digest waxy coatings that make foods like bayberries less accessible to many other warblers.\n\nIts ability to eat waxy fruits gives it options when cold weather makes insects scarce. That helps explain why this warbler can linger much farther north in winter than many of the brightly colored warblers that pass through Missouri.\n\nA red cedar along a Missouri woodland edge is both shelter and a winter food source. If you watch the same tree through October and then again in January, you can see how local habitat serves two different roles: a stopover refueling site for migrating birds and a potential winter pantry for birds that stay. Seeing fewer birds in January doesn’t mean the tree has become less valuable.",
 
   "type": "Songbird",
   "season": "Winter",
-  "habitat": "Forests, parks",
-  "diet": "Insects, berries",
-  "behavior": "Active",
-  "nesting": "Trees"
+  "habitat": "Woodland edges & cedars",
+  "diet": "Insects & fruit",
+  "behavior": "Flocks; gleans & sallies",
+  "nesting": "Conifer cup; breeds mainly north",
+  "shortDescription": "Even in dull winter plumage, watch for a flash of yellow above the tail. This warbler can switch from insects to fruit, including eastern red cedar cones.",
+  "conservation": "Least Concern globally"
 },
 
 {
@@ -554,35 +562,39 @@
   "name": "Northern Shoveler",
   "scientific": "Spatula clypeata",
   "image": "images/birds/northernshoveler.jpg",
-  "description": "The Northern Shoveler is a distinctive duck recognized by its oversized, spoon-shaped bill, which is specially adapted for filtering food from the water. Males display striking breeding plumage with a green head, white chest, and chestnut sides, while females are mottled brown for camouflage. This species is most often seen in shallow wetlands where it feeds in groups. Its unusual bill and feeding style make it one of the easiest ducks to identify, even from a distance.",
+  "description": "Start with the bill. It widens toward the tip, making even a mottled brown female recognizable. A breeding male pairs that big black bill with a glossy green head, white chest, and chestnut sides. Both sexes flash pale blue forewings in flight, a mark they share with Blue-winged Teal. The bill is the better clue. Females quack; males give short, nasal notes.",
 
-  "behaviorDetails": "Northern Shovelers feed by sweeping their bills through the water, filtering out small aquatic organisms such as insects, crustaceans, and plant material.\n\nThey are often seen feeding in groups and may swim in circles together to stir up food, increasing feeding efficiency. This cooperative behavior is unusual among ducks and makes them interesting to observe.",
+  "behaviorDetails": "The female lines a shallow depression with plant material and down and incubates for about three to four weeks. Young can follow her to water within hours, when they are still only downy swimmers, and don’t fly until about eight weeks later. Cover next to the shallows gives young birds somewhere to retreat while the hen tends them.",
 
-  "habitatDetails": "They prefer shallow wetlands, marshes, and flooded fields where water is rich in food sources.\n\nThey are most commonly seen in Missouri during migration, when they stop in suitable wetlands to rest and feed before continuing their journey.",
+  "habitatDetails": "Shovelers are common Missouri migrants in spring and fall. Some stay through winter, but not in the numbers seen on passage. Look in shallow marshes and flooded wetlands. They take tiny crustaceans, aquatic insects, and seeds. Comb-like ridges inside the bill retain food while water drains out. A bird sweeping its head sideways is feeding, not simply drinking.\n\nIn spring, check the flooded edges of Missouri marsh pools for drakes whose white chests and chestnut flanks contrast with a Mallard’s gray sides. The broad bill is still there when bright breeding colors fade. In fall, use its shape first, particularly when looking through a mixed flock of brown ducks. Open shallow water is important for any winter birds that stay; the ducks’ food is within reach near the surface, not on the bottom of a deep lake.\n\nThe tiny animals they strain from the water help explain why two equally wet pools might not be equally useful. A shoveler sweeps the same shallow patch over and over, bringing the fine ridges of its bill into contact with suspended food. Compare that sideways motion to a teal picking at the surface or a Bufflehead disappearing completely. Food that looks invisible from shore can organize a whole flock’s behavior.",
 
   "type": "Waterfowl",
   "season": "Migratory",
-  "habitat": "Wetlands, marshes",
-  "diet": "Aquatic plants, invertebrates",
-  "behavior": "Surface feeding",
-  "nesting": "Ground near water"
+  "habitat": "Shallow marshes",
+  "diet": "Seeds & tiny aquatic animals",
+  "behavior": "Filters food with bill",
+  "nesting": "Hidden ground nest",
+  "shortDescription": "Watch for the duck with a spoon for a bill, sweeping it through shallow water or circling with its neighbors to stir up breakfast.",
+  "conservation": "Least Concern globally"
 },
 {
   "name": "Blue-winged Teal",
   "scientific": "Spatula discors",
   "image": "images/birds/bluewingedteal.jpg",
-  "description": "The Blue-winged Teal is a small, fast-moving duck known for the pale blue patch on its wings, which is especially visible in flight. Males also feature a bold white crescent on the face, while females are more subtly patterned. This species is one of the earliest migrants, often arriving in spring before many other waterfowl. It prefers shallow wetlands and is commonly seen in groups during migration.",
+  "description": "The breeding male wears a white crescent between bill and eye against a slate-gray head. Females are mottled brown, often with a dark eye line and paler area near the bill. Both sexes flash pale blue forewings, unlike Green-winged Teal. A male gives high peeps; the female quacks.",
 
-  "behaviorDetails": "Blue-winged Teal are dabbling ducks that feed by tipping forward in the water to reach submerged plants and insects.\n\nThey are quick, agile fliers and often move in tight flocks. During migration, they travel long distances and may gather in large numbers in suitable wetland habitats.",
+  "behaviorDetails": "A hen conceals the scrape in vegetation on dry ground, but the young need nearby water almost immediately. Incubation lasts just over three weeks. Within a day of hatching they can follow her out and start to feed. First flight comes at about six to seven weeks, and the brood may already be on its own before it can fly. That sequence differs markedly from a nestbound songbird that gets fed until after it fledges.",
 
-  "habitatDetails": "They prefer shallow wetlands, marshes, and flooded fields with abundant vegetation.\n\nThey are most often seen in Missouri during spring and fall migration, using wetlands as stopover sites to rest and refuel.",
+  "habitatDetails": "Look at the vegetated margins of Missouri ponds and shallow marshes. Teal are common on passage, and southbound birds often move early in fall, so September can tell you more about their migration than a midwinter visit. They skim or tip up for seeds, small crustaceans, and aquatic insects and larvae rather than routinely diving.\n\nMDC places the first fall movement around late August with a usual peak around mid-September. The birds tend to cross Missouri relatively late in spring. While preparing to lay, females take a greater proportion of animal food than birds on the wintering grounds, where seeds can form much of the diet. Watch a flock use soft mud and flooded plant stems, on the margin rather than far offshore. MDC seasonal note.\n\nThe teal’s small body and rapid wingbeats give a departing flock a busy look. It can spring up from near the surface without needing the running start of a diving duck. A wetland with an open launch area, a fringe of protective vegetation, and a soft muddy feeding edge offers several functions a bare, steep-sided pond might not.",
 
   "type": "Waterfowl",
   "season": "Migratory",
-  "habitat": "Wetlands",
-  "diet": "Seeds, aquatic insects",
-  "behavior": "Dabbling",
-  "nesting": "Ground"
+  "habitat": "Vegetated shallows",
+  "diet": "Seeds & small invertebrates",
+  "behavior": "Dabbles at surface",
+  "nesting": "Grassy ground nest",
+  "shortDescription": "A little duck with a white crescent on the spring male’s face and sky-blue wing patches that flash when a flock lifts off.",
+  "conservation": "Least Concern globally"
 },
 {
   "name": "Least Sandpiper",
@@ -605,18 +617,20 @@
   "name": "Spotted Sandpiper",
   "scientific": "Actitis macularius",
   "image": "images/birds/spottedsandpiper.jpg",
-  "description": "The Spotted Sandpiper is a small, distinctive shorebird known for its spotted underparts during breeding season and its constant tail-bobbing motion. It is commonly found along streams, lakes, and ponds, where it walks along the shoreline searching for food. Its unique movement pattern makes it easy to identify even from a distance.",
+  "description": "Breeding adults have dark spots on a white underside; fall birds can be nearly plain below. Look for a white wedge rising in front of the folded wing. In flight, stiff, shallow wingbeats just above the water and a sharp, repeated weet help distinguish it from other shorebirds.\n\nWatch one bird for a minute before trying to see its spots. The repeated rear-end bob follows it from rock to rock, even when its breast is plain. Compare a Solitary Sandpiper: it also turns up alone beside freshwater, but the Spotted’s white shoulder wedge and stiff-winged skim along the bank give you more to work with than whether the bird is by itself.",
 
-  "behaviorDetails": "Spotted Sandpipers are active foragers that walk along shorelines, picking insects and small aquatic prey.\n\nTheir constant tail bobbing is a defining behavior and may help with balance or communication. They are often solitary but may gather in small groups during migration.",
+  "behaviorDetails": "The nest is a shallow scrape on the ground near water, often tucked into vegetation. The female may mate with more than one male and lay separate clutches; males usually incubate and tend the brood in that arrangement. The downy chicks can walk and pick up food soon after hatching but still depend on an adult for warmth and protection.",
 
-  "habitatDetails": "They inhabit lakeshores, riverbanks, and streams where shallow water meets open ground.\n\nThey prefer areas with scattered vegetation and clear shoreline access, allowing them to forage effectively.",
+  "habitatDetails": "In Missouri it’s a common migrant and an uncommon summer resident. Check the gravel edges of Ozark streams, exposed riverbanks, or reservoir shorelines during passage. It picks up insects and other small prey from wet rock, mud, and shallow water. The narrow strip where water meets land can be more productive than the middle of a mudflat. A winter sighting would be exceptional here.\n\nMDC puts its ordinary Missouri window from April through the end of September. Spring birds are moving north, but some stay to breed. In summer, look where gravel and low bank cover lie close together; birds using a stream in June aren’t necessarily doing the same thing as September birds stopping to feed. Late in the season, when the familiar spots disappear, that habit of patrolling a shoreline remains useful. A sandpiper can also work floating debris or dart at an insect, not just probe in mud.\n\nA shoreline with both bare patches and low cover offers different things at once: exposed feeding ground and places for a nest or chicks to hide. Watching from a little distance keeps the bird’s rapid alarm flight from being the only behavior you see.\n\nThis is one of the shorebirds that regularly breeds in the state, yet it usually nests on land near water, not in the wet substrate where it feeds. A rising waterline can change which bank is useful for feeding even if there is still cover farther up. Keeping some natural bank structure gives the bird more options than a uniform riprap or mown edge. MDC shorebird habitat guide.",
 
   "type": "Shorebird",
   "season": "Summer",
-  "habitat": "Streams, lakeshores",
-  "diet": "Insects, crustaceans",
-  "behavior": "Tail bobbing",
-  "nesting": "Ground"
+  "habitat": "Stream & lake edges",
+  "diet": "Insects & small aquatic prey",
+  "behavior": "Tail-bobs while walking",
+  "nesting": "Ground scrape",
+  "shortDescription": "Look for a small shorebird that bobs its tail as it walks. The dark belly spots are seasonal, but the bobbing and low flight over water still give it away when the spots fade.",
+  "conservation": "Least Concern globally"
 },
 {
   "name": "Whooping Crane",
@@ -641,35 +655,39 @@
   "name": "Mississippi Kite",
   "scientific": "Ictinia mississippiensis",
   "image": "images/birds/mississippikite.jpg",
-  "description": "The Mississippi Kite is a sleek, graceful raptor known for its buoyant flight and soft gray coloration that gives it an almost ghostlike presence in the sky. It is most often seen gliding effortlessly over open landscapes, rarely flapping its wings as it rides warm air currents. Unlike many birds of prey, it feeds primarily on insects, catching them mid-air with precision and agility. During the summer months, it becomes a familiar sight in parts of Missouri, especially where insect populations are high. Its calm, floating flight style and narrow wings make it easy to distinguish from bulkier hawks. Though elegant in appearance, it is a highly capable hunter perfectly adapted to life in the air. Its presence signals healthy insect populations and open habitat conditions.",
+  "description": "An adult looks pale gray around the head against a darker gray body and a dark tail. Its long, narrow, pointed wings and quick changes in direction may suggest a falcon, but its flight often has a buoyant, surprisingly effortless quality. Young birds are streakier below and have a barred tail. Use the whole silhouette: a gray male Northern Harrier has a conspicuous white rump and usually searches low over open ground, while the kite often works the air above the canopy. The kite’s high, two-part whistle falls away at the end and can sound like a squeaky toy.",
 
-  "behaviorDetails": "Mississippi Kites are highly aerial hunters that spend most of their day in flight. They glide, swoop, and twist through the air as they capture flying insects, often consuming them while still airborne.\n\nDuring the breeding season, they may nest in loose colonies and become surprisingly defensive. Adults will sometimes dive at intruders, including humans, who approach too closely to nesting areas, showing a more aggressive side despite their otherwise graceful nature.",
+  "behaviorDetails": "Aerial maneuvers may be part of courtship, but flight alone is not enough to distinguish display from hunting. In the Missouri region, kites can nest in loose groups in mature bottomland trees. Both adults build a twig platform, line it with leaves, and share about a month of incubation. Chicks can clamber onto adjacent branches before making their first flights at around five weeks. Adults continue to supply food beyond first flight, with Audubon reporting feeding for at least eight weeks after hatching.",
 
-  "habitatDetails": "They prefer open woodlands, prairies, and suburban areas where scattered trees provide nesting sites and open skies allow for efficient hunting.\n\nIn recent years, they have adapted well to urban environments and may nest in residential neighborhoods with tall trees. They migrate to South America during the winter, traveling long distances between seasonal habitats.",
+  "habitatDetails": "The Missouri checklist calls it a localized, uncommon summer resident, not a bird equally likely across the state. The Mississippi River valley is the main place to look, especially where mature bottomland trees meet fields or open water. There are also localized reports along the western edge of Missouri. The species can occur from late April through late September; use late May through August as a stronger window. An individual may circle and dart after a cicada or large beetle, grasping it in midair; several can share especially productive airspace. Grasshoppers also appear on the menu. In the colder part of our year the birds are mostly far away in South American wintering areas, rather than switching to a winter hunting strategy in Missouri.\n\nOpen sky above a field is useful for hunting, but it cannot supply a mature nest tree. Preserving both feeding airspace and river-bottom woodland maintains the combination this kite uses here. The Gran Chaco and nearby Pantanal are important farther south, so a local breeding site is only one link in its annual cycle.",
 
   "type": "Raptor",
   "season": "Summer",
-  "habitat": "Open woodlands",
-  "diet": "Insects",
-  "behavior": "Aerial feeding",
-  "nesting": "Trees"
+  "habitat": "River-bottom woods and openings",
+  "diet": "Mostly large insects",
+  "behavior": "Catches insects in flight",
+  "nesting": "Twig platform in trees",
+  "shortDescription": "A slate-gray raptor floats above riverside trees, then snaps into a tight turn and grabs a flying insect with its feet.",
+  "conservation": "Global Least Concern; Missouri S3 ( · MDC 2026 concern checklist)"
 },
 {
   "name": "Broad-winged Hawk",
   "scientific": "Buteo platypterus",
   "image": "images/birds/broadwingedhawk.jpg",
-  "description": "The Broad-winged Hawk is a compact and powerful raptor best known for its spectacular migratory behavior. It has broad wings and a distinctive banded tail that make it recognizable in flight. During migration, it forms massive groups called “kettles,” where hundreds or even thousands of birds circle together on rising air currents. This dramatic movement is one of the most impressive natural spectacles in North America. Outside of migration, however, the species is surprisingly secretive and difficult to observe. It spends much of its time hidden within forest canopies, hunting quietly. Its dual nature as both a social migrant and solitary forest hunter makes it especially fascinating.",
+  "description": "An adult is compact for a broad-winged soaring hawk, with a short tail, pale underwings edged in dark, and bold black and white tail bands. The bands are easiest to see when the bird spreads its tail into a fan. A juvenile trades the adult’s neat pattern for finer tail bands and brown streaks below; the adult’s crisp dark trailing edge also isn’t as evident. Check proportions before reaching for a color clue: an adult Red-tailed Hawk is bigger and heavier looking, and not every Red-tail has a red tail. In quiet woods, listen for a thin, two-part whistle that sounds surprisingly small for a hawk.",
 
-  "behaviorDetails": "Broad-winged Hawks rely heavily on thermal updrafts to travel long distances during migration. They circle upward in spirals before gliding to the next rising current, conserving energy over long journeys.\n\nWhen not migrating, they are more solitary and hunt from perches within forests. They feed on small mammals, amphibians, and reptiles, often swooping down quickly to capture prey.",
+  "behaviorDetails": "Pairs may circle and call together early in the breeding season, sometimes breaking into a steep dive. They build a stick platform or refurbish a previous nest, often at a fork in the lower part of a large tree. Eggs hatch after about a month. At first the female stays close to the chicks while the male supplies food. Young may climb onto branches several days before they can fly, generally at about five to six weeks. Once airborne, they still have to learn how to hunt.",
 
-  "habitatDetails": "They prefer dense forests for breeding, where thick canopy cover provides protection and nesting opportunities.\n\nDuring migration, they are commonly seen over open areas such as ridgelines, valleys, and fields where thermals are strongest. These locations make them easier to observe during their seasonal movements.",
+  "habitatDetails": "Passage can bring these hawks across the state, especially in forested country. The last week of April and the third week of September are windows MDC highlights, not fixed dates. From a clearing with a broad view, scan above the tree line on a morning when warming air can build into thermals. In summer, breeding is much more localized: the Ozarks and Ozark Border have the strongest Missouri association, with scattered records elsewhere and few in the north. A hunting bird can wait on a branch near an opening and drop on a frog, toad or small rodent. Insects and reptiles also enter the diet. The flock overhead and the still hunter at a woodland opening are the same bird in very different circumstances.\n\nA migration kettle forms when many hawks use the same rising air to gain altitude; from the top they can glide onward. A large flight does not mean hundreds of nesting pairs live beneath it. Large forest tracts still matter for quiet breeding sites in Missouri, and wooded habitat matters again in Central and South America, where these birds spend winter.",
 
   "type": "Raptor",
   "season": "Migratory",
-  "habitat": "Forests",
-  "diet": "Small mammals, amphibians",
-  "behavior": "Soaring, migratory",
-  "nesting": "Trees"
+  "habitat": "Woods and forest openings",
+  "diet": "Amphibians, rodents, insects",
+  "behavior": "Perch hunter; migrates in kettles",
+  "nesting": "Tree-fork stick platform",
+  "shortDescription": "A compact forest hawk with a high, two-part whistle. On migration, dozens or hundreds may circle together on a column of rising warm air.",
+  "conservation": "Global Least Concern (Audubon)"
 },
 {
   "name": "Short-eared Owl",
@@ -805,35 +823,39 @@
   "name": "Tennessee Warbler",
   "scientific": "Leiothlypis peregrina",
   "image": "images/birds/tennesseewarbler.jpg",
-  "description": "The Tennessee Warbler is a small, plain-colored songbird that lacks the bold markings of many other warblers but makes up for it with energy and abundance. It has olive-green upperparts and a pale underside, giving it a simple appearance. Despite its name, it does not breed in Tennessee, instead nesting in northern forests and passing through Missouri during migration. It is often seen in large numbers, especially in areas where insect populations are high. Its sharp, distinctive call helps birdwatchers identify it even when it is hidden among leaves. Its understated appearance hides a highly active and adaptable bird.",
+  "description": "A spring male has a gray head, greenish back, pale eyebrow, and a mostly whitish underside. Females and fall birds often look greener or yellower, which makes color alone a poor test. Look at the feathers just under the base of the tail: they remain white or nearly white, unlike the yellow undertail of an Orange-crowned Warbler. A Nashville Warbler’s sharp eye ring is more complete and obvious. The Tennessee’s song runs through several distinct rhythmic phrases, usually finishing in a faster, repeated burst. Use the pattern if you hear a singing spring bird; in a fall flock, study the eyebrow and undertail instead.",
 
-  "behaviorDetails": "Tennessee Warblers are active foragers that move quickly through foliage in search of insects. They use short flights and rapid movements to cover large areas efficiently.\n\nDuring migration, they may gather in large numbers in areas with abundant food, making them one of the more noticeable warblers despite their plain appearance.",
+  "behaviorDetails": "This bird often works the fine branches at the outer edge of the canopy, peering among leaves and clinging upside down when an insect is just out of reach. Spruce budworm and other caterpillars are important in the northern breeding range. Farther south on its wintering grounds, it also eats fruit and takes nectar. It can pierce the base of a tubular flower, reaching the nectar without brushing the parts that normally transfer pollen. That behavior is described from tropical winter habitat, not as something to expect on a Missouri bird walk.\n\nIt nests in boreal forest farther north, often near mossy or shrubby ground. The female conceals a grass cup beneath vegetation and incubates around 11–12 days. Audubon notes that nestling care and the timing of departure from the nest are not well documented, so there’s no reliable independence timeline to give here. Northern breeding numbers can respond sharply to budworm outbreaks, one example of how a pulse of food in one part of the range can shape success for a bird we meet only briefly in another.",
 
-  "habitatDetails": "They prefer forests and wooded areas during migration, especially those with dense foliage and high insect availability.\n\nThey breed in northern forests and rely on these habitats as stopover points during their long migrations between breeding and wintering grounds.",
+  "habitatDetails": "The checklist lists Tennessee Warbler as a common migrant. Look during spring and fall passage in leafy woods and wooded borders, especially where you can view the outer branches or see across a gap into the canopy. Don’t infer a Missouri breeding colony from a conspicuous spring group, or a Tennessee breeding range from the bird’s name.",
 
   "type": "Songbird",
   "season": "Migratory",
-  "habitat": "Forests",
-  "diet": "Insects",
-  "behavior": "Active",
-  "nesting": "Ground"
+  "habitat": "Leafy woods and wooded edges",
+  "diet": "Insects; also winter fruit and nectar",
+  "behavior": "Gleans outer canopy foliage",
+  "nesting": "Concealed boreal ground cup",
+  "shortDescription": "A small canopy warbler with a fine, pointed bill and a pale eyebrow. Look for white feathers under the tail, even when a fall bird looks yellow-green overall.",
+  "conservation": "IUCN Least Concern"
 },
 {
   "name": "Nashville Warbler",
   "scientific": "Leiothlypis ruficapilla",
   "image": "images/birds/nashvillewarbler.jpg",
-  "description": "The Nashville Warbler is a small but energetic songbird that often goes unnoticed despite being fairly common during migration. It has a soft gray head, olive-green back, and bright yellow underparts that give it a gentle but distinctive appearance. Unlike more boldly patterned warblers, it relies on movement and behavior rather than bright markings to stand out. It moves quickly through vegetation, making brief appearances before disappearing again into leaves and branches. This species is most often encountered during spring and fall migration, when it passes through Missouri in search of food and suitable stopover habitats. Its subtle beauty and constant motion make it a rewarding species for patient observers who take the time to watch closely.",
+  "description": "A well-marked Nashville has a neat gray hood, a sharp white eye ring, an olive back, and a yellow throat. The belly can show a contrasting paler patch. The adult male’s rusty crown spot is usually hidden, so don’t wait to see it. Against a Tennessee Warbler, the full ring around the eye and yellow throat are especially helpful; a Tennessee often shows a pale eyebrow instead. The Nashville’s song often has two distinct sections, a series of repeated phrases followed by a quicker trill. On fall passage, expect to identify most birds from plumage and movement rather than a full song.",
 
-  "behaviorDetails": "Nashville Warblers are highly active and rarely remain still for long periods. They forage by moving quickly through shrubs and low tree branches, picking insects from leaves and twigs with quick, precise movements. Their feeding style involves short hops and brief flights, allowing them to cover a large area efficiently.\n\nDuring migration, they frequently join mixed-species flocks, traveling alongside other warblers and small songbirds. This behavior provides added protection and increases feeding success. Despite their activity, they are relatively quiet birds and are often detected by movement rather than sound.",
+  "behaviorDetails": "This small warbler checks leaves and slender twigs for caterpillars, beetles, and other little arthropods. It often flicks its short tail as it works. Watch where a bird pauses: it may inspect the undersides or tips of leaves, sometimes hanging to reach a meal. Individual Nashville Warblers can feed at different heights, so a view in a sapling is useful supporting context, not a substitute for seeing the eye ring.\n\nBirds from the eastern breeding population nest farther north; there is also a western breeding population. The female builds a well-hidden open cup at ground level under low vegetation, padding it with finer material. Incubation lasts around 11–12 days. Both parents bring food to the nest, and young generally leave after about another 11 days; nest departure doesn’t establish the age of independence. MDC notes the species’ use of young, brushy forest on its breeding grounds. A Missouri woodland edge offers migrating birds a different resource: foliage with enough live prey to make a productive stop.",
 
-  "habitatDetails": "They prefer woodlands, forest edges, and areas with dense understory vegetation that provide both cover and abundant insect life. Shrubby growth and young trees are especially important for their feeding behavior.\n\nDuring migration, they are commonly found in parks, gardens, and suburban areas where trees and shrubs support insect populations. Their adaptability allows them to use a wide range of habitats as long as sufficient vegetation is present.",
+  "habitatDetails": "This is a common passage migrant in spring and fall, not an expected Missouri breeder. A winter sighting is exceptional. Search leafy woods, brushy borders, saplings in a woodland opening, and nearby second growth, especially where an active flock is moving from tree to tree. The name commemorates a bird recorded while passing through Tennessee; it does not tell you where the species raises its young.",
 
   "type": "Songbird",
   "season": "Migratory",
-  "habitat": "Woodlands",
-  "diet": "Insects",
-  "behavior": "Active, foraging",
-  "nesting": "Ground"
+  "habitat": "Leafy woods, brush, and young trees",
+  "diet": "Small insects and other arthropods",
+  "behavior": "Gleans foliage; flicks tail",
+  "nesting": "Concealed ground cup",
+  "shortDescription": "Look for a bright white eye ring set in a gray hood, above a yellow throat that flashes as the bird works through leafy twigs.",
+  "conservation": "IUCN Least Concern"
 },
 {
   "name": "Chestnut-sided Warbler",
@@ -992,15 +1014,17 @@
   "name": "White-crowned Sparrow",
   "scientific": "Zonotrichia leucophrys",
   "image": "images/birds/whitecrownedsparrow.jpg",
-  "description": "Boldly striped sparrow with black and white head markings. It is a common winter visitor and is often seen in open fields and brushy areas.",
-  "behaviorDetails": "White-crowned Sparrows forage on the ground for seeds and insects, often in small groups.\n\nThey are relatively bold and may be seen near feeders during winter months.",
-  "habitatDetails": "They prefer fields, brushy areas, and open habitats with nearby cover.\n\nThey are common across Missouri during winter, especially in rural and suburban environments.",
+  "description": "Watch the head, not just the color of the bill. Adults have bold black-and-white crown stripes, a plain gray chest, and a relatively long tail. Young birds show rusty brown and buff stripes instead, but keep the same clean chest and strong head pattern. A White-throated Sparrow generally has a clearer white throat patch and often a yellow spot in front of the eye, neither of which marks this bird. The song often begins with clear whistles and ends with buzzier notes; particular versions vary across the range. Few wintering birds deliver the full song regularly, so a good view of the face and breast is still the best evidence.",
+  "behaviorDetails": "Watch for a bird hopping backwards with both feet to uncover seeds beneath litter. In cool weather these sparrows eat many weed and grass seeds; insects are more prominent in the breeding season and in nestling food. Small flocks often feed on an open patch and retreat into dense brush when disturbed. If a flock drops out of sight, give it a minute: the boundary between a weedy patch and thick cover is often a better place to watch than the middle of either one.\n\nMissouri winter visitors breed elsewhere. Across the wider range, the nest is a grass-lined cup on or near the ground or in a low shrub. The female incubates about 11–14 days; both adults typically bring food to the chicks, which leave the nest roughly 7–12 days after hatching and still depend on adults at first. The weeks after fledging are also important for learning: a young male picks up the basics of his future song in the first few months. Different local versions show that song can work like a regional accent.",
+  "habitatDetails": "The checklist classifies White-crowned Sparrow as a common winter resident. MDC places its typical Missouri window from early October through mid-May, with noticeable movement in migration. Look around weedy fencelines, brushy parks, garden edges, and beneath feeders where seed falls close to cover. Finding it in the same state as a common breeding sparrow does not mean the two use Missouri in the same season.",
   "type": "Songbird",
   "season": "Winter",
-  "habitat": "Fields, brush",
-  "diet": "Seeds, insects",
-  "behavior": "Ground feeding",
-  "nesting": "Ground"
+  "habitat": "Brushy edges and weedy fields",
+  "diet": "Seeds and insects",
+  "behavior": "Scratches for seeds on ground",
+  "nesting": "Ground or low-shrub cup",
+  "shortDescription": "A large, gray-breasted sparrow with a striped crown. Adults wear crisp black and white; first-winter birds trade those colors for brown and buff.",
+  "conservation": "IUCN Least Concern"
 },
 {
   "name": "Lark Sparrow",
@@ -1075,13 +1099,17 @@
     "name": "Ring-necked Duck",
     "scientific": "Aythya collaris",
     "image": "images/birds/ringneckedduck.jpg",
-    "description": "Dark duck with a subtle neck ring. Common during migration.",
+    "description": "A male’s black back contrasts with gray sides and a narrow white wedge at the shoulder. The namesake cinnamon collar is hard to see; the light line near the bill tip is much easier. Females are brown with a pale eye ring. Compare a male Lesser Scaup’s lighter back in a mixed flock. Females give rough low notes and males may whistle softly.",
     "type": "Waterfowl",
     "season": "Migratory",
-    "habitat": "Wetlands",
-    "diet": "Plants, insects",
-    "behavior": "Diving",
-    "nesting": "Wetlands"
+    "habitat": "Marsh ponds & sloughs",
+    "diet": "Plants & invertebrates",
+    "behavior": "Dives; sometimes dabbles",
+    "nesting": "Nest in marsh plants",
+    "shortDescription": "Forget the neck ring: the peaked head and pale band on the bill are much easier clues to this dark-backed diving duck.",
+    "behaviorDetails": "On the northern breeding grounds, a female builds among marsh plants, sometimes on a floating mat. She incubates for around four weeks and takes her brood to water within about a day of hatching. Young catch much of their own food early, especially insects, and generally fly at seven to eight weeks. The hen may still be tending the brood until that point.",
+    "habitatDetails": "This is a common spring and fall migrant and an uncommon Missouri winter resident. Check sloughs, marsh ponds, and vegetated lakes. Though it dives, it often feeds in relatively shallow water near plants, taking seeds, other plant material, and aquatic invertebrates. It can also dabble.\n\nIn Missouri, look in spring and fall for arrivals on marsh ponds and check open water in the south during winter. MDC identifies Mingo National Wildlife Refuge and Duck Creek Conservation Area as winter options. Compare a Ring-necked Duck with a Lesser Scaup within one flock: the former’s back looks dark against gray sides, while the scaup has a paler back. The bill band often gives a quicker field mark than trying to see a cinnamon collar across a pond.\n\nThe combination of being a diver and preferring many shallow, plant-rich waters makes this species a good reminder that feeding styles aren’t the same as habitat labels. A ring-neck may find seeds below the surface not far from where a dabbling duck feeds above them. Emergent vegetation also gives resting birds and northern broods cover they can’t find in the center of a reservoir.",
+    "conservation": "Least Concern globally"
   },
   {
     "name": "Lesser Scaup",
@@ -1099,13 +1127,17 @@
     "name": "Bufflehead",
     "scientific": "Bucephala albeola",
     "image": "images/birds/bufflehead.jpg",
-    "description": "Small diving duck with a large white head patch. Seen in winter.",
+    "description": "A male looks black and white at a distance, but good light reveals purple and green on his round head. His large white patch runs across the back of the head; a male Common Goldeneye’s white spot is in front of the eye. Females and immature birds have smaller white cheek patches. They are often quiet away from breeding waters, so watch shape and head pattern.",
     "type": "Waterfowl",
     "season": "Winter",
-    "habitat": "Lakes",
-    "diet": "Aquatic insects",
-    "behavior": "Diving",
-    "nesting": "Tree cavities"
+    "habitat": "Lakes & slow rivers",
+    "diet": "Aquatic invertebrates",
+    "behavior": "Repeated short dives",
+    "nesting": "Old woodpecker cavity",
+    "shortDescription": "This tiny diving duck can disappear in a blink, leaving only a ripple where its rounded head and bright white patch were a moment ago.",
+    "behaviorDetails": "The hen lines the hole with down and incubates for about a month. Ducklings jump out within a day or two and follow her toward water. Flight is roughly 50–55 days away. Old Northern Flicker holes provide an opening small enough that some larger duck species can’t use it, making a preexisting cavity more than a convenient shelter.",
+    "habitatDetails": "Scan lakes, reservoirs, and slow stretches of river in fall and spring. Buffleheads are uncommon migrants and also winter locally on unfrozen water. They dive for snails, crustaceans, and aquatic insect larvae. If a bird seems to disappear altogether, keep watching the same general patch. The flock may be taking turns underwater.\n\nMDC reports spring numbers peaking from March to mid-April and an autumn peak in November. Wintering is localized, especially on open water in southern Missouri. The Blind Pony Lake Birding Trail lists it among spring migrants. If you see a male in late winter or spring throwing his head back or spreading the white feathers, you may be seeing part of a display rather than a feeding movement.\n\nDuring a dive it compresses its body feathers and swims with its feet. Cornell reports typical dives averaging about 12 seconds. If a little group vanishes, time the gap and look for the next surfacing instead of moving straight to another patch. The contrast between its need for a small cavity in northern woods and its need for open water here is a good illustration of how migration connects otherwise unrelated habitats.",
+    "conservation": "Least Concern globally"
   },
   {
     "name": "Hooded Merganser",
@@ -1207,13 +1239,17 @@
     "name": "Black Vulture",
     "scientific": "Coragyps atratus",
     "image": "images/birds/blackvulture.jpg",
-    "description": "Dark vulture with short tail. Increasing in Missouri.",
+    "description": "Black Vultures look compact and heavy in the air, with broad wings and a tail that barely extends beyond them. The pale patches are concentrated at the outer tips. A Turkey Vulture holds its wings in a more conspicuous V, rocks in flight, and shows pale flight feathers along much more of the underside. A young Turkey Vulture may have a dark head too, so head color alone does not settle the identification. Black Vultures are usually quiet. A hiss around food or a nest is possible, but a distant flock is more readily identified from shape and wing pattern.",
     "type": "Raptor",
     "season": "Resident",
-    "habitat": "Open areas",
-    "diet": "Carrion",
-    "behavior": "Soaring",
-    "nesting": "Ground or cavities"
+    "habitat": "Bluffs, open country, wooded roosts",
+    "diet": "Mainly carrion",
+    "behavior": "Social scavenger",
+    "nesting": "Sheltered site; no built nest",
+    "shortDescription": "Look for white patches only at the wingtips and a short, squared tail. A Black Vulture powers its glide with quick bursts of flapping.",
+    "behaviorDetails": "Courtship can include two birds spiraling aloft or a male circling the female on the ground, with his neck extended and a hiss. A pair does not gather sticks to build a nest; a sheltered place such as a large hollow tree, cave or thicket can be the nest site itself. Both incubate the eggs for about five to six weeks and feed the chicks by regurgitating food. Young birds can move around before their first sustained flights at approximately 75–80 days, and may still rely partly on family for months. A flock sharing a roost is not necessarily a nesting colony.",
+    "habitatDetails": "Missouri is near the shifting northern portion of the species’ range. The state checklist treats it as a localized, uncommon permanent resident in the south and center, and accidental in the north. Around a southern Ozark river bluff, look for groups rising when the day warms; also watch over open areas within reach of wooded roosting cover. Carrion is the staple throughout the year. The bird searches visually and can follow other vultures: Turkey Vultures can detect some carcasses by scent, and a group of Black Vultures can then arrive and displace them. It sometimes takes vulnerable newborn animals, but that should not obscure its chiefly scavenging diet.\n\nScavenging moves nutrients from carcasses back through the food web. Finding a carcass and taking possession of it are different abilities: a Turkey Vulture’s nose and a Black Vulture group’s ability to compete can both determine which birds get to feed. In Missouri, the presence of more sightings farther north is a reminder that a range boundary is not a fixed line.",
+    "conservation": "Global Least Concern (Audubon)"
   },
   {
     "name": "Northern Goshawk",
@@ -1321,13 +1357,17 @@
     "name": "Orchard Oriole",
     "scientific": "Icterus spurius",
     "image": "images/birds/orchardoriole.jpg",
-    "description": "Smaller oriole with chestnut coloring. Seen in summer.",
+    "description": "Adult males wear deep chestnut below and black on the head and back. That warm, dark chestnut is a better clue than “orange” when comparing them with Baltimore Orioles. Females are yellow-green with pale wingbars; a young male can have much the same body color with a conspicuous black throat. The song tumbles through whistles and short chatter.",
     "type": "Songbird",
     "season": "Summer",
-    "habitat": "Open woodlands",
-    "diet": "Insects, nectar",
-    "behavior": "Active",
-    "nesting": "Hanging nests"
+    "habitat": "Open woods & stream edges",
+    "diet": "Insects, nectar & berries",
+    "behavior": "Gleans among leaves",
+    "nesting": "Woven hanging pouch",
+    "shortDescription": "Listen for a jumble of bright whistles near open-grown trees, then look for a small oriole with chestnut underparts or a yellow-green body.",
+    "behaviorDetails": "Listen for males singing from trees and shrubs in spring. A tree can hold more than one pair’s nest, so several singing birds need not mean several widely separated territories. The female’s basket is attached near the branch end and lined with softer material. Eggs hatch after about two weeks. Young typically leave about two weeks after that, but may still stay with parents for several weeks as they develop.",
+    "habitatDetails": "This is a common Missouri summer resident, generally reaching the state in late April. Scan trees along creeks, orchard edges, park lawns, or hedgerows where the canopy opens above grass. Orchard Orioles look for caterpillars and beetles among leaves and also eat berries and take nectar. They leave for warmer regions rather than wintering regularly in Missouri.\n\nMost leave Missouri by the end of August, so don’t wait for September to look for a singing adult. MDC’s Blind Pony Lake birding trail gives you the right general combination of open ground and scattered trees. Follow the tree line rather than looking into the deepest part of the woods. In summer, arthropods are the main food; flowering trees and shrubs add nectar, and berries feature more on passage. On the tropical wintering grounds, fruit and nectar remain part of the menu.\n\nIn Missouri, a streamside row of trees beside open ground can provide both a place to build that woven nest and a feeding edge. Flower visits are not incidental everywhere: MDC notes research documenting that Orchard Orioles pollinate coral bean trees in their tropical range. That’s a different interaction from picking caterpillars in a Missouri grove, and it shows how the same bird can have a different ecological role depending on where it is in its year.",
+    "conservation": "Least Concern globally"
   },
   {
     "name": "Yellow-headed Blackbird",
@@ -1357,13 +1397,17 @@
     "name": "Common Loon",
     "scientific": "Gavia immer",
     "image": "images/birds/commonloon.jpg",
-    "description": "Diving bird with a haunting call. Seen on lakes during migration.",
+    "description": "A breeding bird has a black head and checkerboard back, but many Missouri visitors wear gray above and white below. Look for a thick straight bill and a pale notch in the dark line along the neck. The bill has no cormorant-like hook. The famous wail is just one of several loon calls, and a quiet loon on passage isn’t unusual.",
     "type": "Waterfowl",
     "season": "Migratory",
-    "habitat": "Lakes",
-    "diet": "Fish",
-    "behavior": "Diving",
-    "nesting": "Shorelines"
+    "habitat": "Large lakes & rivers",
+    "diet": "Mostly fish",
+    "behavior": "Underwater pursuit",
+    "nesting": "Northern waterside nest",
+    "shortDescription": "Look for a large, low-floating bird with a straight, daggerlike bill, diving for fish on Missouri’s big reservoirs during migration.",
+    "behaviorDetails": "Typically one or two eggs sit close enough to the water for the adults to reach without much walking; both incubate for around four weeks. The young ride on a parent’s back early on and receive fish as they develop their own ability to dive. First flight usually comes around three months, with variation; a young bird does not necessarily migrate south with the adults. A summer loon in Missouri isn’t evidence of a breeding pair.",
+    "habitatDetails": "Common Loons are uncommon Missouri migrants and winter locally in the south. Watch deep lakes and big rivers during spring and fall. They hunt fish by sight underwater and sometimes take aquatic invertebrates. Feet set far back help propel a loon on a dive but make walking awkward and taking off from water a running start.\n\nMDC recommends March–April and October–November for passage. Stockton and Table Rock are examples of waters where winter birds may be found. A loon that shows up on a Missouri reservoir in spring may already be changing into higher-contrast breeding plumage even though it won’t raise young here. Scan open water away from shore, then keep scanning beyond the spot where it disappeared: a pursuit dive can carry the bird some distance underwater.\n\nThe same rear-set legs that make a loon effective at chasing fish leave it awkward on land. On the water it needs room for its takeoff run, and good visibility helps it find prey. These connections help explain why an open reservoir can make a good travel stop even without the northern shore setting it requires to breed.",
+    "conservation": "Least Concern globally"
   },
   {
     "name": "Horned Grebe",
@@ -1417,13 +1461,17 @@
     "name": "Summer Tanager",
     "scientific": "Piranga rubra",
     "image": "images/birds/summertanager.jpg",
-    "description": "Bright red songbird found in open woodlands. Known for eating bees and wasps.",
+    "description": "An adult male is red all over, including the wings; females are mostly yellow to olive, and young males can look patchy as red feathers replace yellow. The bill is stout but the head lacks a cardinal’s pointed crest. The song has a robin-like cadence, while the short pit-ti-tuck call is a useful clue in leafy woods.\n\nCompare the wings before deciding which red bird you’re looking at. A breeding male Scarlet Tanager has sharply contrasting black wings; the Summer male’s wings are red. A quieter female can be harder to pick out against backlit leaves. Both sexes may give the short chattering call, which can help when the robinlike song isn't being given.",
     "type": "Songbird",
     "season": "Summer",
-    "habitat": "Open woodlands",
-    "diet": "Insects, especially bees",
-    "behavior": "Foraging, vocal",
-    "nesting": "Trees"
+    "habitat": "Open woodland canopy",
+    "diet": "Bees, wasps & other insects",
+    "behavior": "Catches insects in flight",
+    "nesting": "Cup on tree branch",
+    "shortDescription": "The male is red from head to tail, without a cardinal’s crest or black face. Listen for a sharp pit-ti-tuck from the canopy, especially in southern Missouri.",
+    "behaviorDetails": "The female builds a shallow cup on a branch, often over an opening, and incubates the eggs. Both parents feed the chicks. Young leave the nest at around ten days and are weak fliers at first. Nearby leafy cover gives them somewhere to wait and call while the parents still deliver food.",
+    "habitatDetails": "It’s a summer resident, common in southern Missouri and less common in the north. Look up along open woodland edges, creek corridors, and gaps in the canopy. Bees and wasps are important prey; a tanager may catch one in flight and knock or rub it on a branch before eating it. It also takes other insects and some fruit. Most spend winter farther south in the tropics.\n\nIn southern Missouri, watered valleys and openings in oak woodland offer places to listen during the breeding season. A bird doesn’t have to wait for a hive to be exposed: it can intercept adult bees or wasps on the wing. A tanager may beat prey against a branch and rub it before eating; it also sometimes opens a wasp nest for larvae after removing adults. Caterpillars, beetles and other insects broaden the menu. Some fruit is eaten too, but this is not a fruit specialist just because it comes from the tropics.\n\nThe bird’s choice of hunting spot shows why an opening can be valuable even to a canopy species. From one branch it can watch insects cross a sunny gap, fly out to catch one, and return to shelter in the leaves.\n\nA woodland opening creates both a sheltered perch and a lane where flying insects are visible against the light. Of course, the bees and wasps are part of that same system: wasps are themselves predators of other insects, while some bees visit flowers for food. Watching the tanager catch one reveals a food-web link, not a reason to treat every wasp or bee as a pest.",
+    "conservation": "Least Concern globally"
   },
   {
   "name": "Great Blue Heron",
@@ -1495,13 +1543,17 @@
     "name": "Great Crested Flycatcher",
     "scientific": "Myiarchus crinitus",
     "image": "images/birds/greatcrestedflycatcher.jpg",
-    "description": "Olive-brown bird with a yellow belly. Found in wooded areas during summer.",
+    "description": "Look for a gray throat above a yellow belly, with rusty color in the tail and wings. The crest isn’t always raised. Its rising wheep often gives it away before you find it high in the leaves. Watch the perch after a quick flight; the bird may return to it.\n\nThe rusty tail may be easiest to see when the bird snatches an insect and banks back toward a perch. An Eastern Wood-Pewee is grayer and slimmer and gives a stretched-out pee-a-wee, rather than the Great Crested’s emphatic, rising call. In a tall, leafy grove, sound can be the difference between a positive ID and simply seeing a shadow move.",
     "type": "Songbird",
     "season": "Summer",
-    "habitat": "Forests",
-    "diet": "Insects",
-    "behavior": "Perching, flycatching",
-    "nesting": "Tree cavities"
+    "habitat": "Deciduous woods & edges",
+    "diet": "Insects; some fruit",
+    "behavior": "Catches insects from perches",
+    "nesting": "Existing tree cavity",
+    "shortDescription": "Listen for a rising wheep in the treetops. This summer flycatcher has a yellow belly and a rusty tail that flashes when it darts after an insect.",
+    "behaviorDetails": "This flycatcher nests inside an existing hole rather than excavating its own. It lines its nest with plant material and may weave in shed snakeskin. The female incubates the eggs, and both adults feed the nestlings. Listen for family activity after fledging; the cavity is no longer the center of activity once the young leave.",
+    "habitatDetails": "It’s a common Missouri summer resident. Look around mature deciduous woods, streamside groves, and wooded openings when the trees are in leaf. It watches from a perch and darts out for flying insects, but also takes prey from foliage and sometimes eats small fruit. By winter most of the population is well south of Missouri, in warmer parts of its range.\n\nMDC records it here from about mid-April through late September. In spring, listen at the edges of wooded openings as returning birds call from high perches. In summer, a tree with an open flight lane lets a bird see and intercept beetles, flies, and other passing insects. It will also take prey directly from foliage and may swallow small berries whole, later bringing the pits back up. Those are different ways of feeding from the same patch of woods, not evidence that its fall diet switches completely to fruit.\n\nIt hunts higher in the canopy than some of Missouri’s other flycatchers. A patch of woods can therefore support several birds that catch flying insects without all of them using the same perches. Old cavity trees matter as much as the open space between branches.\n\nAn old woodpecker hole or cavity in a broken limb can matter to a bird that never excavates one itself. On a single wooded trail, a flycatcher hunting high, a pewee sallying from exposed middle branches, and a phoebe hunting lower can all use airborne insects without searching exactly the same space. Watch where each bird returns before looking for the next one.",
+    "conservation": "Least Concern globally"
   },
   {
   "name": "Indigo Bunting",
@@ -1525,13 +1577,17 @@
     "name": "Scarlet Tanager",
     "scientific": "Piranga olivacea",
     "image": "images/birds/scarlettanager.jpg",
-    "description": "Brilliant red bird with black wings. Found in forests during summer.",
+    "description": "Breeding males pair a red body with black wings and tail. Females and young birds are generally yellowish below and olive above. Even a bright male can be hard to see in a leafy canopy, so listen for a rough version of a robin’s carol or the two-part chip-burr. A male Summer Tanager lacks those stark black wings.",
     "type": "Songbird",
     "season": "Summer",
-    "habitat": "Forests",
-    "diet": "Insects, fruit",
-    "behavior": "Canopy dwelling",
-    "nesting": "Trees"
+    "habitat": "Mature oak forest",
+    "diet": "Insects & berries",
+    "behavior": "Forages in canopy",
+    "nesting": "Open cup on limb",
+    "shortDescription": "A burry, robinlike song or a sharp chip-burr may reveal this canopy bird before you catch the flash of scarlet beside jet-black wings.",
+    "behaviorDetails": "In one courtship display a male lowers his wings and partly spreads his tail, making the sharp black-and-red pattern especially visible. The female’s shallow cup sits on an outer limb, and incubation typically takes 12–14 days. Both adults can bring prey to the young. The 9–15 day nestling window is followed by roughly two more weeks of care, sometimes by the female alone. A young bird making short flights through leaves can still be dependent on regular feedings.",
+    "habitatDetails": "The Scarlet Tanager is a common Missouri migrant but an uncommon summer resident. During migration, mature trees in parks can provide a place to look. In breeding season, try wooded ridges and slopes with mature oaks, and scan inside leafy branches where the birds collect caterpillars and beetles. They also eat berries.\n\nMDC describes Missouri passage peaks around mid-May and mid-September. A spring traveler feeding in a city park may only be refueling, whereas a male singing on a wooded ridge in June is a better clue to a breeding territory. At Burr Oak Woods in Blue Springs, canopy watching from wooded trails is a plausible way to look, not a guarantee of a sighting. Watch inside the leaves for a short flutter as a bird takes an insect; when fruit ripens it provides another resource, not a complete replacement for insects.\n\nFragmentation increases the proportion of edge compared with forest interior and can expose nests to Brown-headed Cowbirds. The cowbird lays in other species’ nests and leaves the host to do the work of raising the chick. A wooded park with mature trees can stop a migrant from going hungry for a day, but that doesn’t make it equivalent to an extensive oak forest during nesting season. Winter habitats farther south matter as well.",
+    "conservation": "Least Concern globally"
   },
   {
     "name": "Pileated Woodpecker",
@@ -1549,13 +1605,17 @@
     "name": "Osprey",
     "scientific": "Pandion haliaetus",
     "image": "images/birds/osprey.jpg",
-    "description": "Large fish-eating raptor often seen diving into water.",
+    "description": "A dark line runs back through the eye on an otherwise largely white head. From below, find dark patches at the wrists and long wings bent into a shallow M. A gull can give a similar pale first impression, but the wrist patches and deliberate wingbeats point to an Osprey. Adult Bald Eagles are much bulkier, with broad wings and no dark mask across the white head. Near an occupied nest you may hear repeated high whistles or rising squeals. If the bird is too distant for color, watch whether it hangs over a spot before dropping like a stone.",
     "type": "Raptor",
     "season": "Migratory",
-    "habitat": "Lakes, rivers",
-    "diet": "Fish",
-    "behavior": "Diving",
-    "nesting": "Platforms"
+    "habitat": "Rivers and reservoirs",
+    "diet": "Mostly fish",
+    "behavior": "Feet-first plunge",
+    "nesting": "Stick platform near water",
+    "shortDescription": "Look for a white-headed raptor with a dark eye stripe and bent wings. Its pause over open water can end in a spectacular, feet-first plunge.",
+    "behaviorDetails": "A displaying male can climb and dive while carrying a fish or a stick. Both adults add material to a bulky platform, often on an open-topped tree or a purpose-built structure near water. Eggs hatch after roughly five to six weeks. The male often brings fish at first while the female shelters the chicks and breaks the food into pieces they can swallow. First flight generally comes around eight weeks, with variation among broods. A youngster may still stay near the nest and practice the skills it needs to fish on its own.",
+    "habitatDetails": "The best opportunities are spring and fall passage over broad rivers and reservoirs. Truman Lake is one focus of Missouri’s work to bring the species back as a nester, but only a small number breed in the state; seeing one over a lake is not proof of a local nest. Fish make up almost all of the diet wherever the birds spend the season. An Osprey hunts fish within reach of the surface. It hits the water feet-first, sometimes going nearly under. An outer toe can swivel backward so the fish is held between two forward and two backward toes. That grip suits prey that would otherwise be hard to hold.\n\nDDT-related eggshell thinning hurt many populations; recovery after the U.S. ban and help from nest platforms show how two different problems can have two different solutions. Missouri's pre-DDT scarcity is a separate part of its local history, and the bird remains tracked here.",
+    "conservation": "Global Least Concern; Missouri S2 ( · MDC 2026 concern checklist)"
   },
   {
   "name": "Great Horned Owl",
@@ -1717,13 +1777,17 @@
     "name": "Yellow-bellied Sapsucker",
     "scientific": "Sphyrapicus varius",
     "image": "images/birds/yellowbelliedsapsucker.jpg",
-    "description": "Woodpecker that drills neat rows of sap wells in trees.",
+    "description": "Look for a vertical white patch on the folded wing, intricate barring on the back, and a dark bib. Adult males have a red throat; females generally show a white throat, and immature birds can look brown. Downy and Hairy Woodpeckers have a broader white area down the back rather than this patterned back. Listen for a mewing call or irregular bursts of drumming.",
     "type": "Woodpecker",
     "season": "Migratory",
-    "habitat": "Forests",
-    "diet": "Sap, insects",
-    "behavior": "Tree drilling",
-    "nesting": "Tree cavities"
+    "habitat": "Woods, parks & orchards",
+    "diet": "Sap, insects & fruit",
+    "behavior": "Drills & revisits sap wells",
+    "nesting": "Cavity on breeding grounds",
+    "shortDescription": "Rows of tiny holes in bark are often the first clue to this migratory woodpecker. Look for a long white wing stripe rather than its faint yellow belly.",
+    "behaviorDetails": "The usual breeding range is north of Missouri. Drumming and display flights accompany pair formation, and the cavity is often cut in wood softened by decay. Both adults incubate and supply food. The young hatch after about 10–13 days and leave the cavity after about four weeks. Parents continue to feed them for about another ten days, and fledglings learn to use sap wells in this period; no need to infer intentional teaching from that sequence.",
+    "habitatDetails": "Search parks, orchards, and woods during Missouri spring and fall passage. Some remain in winter, especially farther south. The bird drills and revisits wells to drink sap, eat inner bark, and catch insects drawn to the openings. It also eats fruit. A row of old holes records earlier activity, not necessarily a bird’s presence today.\n\nMDC identifies March and October as Missouri passage peaks. The Burroughs Audubon Birding Trail near Lake Jacomo is a local example to check, especially if you can scan mature bark from a little distance. Cornell distinguishes round wells that tap the tree’s xylem from shallow rectangular wells that tap its phloem. These tissues transport different materials in the tree. The bird keeps certain wells open by revisiting them, and a wet well is more useful evidence of recent activity than rows of decades-old scars.\n\nAn active well becomes available to animals that didn’t make it. Insects gather at the sap, and MDC’s hummingbird guide describes Ruby-throated Hummingbirds using sap wells when spring flowers are scarce. Watching a fresh row from a distance gives you a way to notice that link in real time, even if you never see the woodpecker drilling.",
+    "conservation": "Least Concern globally"
   },
   {
     "name": "House Wren",
@@ -1753,13 +1817,17 @@
     "name": "Golden-crowned Kinglet",
     "scientific": "Regulus satrapa",
     "image": "images/birds/goldencrownedkinglet.jpg",
-    "description": "Very small bird with a bright yellow crown stripe.",
+    "description": "Start with the pale eyebrow and dark line through the eye; those marks are often easier to see than the gold crown stripe. A male can raise the orange center of his crown, but it isn’t always visible. Ruby-crowned Kinglets lack the strongly striped face. Listen for very thin, high notes. If the calls are hard for you to hear, watch for movement at branch tips.",
     "type": "Songbird",
     "season": "Winter",
-    "habitat": "Coniferous forests",
-    "diet": "Insects",
-    "behavior": "Active",
-    "nesting": "Trees"
+    "habitat": "Woods & evergreens",
+    "diet": "Tiny insects & spiders",
+    "behavior": "Gleans at twig tips",
+    "nesting": "Conifer cup on breeding grounds",
+    "shortDescription": "Follow the high calls in a fall feeding flock for a tiny bird with a striped face, restless wings, and a gold crown edged in black.",
+    "behaviorDetails": "On northern or montane breeding grounds, a male can flare the orange center of his crown as part of a territorial display. The concealed cup sits among dense conifer branches. Incubation lasts around two weeks; both adults feed young that generally leave after 14–19 days. When a female starts another clutch, the male may tend the first set of fledglings, allowing some parental duties to overlap instead of waiting for every youngster to be on its own.",
+    "habitatDetails": "Look in Missouri during spring and fall passage and in winter, when it is more regular in the south. Follow a mixed flock of chickadees, titmice, and nuthatches, then check evergreen sprays and twig tips. The kinglet can cling upside down as it searches for tiny insects and spiders in places a trunk-foraging bird might miss.\n\nDuring October passage near Independence or Blue Springs, search wooded park edges and evergreens. In southern Missouri in winter, pine stands and mixed woods are worth checking. This is a habitat suggestion, not a claimed sighting. The bird can glean where a larger bird has trouble reaching: needles, curled dead leaves, and the underside of slender twigs. Tiny insects, eggs or larvae, and spiders matter even when few insects are flying. Some seeds are also eaten in winter.\n\nWatch a whole flock for a moment. A nuthatch on the trunk and a kinglet at the outer tips may be using the same tree without searching the same prey surfaces. Cornell also notes that kinglets can shift their feeding spot near chickadees or titmice. Those tiny changes show that a mixed flock is not just species traveling together; it’s a chance to see how birds share or compete for space at the scale of a single branch.",
+    "conservation": "Least Concern globally"
   },
   {
   "name": "Red-bellied Woodpecker",
@@ -1795,13 +1863,17 @@
     "name": "Acadian Flycatcher",
     "scientific": "Empidonax virescens",
     "image": "images/birds/acadianflycatcher.jpg",
-    "description": "Greenish flycatcher with a sharp call.",
+    "description": "An olive back, pale eye ring, and two wingbars help place it among the small Empidonax flycatchers but aren’t enough for a confident identification. The emphatic PEET-suh differs from the Willow Flycatcher’s raspier FITZ-bew. A silent bird in fresh fall plumage can look quite yellow underneath. It’s fine to leave one unidentified if its voice and other cues aren’t clear.",
     "type": "Songbird",
     "season": "Summer",
-    "habitat": "Forests near water",
-    "diet": "Insects",
-    "behavior": "Perching",
-    "nesting": "Trees"
+    "habitat": "Shaded streamside forest",
+    "diet": "Insects & spiders",
+    "behavior": "Short flights after prey",
+    "nesting": "Shallow cup in fork",
+    "shortDescription": "An explosive PEET-suh from a shaded creek ravine is often a better clue than the olive feathers and pale wingbars of this small flycatcher.",
+    "behaviorDetails": "The male’s conspicuous call helps announce a breeding territory and provides another cue to the species in a group of flycatchers that look alike. The female typically attaches the delicate cup across a slender branch fork. Silk binds the material, and loose bits sometimes trail below it. Cornell reports roughly 13–15 days of incubation and 12–18 days in the nest. Both adults bring food. First flight establishes fledging, not a date at which every bird is independent.",
+    "habitatDetails": "Acadian Flycatchers are common summer residents in southern Missouri and less common in the north. In spring and summer, try shaded trails beside streams and wooded ravines rather than exposed fence lines. Watch for short trips from a perch to catch insects in flight or snatch prey from leaves and branches. The birds depart in fall.\n\nAt Meramec Upland Forest, use the shaded drainage as a habitat model: mature trees reach over or alongside the channel and give birds perches above the running water. The stream alone doesn’t supply the bird’s whole habitat. Returning birds start to arrive in late April and most are gone by late September. In Central America and northwestern South America they continue to use wooded habitat; a Missouri bird spending its summer in shade can face forest loss at more than one end of its route.\n\nInstead of thinking of the woodland as a wall of green, watch the levels at which birds hunt. An Acadian can pause under the canopy and hover under leaves, while a higher-hunting Great Crested Flycatcher may work overhead. Losing continuous creekside woods does more than remove perches: it breaks up the shade, nesting cover, and leaf surfaces used to find prey.",
+    "conservation": "Least Concern globally"
   },
   {
     "name": "Great Egret",
@@ -1843,13 +1915,17 @@
     "name": "Double-crested Cormorant",
     "scientific": "Nannopterum auritum",
     "image": "images/birds/doublecrestedcormorant.jpg",
-    "description": "Dark waterbird often seen drying its wings.",
+    "description": "Adults look nearly black at a distance, with a hooked bill and a yellow-orange patch around its base. Young birds often have pale throats and chests. The paired breeding crests can be hard to see, so don’t depend on them. Listen for low grunts or croaks at colonies; on a fishing trip it may be silent.\n\nLook again when a group takes flight. The neck is stretched out rather than folded back like a heron’s, and there’s often a slight bend just behind the head. A distant all-dark silhouette isn’t enough to rule out the less frequent Neotropic Cormorant; the extent of the orange face patch and relative tail length are more useful when the view is good.",
     "type": "Waterfowl",
     "season": "Migratory",
-    "habitat": "Lakes",
-    "diet": "Fish",
-    "behavior": "Diving",
-    "nesting": "Colonies"
+    "habitat": "Large rivers & lakes",
+    "diet": "Mostly fish",
+    "behavior": "Pursuit dives; spreads wings",
+    "nesting": "Colonial stick platform",
+    "shortDescription": "A long-necked diver with orange skin at the base of its bill. On Missouri lakes and rivers, look for one perched with its wings spread after a fishing dive.",
+    "behaviorDetails": "Cormorants breed in colonies. Depending on the site, a pair builds a platform of sticks in a tree or on the ground. Both parents incubate and later feed the chicks regurgitated food. Young birds start out dependent on adults and take several weeks to reach their first flights. A group passing through Missouri is not evidence of a local nesting colony.",
+    "habitatDetails": "Missouri’s checklist records it most often on migration. Look over large lakes and rivers in spring and fall, when groups may gather to fish or travel in lines. It propels itself underwater with its feet and catches fish with its bill. An exposed branch or snag makes a handy stop between dives. Breeding and wintering are much less regular than passage here.\n\nIn Missouri the largest share of sightings is during passage, not nesting season. A broad stretch of the Mississippi River or a large reservoir gives you room to follow a feeding group from the bank. MDC’s Blind Pony Lake birding trail documents lakeside snags used by cormorants. In spring or fall, first scan the water for heads appearing and disappearing, then scan bare branches for birds that have already stopped diving. Where birds remain in colder weather, access to open fishing water is more useful than looking at a frozen cove. Fish dominate the diet; which fish they catch depends on what is locally available, not a single preferred Missouri species.\n\nIt’s easy to assume a dark shape standing with spread wings is injured. For this bird it’s ordinary behavior after a dive. Its outer feathers wet readily; Cornell notes that this probably helps it maneuver underwater. Standing snags give it a place to rest after foraging.\n\nThe bird sits low in the water, with more body submerged than a typical dabbling duck. Cornell notes that the outer plumage wets readily, which likely reduces buoyancy during a dive; the spread-wing posture is often seen once the bird comes out. Colonies can change a shoreline too: concentrated droppings affect vegetation beneath nest trees. That’s a colony effect, not a reason to assume every Missouri bird using a perch is nesting.",
+    "conservation": "Least Concern globally"
   },
   {
     "name": "European Starling",
@@ -1909,13 +1985,17 @@
     "name": "Northern Harrier",
     "scientific": "Circus hudsonius",
     "image": "images/birds/northernharrier.jpg",
-    "description": "Slim hawk with a white rump patch.",
+    "description": "Look first at the base of the tail: females, males and younger birds all show a broad white rump. Adult males look largely gray above, females are browner, and juveniles often have warm-toned underparts. The long wings and tail look almost too slender for a bird that can hang briefly in place and then drop into the grass. A Turkey Vulture can also hold its wings in a shallow V, but lacks the harrier’s rump patch and does not usually weave so close to the vegetation while hunting. Birds are often quiet away from a nest; calls near one can include quick repeated kek notes.",
     "type": "Raptor",
     "season": "Winter",
-    "habitat": "Grasslands",
-    "diet": "Small mammals",
-    "behavior": "Low flight hunting",
-    "nesting": "Ground"
+    "habitat": "Prairies, marshes, fields",
+    "diet": "Small mammals, birds",
+    "behavior": "Low, hearing-assisted hunter",
+    "nesting": "Concealed ground platform",
+    "shortDescription": "Watch a hawk tip from side to side just above a winter field. A white rump and shallow V-shaped wings give away a Northern Harrier.",
+    "behaviorDetails": "A displaying male makes steep climbs and dives. Nesting birds use a ground platform of grasses and stalks in dense cover, locally in Missouri and more broadly elsewhere in the breeding range. The female incubates for about a month; at first the male supplies prey and she feeds the chicks. Young can leave the immediate nest surface on foot while still dependent on adults. Actual first flight usually comes around 30–35 days, so an early move into nearby vegetation is not the same as flying or feeding independently.",
+    "habitatDetails": "Expect passage and winter birds much more often than local breeders. Try the edges of a large western Missouri prairie or an open wetland in late fall or winter, watching from a road or established viewing point. Missouri passage peaks run from late February through April and from mid-September through November. Winter birds are more likely toward the south, and nesting is rare and local in extensive grasslands. A harrier quarters a field in slow passes for voles and mice; birds and other small prey are also taken. Feathers around its face help funnel the faint sounds of prey hidden under vegetation. Instead of searching only for an animal it can see, the harrier can home in on a rustle and drop feet-first.\n\nGrass and marsh cover are more than a place to catch rodents: they can also hide a ground nest. Loss of extensive grasslands or drained marshes removes both functions. Missouri lists the Northern Harrier as State Endangered even though its global category is Least Concern; winter sightings do not erase that local breeding risk.",
+    "conservation": "Global Least Concern; Missouri Endangered"
   },
   {
     "name": "Rough-legged Hawk",
@@ -1933,13 +2013,17 @@
     "name": "Common Nighthawk",
     "scientific": "Chordeiles minor",
     "image": "images/birds/commonnighthawk.jpg",
-    "description": "Night-flying bird seen catching insects at dusk.",
+    "description": "A flying nighthawk switches from stiff flaps to short glides and abrupt turns. The bright slash across each outer wing flashes as it banks; the mottled browns of a resting bird are much harder to see. The shape can look falconlike, but the Common Nighthawk is a nightjar, not a hawk. Its sharp nasal peent is a voice call, while the deeper boom heard in some steep dives is produced by air moving through wing feathers. These are two different sounds. Look for the white marks rather than trying to identify an erratically flying shape against twilight alone.",
     "type": "Songbird",
     "season": "Summer",
-    "habitat": "Open skies",
-    "diet": "Insects",
-    "behavior": "Aerial",
-    "nesting": "Ground"
+    "habitat": "Open country, cities, glades",
+    "diet": "Flying insects",
+    "behavior": "Dusk aerial hunter; wing boom",
+    "nesting": "Bare ground or gravel roof",
+    "shortDescription": "At dusk, listen for a nasal peent and watch for white flashes on long, pointed wings. This insect hunter can swoop above a city street or an Ozark glade.",
+    "behaviorDetails": "A displaying male may climb while calling and then pull out of a fast dive with the characteristic wing boom. The female usually lays two camouflaged eggs directly on a suitable surface; no cup or platform is built. Bare ground, stony ledges and flat gravel roofs can all serve. The female does most of the roughly 19 days of incubation, and both parents feed the young regurgitated insects. First flights come at about three weeks. An apparently bare rooftop can thus support a complete nesting attempt, even if it offers little for other species.",
+    "habitatDetails": "MDC describes a summer resident arriving around late April, with migrating waves passing in September. In summer, try looking from an open sidewalk or park with a clear sky view in a Missouri town. For a natural setting, try the sky above an Ozark glade rather than a closed forest canopy. Around dusk they can wheel repeatedly where flying insects gather, including near lights. A bird that seems to be circling aimlessly may be catching winged ants, beetles or moths in a wide mouth. A crowd over a feeding patch in September may be migrants and does not show that nests are nearby. They spend the colder months in South America.\n\nA night sky full of insects can provide plenty of food, but it cannot replace a suitable place to lay eggs. Loss of open nesting surfaces and reduced insect availability are concerns. Cornell reports a long-term U.S. decline based on the North American Breeding Bird Survey, even though the species remains globally Least Concern. Looking at one busy city block tells only part of that larger story.",
+    "conservation": "Global Least Concern; long-term U.S. decline"
   },
   {
     "name": "Chuck-will's-widow",
@@ -1969,13 +2053,17 @@
     "name": "Ring-billed Gull",
     "scientific": "Larus delawarensis",
     "image": "images/birds/ringbilledgull.jpg",
-    "description": "Common gull with a black ring on its bill.",
+    "description": "Adults have pale gray backs, dark wingtips with white marks, and a black band near the end of a yellow bill. Younger birds are browner and can have a pinkish bill with a dark tip or band. Listen for high, rough cries in a flock. Compare several birds before relying on the bill alone; age changes the pattern.\n\nAdults have pale eyes and yellowish legs, but light and distance can make those harder to judge than the bill. An American Herring Gull is larger and heavier-billed, with pinkish legs in adult plumage and a red mark rather than a black ring on the lower bill. Juveniles of both can look confusingly brown. Comparing overall size and bill proportions in one mixed flock helps more than trying to assign a species from one photograph of a distant young bird.",
     "type": "Shorebird",
     "season": "Winter",
-    "habitat": "Lakes",
-    "diet": "Fish, scraps",
-    "behavior": "Flocking",
-    "nesting": "Colonies"
+    "habitat": "Rivers, reservoirs & fields",
+    "diet": "Fish, insects, grain & scraps",
+    "behavior": "Flocks & opportunistic foraging",
+    "nesting": "Ground cup in colony",
+    "shortDescription": "Missouri’s most familiar gull often turns up far from the ocean. Adults have a neat black ring around a yellow bill; young birds are mottled and harder to name.",
+    "behaviorDetails": "In its regular breeding range, pairs nest in colonies, often on islands or other open ground, making a low cup of plant material. Both adults incubate and feed the young. Chicks can leave the immediate nest before they can fly, but remain dependent on adults. Seeing gulls in summer along the Mississippi doesn’t by itself mean they hatched here.",
+    "habitatDetails": "It’s a common Missouri migrant and a regular wintering gull, more common in winter in the south than the north. Open water below river dams and large reservoir coves are good places to scan in cold months. Some feed along shorelines for fish or invertebrates; others turn up over fields picking up insects or grain. Flocks can also use parking lots or places with discarded food.\n\nMDC’s Wild Guide records arrivals in October and the largest Missouri numbers from December through February. The state checklist calls it a common migrant and a more regular winter resident in the south than the north. Below a dam, look for gulls picking food from the current or making low passes above a fish school. Over farm fields they may take insects and other prey exposed by tillage; a Missouri observer reported the birds following a tractor near Canton. A parking-lot roost is another clue to the species’ flexibility, not evidence that it depends on human food. · MDC on feeding near Canton.\n\nThis gull makes a good introduction to inland birding: the same flock can use water to rest and nearby land to feed. Its flexibility also means human food can draw birds into places that look nothing like a natural shoreline.\n\nA day’s feeding route can connect a plowed field, a river channel, and a place to roost, each providing a different resource. Frequent feeding around human refuse also creates exposure to litter. The bird’s adaptability is why an inland gull can be common here, not a reason to feed it at the parking lot.",
+    "conservation": "Least Concern globally"
   },
   {
     "name": "Herring Gull",
@@ -2089,13 +2177,17 @@
     "name": "American White Pelican",
     "scientific": "Pelecanus erythrorhynchos",
     "image": "images/birds/americanwhitepelican.jpg",
-    "description": "Large white bird with a massive bill. Seen on lakes during migration.",
+    "description": "On the water, the long yellow-orange bill and throat pouch stand out. In flight the head is drawn back and black flight feathers line much of each white wing. A Snow Goose is much smaller and shows black concentrated at the outer wing. Pelicans may grunt around nesting colonies, but look for their shape and synchronized banking on a Missouri flyover.",
     "type": "Waterfowl",
     "season": "Migratory",
-    "habitat": "Lakes",
-    "diet": "Fish",
-    "behavior": "Group feeding",
-    "nesting": "Ground"
+    "habitat": "Reservoirs & wetlands",
+    "diet": "Mainly fish",
+    "behavior": "Cooperative surface fishing",
+    "nesting": "Island ground colony",
+    "shortDescription": "A flock may seem to vanish against the sky as it banks, then flash back into view on white wings edged in black.",
+    "behaviorDetails": "Elsewhere on the breeding grounds, remote islands help separate ground nests from some land predators. Eggs hatch after roughly a month. The chicks eventually leave the nest and gather in groups, with parents returning to feed their own young. Growing chicks begin flying at roughly ten weeks; that is a developmental milestone, not a precise date of independence. USDA species account.",
+    "habitatDetails": "Missouri sees these birds commonly in spring and fall on reservoirs, broad rivers, and wetlands. Some linger locally outside passage. Look for groups circling high on warm air or lining up in shallow water to herd fish together. They scoop prey from near the surface instead of plunging from the air like Brown Pelicans.\n\nMDC describes northbound arrivals around late March and a peak near mid-April, and southbound passage from around mid-August with strong movement in mid- to late September. The western half of the state historically sees more, but Mississippi River sites also matter. MDC’s pelican field report names Big Lake, Loess Bluffs, and Riverlands. Watch both the water and the sky: a group can leave a roost, circle upward on warm air, and depart in formation.\n\nThe throat pouch lets the bird scoop at the surface without having to drop into the water like a Brown Pelican. Several birds paddling side by side can drive prey into shallower water. The flock doesn’t fish every minute, though: a quiet exposed place to rest is another piece of stopover habitat. Sandbars and shallow fishing water can serve different needs on the same migration day.",
+    "conservation": "Least Concern globally"
   },
   {
     "name": "Brown Pelican",
@@ -2191,13 +2283,17 @@
     "name": "Rose-breasted Grosbeak",
     "scientific": "Pheucticus ludovicianus",
     "image": "images/birds/rosebreastedgrosbeak.jpg",
-    "description": "Black and white bird with a bright red chest. Common during migration and summer.",
+    "description": "A spring male has a black head and back, bold white wing markings, and a rose-colored triangle on the breast. A brown, streaked female or young bird can suggest an oversized sparrow until you notice the substantial pale bill and bold eyebrow. Listen for rich, sliding phrases reminiscent of a robin, or the short, sharp metallic call.",
     "type": "Songbird",
     "season": "Summer",
-    "habitat": "Forests",
-    "diet": "Insects, seeds",
-    "behavior": "Singing",
-    "nesting": "Trees"
+    "habitat": "Wooded edges & hedgerows",
+    "diet": "Seeds, insects & fruit",
+    "behavior": "Forages in foliage & at feeders",
+    "nesting": "Loose cup in sapling",
+    "shortDescription": "A rosy bib flashes against the spring male’s black-and-white plumage; on brown females, look for a bold pale eyebrow and a heavy seed-cracking bill.",
+    "behaviorDetails": "Territorial males can raise their crown feathers, partly spread the tail, and flick their wings while confronting another male. Both members of a pair incubate and both feed chicks. Incubation runs about two weeks, with chicks usually leaving at 9–12 days. This means a youngster can be out in nearby cover while the adults are still making food runs; it doesn’t mean the nest failed or the bird was abandoned.",
+    "habitatDetails": "A common migrant statewide, this grosbeak breeds more regularly in northern Missouri. In spring and fall, scan wooded yards, hedgerows, and forest edges. Migrants may visit sunflower feeders, but seeds aren’t the whole menu: they also pick insects and fruit from vegetation. Native shrubs and fruiting trees give a passing bird another place to feed.\n\nStart checking flowering and leafing wooded edges in the Independence area in late April or May. A feeder with sunflower seeds may bring one into view, but a scout along the shrubs can catch migrants the feeder misses. Breeding is more regular in northern Missouri than in the Ozarks. In warm months they pick insects off vegetation; ripening berries become more important for southbound birds. Most leave Missouri by October, and the regular wintering range lies much farther south.\n\nKeeping a shrubby layer beneath taller trees preserves places for loose cup nests in breeding habitat and leaves fruiting cover for migrants. Native shrubs and small trees can add resources beyond sunflower seeds, but what the birds find depends on what fruits ripen at the time they pass through. Think of a feeder as a useful observation point, not the only food source that matters.",
+    "conservation": "Least Concern globally"
   },
   {
     "name": "Blue Grosbeak",
