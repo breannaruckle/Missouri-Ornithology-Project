@@ -1,0 +1,16 @@
+/* Keep the introduction at its existing reading width. Only the index expands. */
+.guide-page .guide-layout { width: 100%; }
+.guide-page .guide-layout .guide-index {
+    width: min(calc(100% - 2rem), 74rem);
+    max-width: none;
+}
+.guide-index .bird-grid { grid-template-columns: minmax(0, 1fr); }
+@media (min-width: 560px) {
+    .guide-index .bird-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+@media (min-width: 880px) {
+    .guide-index .bird-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+}
+@media (min-width: 1180px) {
+    .guide-index .bird-grid { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+}
