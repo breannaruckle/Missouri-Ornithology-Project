@@ -5,7 +5,6 @@
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width,initial-scale=1.0">
     <link rel="icon" type="image/png" href="images/icons/icon.png">
-    <script src="java.js" defer></script>
     <title>Habitats and Seasons</title>
     <link rel="stylesheet" href="styles.css">
 
@@ -49,56 +48,6 @@
         you are exploring forests, wetlands, or open prairies, each habitat offers unique opportunities 
         to observe birds in their natural surroundings.
     </p>
-
-<!-- FORM -->
-<section class="form-section">
-
-<div class="form-info">
-    <h2>Report a Bird Sighting</h2>
-    <p>
-        Use this form to record a bird sighting and help track where different bird species 
-        are seen across Missouri. Submitting accurate observations helps build a better 
-        understanding of bird activity, migration patterns, and habitat use.
-    </p>
-
-    <p>
-        Try to include as much detail as possible, including the location, date, and number 
-        of birds observed. Clear and consistent data makes it easier to identify trends and 
-        contributes to a more complete picture of bird populations in your area.
-    </p>
-</div>
-
-<form id="BirdSighting" class="form-box">
-
-    <div class="form-row">
-        <input type="text" id="birdName" name="birdName" placeholder="Bird Name">
-
-        <!-- UPDATED with pattern validation -->
-        <input 
-            type="text" 
-            id="location" 
-            name="location" 
-            placeholder="City, ST"
-            pattern="^[A-Za-z\s]+,\s*(?:[A-Za-z]{2}|[A-Za-z\s]+)$"
-            title="Enter location like Springfield, MO or Columbia, Missouri"
-        >
-    </div>
-
-    <div class="form-row">
-        <input type="date" id="dateSeen" name="dateSeen">
-        <input type="number" id="numberOfBirds" name="numberOfBirds" placeholder="Number of Birds">
-    </div>
-
-    <textarea id="notes" name="notes" placeholder="Notes (optional)"></textarea>
-
-    <button type="submit">Submit Sighting</button>
-
-    <p id="error"></p>
-    <p id="result"></p>
-
-</form>
-
-</section>
 
 </main>
 

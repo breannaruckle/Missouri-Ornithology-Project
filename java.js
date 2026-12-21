@@ -6,7 +6,6 @@
   Features:
   - Seed cost calculator
   - Bird identifier (based on color)
-  - Bird sighting form validation
   - Device information display
   - Dynamic bird card generation
 
