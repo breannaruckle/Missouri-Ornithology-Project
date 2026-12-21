@@ -1,6 +1,8 @@
 # Image credits
 
-Phase 2B imagery only. Each original photo record was checked for the credited creator and reuse terms. The public-domain files and the CC BY 4.0 file may be copied into and redistributed from the public repository and displayed on the site; the CC BY file retains its source, attribution, license, and modification notice. Other existing project imagery is outside this checkpoint.
+## Phase 2B: Science & Discovery
+
+Each original photo record was checked for the credited creator and reuse terms. The public-domain files and the CC BY 4.0 file may be copied into and redistributed from the public repository and displayed on the site; the CC BY file retains its source, attribution, license, and modification notice. Other existing project imagery is outside this checkpoint.
 
 | File | Photographer | Original source | Rights verification and license | Required attribution | Modifications | Verified | Usage |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -13,3 +15,15 @@ Phase 2B imagery only. Each original photo record was checked for the credited c
 | `images/home-science/american-crow.webp` | Courtney Celley / USFWS | [American Crow](https://www.flickr.com/photos/49208525@N08/54055201816/) | [File record](https://commons.wikimedia.org/wiki/File:American_crow_(54055201816).jpg); [U.S. public domain / Public Domain Mark](https://creativecommons.org/publicdomain/mark/1.0/) | No copyright condition; credited as Courtney Celley / USFWS. | Cropped, resized to 880 × 660, and converted to WebP. Presentation may crop further to fit. | 2026-12-21 | Quick Discoveries — A face to remember |
 
 Agency guidance: [USFWS copyright notices](https://www.fws.gov/notices). No mockup imagery is included.
+
+## Phase 2C: Ecology & Conservation
+
+The three adapted WebP photographs below are distributed under the same [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) terms as their originals. That license applies to these photographs, not the rest of the site. Sharing and adapting are allowed with attribution, a license link, changes noted, and the same license on the adaptations.
+
+| File | Photographer | Original source | License | Required attribution | Modifications | Verified | Usage |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `images/home-ecology/goldfinch-coneflower.webp` | Cephas | [Echinacea purpurea Spinus tristis JRVdH 01](https://commons.wikimedia.org/wiki/File:Echinacea_purpurea_Spinus_tristis_JRVdH_01.jpg) | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) | Echinacea purpurea Spinus tristis JRVdH 01, Cephas, CC BY-SA 4.0; source linked and changes noted. | Cropped, resized to 1120 × 560, converted to WebP. | 2026-12-21 | Homepage → Ecology & Conservation → Section lead |
+| `images/home-ecology/chickadee-caterpillar.webp` | Owebb44 | [Black-capped chickadee 4-13](https://commons.wikimedia.org/wiki/File:Black-capped_chickadee_4-13.jpg) | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) | Black-capped chickadee 4-13, Owebb44, CC BY-SA 4.0; source linked and changes noted. | Cropped, resized to 736 × 414, converted to WebP. | 2026-12-21 | Homepage → Ecology & Conservation → Food Webs |
+| `images/home-ecology/cedar-waxwing-berry.webp` | Rhododendrites | [Cedar waxwing with berry (43638)](https://commons.wikimedia.org/wiki/File:Cedar_waxwing_with_berry_(43638).jpg) | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) | Cedar waxwing with berry (43638), Rhododendrites, CC BY-SA 4.0; source linked and changes noted. | Cropped, resized to 736 × 414, converted to WebP. | 2026-12-21 | Homepage → Ecology & Conservation → Ecological Services |
+
+**Stewardship photo slot:** Held for Bre’s own native-garden photograph; no photo or substitute credit included.
