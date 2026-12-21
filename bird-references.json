@@ -1,0 +1,3752 @@
+{
+  "Cardinalis cardinalis": {
+    "scientificReferences": [
+      {
+        "organization": "Missouri Department of Conservation",
+        "title": "Northern Cardinal",
+        "url": "https://mdc.mo.gov/discover-nature/field-guide/northern-cardinal",
+        "supports": "Identification, voice, Missouri habitat and seasons"
+      },
+      {
+        "organization": "Cornell Lab of Ornithology",
+        "title": "Northern Cardinal Life History",
+        "url": "https://www.allaboutbirds.org/guide/Northern_cardinal/lifehistory",
+        "supports": "Diet, nesting and behavior"
+      },
+      {
+        "organization": "Missouri Bird Records Committee",
+        "title": "Species Spotlight for Northern Cardinal",
+        "url": "https://mobirds.org/Birds/SpeciesSpotlight.aspx?id=385",
+        "supports": [
+          "Missouri occurrence",
+          "Missouri season and abundance"
+        ]
+      }
+    ]
+  },
+  "Cyanocitta cristata": {
+    "scientificReferences": [
+      {
+        "organization": "Missouri Department of Conservation",
+        "title": "Blue Jay",
+        "url": "https://mdc.mo.gov/discover-nature/field-guide/blue-jay",
+        "supports": "Identification, habitat, and Missouri occurrence"
+      },
+      {
+        "organization": "Missouri Department of Conservation",
+        "title": "The Blue Jay Way",
+        "url": "https://mdc.mo.gov/blogs/discover-nature-notes/blue-jay-way",
+        "supports": "Acorn caching and oak dispersal"
+      },
+      {
+        "organization": "Cornell Lab of Ornithology",
+        "title": "Blue Jay Life History",
+        "url": "https://www.allaboutbirds.org/guide/Blue_Jay/lifehistory",
+        "supports": "Food, nesting, foraging, and behavior"
+      },
+      {
+        "organization": "Missouri Bird Records Committee",
+        "title": "Species Spotlight for Blue Jay",
+        "url": "https://mobirds.org/Birds/SpeciesSpotlight.aspx?id=258",
+        "supports": [
+          "Missouri occurrence",
+          "Missouri season and abundance"
+        ]
+      }
+    ]
+  },
+  "Spinus tristis": {
+    "scientificReferences": [
+      {
+        "organization": "Missouri Bird Records Committee",
+        "title": "Species Spotlight for American Goldfinch",
+        "url": "https://mobirds.org/Birds/SpeciesSpotlight.aspx?id=416",
+        "supports": [
+          "Missouri occurrence",
+          "Missouri season and abundance"
+        ]
+      },
+      {
+        "organization": "Missouri Department of Conservation",
+        "title": "American Goldfinch field guide",
+        "url": "https://mdc.mo.gov/discover-nature/field-guide/american-goldfinch",
+        "supports": [
+          "Identification",
+          "Habitat",
+          "Nesting and development",
+          "Diet",
+          "Missouri occurrence"
+        ]
+      }
+    ]
+  },
+  "Buteo jamaicensis": {
+    "scientificReferences": [
+      {
+        "organization": "Missouri Bird Records Committee",
+        "title": "Species Spotlight for Red-tailed Hawk",
+        "url": "https://mobirds.org/Birds/SpeciesSpotlight.aspx?id=99",
+        "supports": [
+          "Missouri occurrence",
+          "Missouri season and abundance"
+        ]
+      },
+      {
+        "organization": "Missouri Department of Conservation",
+        "title": "Red-Tailed Hawk field guide",
+        "url": "https://mdc.mo.gov/discover-nature/field-guide/red-tailed-hawk",
+        "supports": [
+          "Identification",
+          "Habitat",
+          "Nesting and development",
+          "Diet",
+          "Missouri occurrence"
+        ]
+      }
+    ]
+  },
+  "Zenaida macroura": {
+    "scientificReferences": [
+      {
+        "organization": "Missouri Bird Records Committee",
+        "title": "Species Spotlight for Mourning Dove",
+        "url": "https://mobirds.org/Birds/SpeciesSpotlight.aspx?id=193",
+        "supports": [
+          "Missouri occurrence",
+          "Missouri season and abundance"
+        ]
+      },
+      {
+        "organization": "Missouri Department of Conservation",
+        "title": "Mourning Dove field guide",
+        "url": "https://mdc.mo.gov/discover-nature/field-guide/mourning-dove",
+        "supports": [
+          "Identification",
+          "Habitat",
+          "Nesting and development",
+          "Diet",
+          "Missouri occurrence"
+        ]
+      }
+    ]
+  },
+  "Dryobates pubescens": {
+    "scientificReferences": [
+      {
+        "organization": "Missouri Bird Records Committee",
+        "title": "Species Spotlight for Downy Woodpecker",
+        "url": "https://mobirds.org/Birds/SpeciesSpotlight.aspx?id=227",
+        "supports": [
+          "Missouri occurrence",
+          "Missouri season and abundance"
+        ]
+      },
+      {
+        "organization": "Missouri Department of Conservation",
+        "title": "Downy Woodpecker field guide",
+        "url": "https://mdc.mo.gov/discover-nature/field-guide/downy-woodpecker",
+        "supports": [
+          "Identification",
+          "Habitat",
+          "Nesting and development",
+          "Diet",
+          "Missouri occurrence"
+        ]
+      }
+    ]
+  },
+  "Hirundo rustica": {
+    "scientificReferences": [
+      {
+        "organization": "Missouri Bird Records Committee",
+        "title": "Species Spotlight for Barn Swallow",
+        "url": "https://mobirds.org/Birds/SpeciesSpotlight.aspx?id=271",
+        "supports": [
+          "Missouri occurrence",
+          "Missouri season and abundance"
+        ]
+      },
+      {
+        "organization": "Missouri Department of Conservation",
+        "title": "Barn Swallow field guide",
+        "url": "https://mdc.mo.gov/discover-nature/field-guide/barn-swallow",
+        "supports": [
+          "Identification",
+          "Habitat",
+          "Nesting and development",
+          "Diet",
+          "Missouri occurrence"
+        ]
+      }
+    ]
+  },
+  "Archilochus colubris": {
+    "scientificReferences": [
+      {
+        "organization": "Missouri Bird Records Committee",
+        "title": "Species Spotlight for Ruby-throated Hummingbird",
+        "url": "https://mobirds.org/Birds/SpeciesSpotlight.aspx?id=218",
+        "supports": [
+          "Missouri occurrence",
+          "Missouri season and abundance"
+        ]
+      },
+      {
+        "organization": "Missouri Department of Conservation",
+        "title": "Ruby-Throated Hummingbird field guide",
+        "url": "https://mdc.mo.gov/discover-nature/field-guide/ruby-throated-hummingbird",
+        "supports": [
+          "Identification",
+          "Habitat",
+          "Nesting and development",
+          "Diet",
+          "Missouri occurrence"
+        ]
+      }
+    ]
+  },
+  "Poecile carolinensis": {
+    "scientificReferences": [
+      {
+        "organization": "Missouri Bird Records Committee",
+        "title": "Species Spotlight for Carolina Chickadee",
+        "url": "https://mobirds.org/Birds/SpeciesSpotlight.aspx?id=272",
+        "supports": [
+          "Missouri occurrence",
+          "Missouri season and abundance"
+        ]
+      }
+    ]
+  },
+  "Baeolophus bicolor": {
+    "scientificReferences": [
+      {
+        "organization": "Missouri Bird Records Committee",
+        "title": "Species Spotlight for Tufted Titmouse",
+        "url": "https://mobirds.org/Birds/SpeciesSpotlight.aspx?id=274",
+        "supports": [
+          "Missouri occurrence",
+          "Missouri season and abundance"
+        ]
+      }
+    ]
+  },
+  "Corvus brachyrhynchos": {
+    "scientificReferences": [
+      {
+        "organization": "Missouri Bird Records Committee",
+        "title": "Species Spotlight for American Crow",
+        "url": "https://mobirds.org/Birds/SpeciesSpotlight.aspx?id=261",
+        "supports": [
+          "Missouri occurrence",
+          "Missouri season and abundance"
+        ]
+      },
+      {
+        "organization": "Missouri Department of Conservation",
+        "title": "American Crow field guide",
+        "url": "https://mdc.mo.gov/discover-nature/field-guide/american-crow",
+        "supports": [
+          "Identification",
+          "Habitat",
+          "Nesting and development",
+          "Diet",
+          "Missouri occurrence"
+        ]
+      }
+    ]
+  },
+  "Turdus migratorius": {
+    "scientificReferences": [
+      {
+        "organization": "Missouri Bird Records Committee",
+        "title": "Species Spotlight for American Robin",
+        "url": "https://mobirds.org/Birds/SpeciesSpotlight.aspx?id=297",
+        "supports": [
+          "Missouri occurrence",
+          "Missouri season and abundance"
+        ]
+      }
+    ]
+  },
+  "Haliaeetus leucocephalus": {
+    "scientificReferences": [
+      {
+        "organization": "Missouri Bird Records Committee",
+        "title": "Species Spotlight for Bald Eagle",
+        "url": "https://mobirds.org/Birds/SpeciesSpotlight.aspx?id=90",
+        "supports": [
+          "Missouri occurrence",
+          "Missouri season and abundance"
+        ]
+      },
+      {
+        "organization": "Missouri Department of Conservation",
+        "title": "Bald Eagle field guide",
+        "url": "https://mdc.mo.gov/discover-nature/field-guide/bald-eagle",
+        "supports": [
+          "Identification",
+          "Habitat",
+          "Nesting and development",
+          "Diet",
+          "Missouri occurrence"
+        ]
+      }
+    ]
+  },
+  "Icterus galbula": {
+    "scientificReferences": [
+      {
+        "organization": "Missouri Bird Records Committee",
+        "title": "Species Spotlight for Baltimore Oriole",
+        "url": "https://mobirds.org/Birds/SpeciesSpotlight.aspx?id=405",
+        "supports": [
+          "Missouri occurrence",
+          "Missouri season and abundance"
+        ]
+      },
+      {
+        "organization": "Missouri Department of Conservation",
+        "title": "Baltimore Oriole field guide",
+        "url": "https://mdc.mo.gov/discover-nature/field-guide/baltimore-oriole",
+        "supports": [
+          "Identification",
+          "Habitat",
+          "Nesting and development",
+          "Diet",
+          "Missouri occurrence"
+        ]
+      }
+    ]
+  },
+  "Poecile atricapillus": {
+    "scientificReferences": [
+      {
+        "organization": "Missouri Bird Records Committee",
+        "title": "Species Spotlight for Black-capped Chickadee",
+        "url": "https://mobirds.org/Birds/SpeciesSpotlight.aspx?id=273",
+        "supports": [
+          "Missouri occurrence",
+          "Missouri season and abundance"
+        ]
+      }
+    ]
+  },
+  "Thryothorus ludovicianus": {
+    "scientificReferences": [
+      {
+        "organization": "Missouri Bird Records Committee",
+        "title": "Species Spotlight for Carolina Wren",
+        "url": "https://mobirds.org/Birds/SpeciesSpotlight.aspx?id=280",
+        "supports": [
+          "Missouri occurrence",
+          "Missouri season and abundance"
+        ]
+      },
+      {
+        "organization": "Missouri Department of Conservation",
+        "title": "Carolina Wren field guide",
+        "url": "https://mdc.mo.gov/discover-nature/field-guide/carolina-wren",
+        "supports": [
+          "Identification",
+          "Habitat",
+          "Nesting and development",
+          "Diet",
+          "Missouri occurrence"
+        ]
+      }
+    ]
+  },
+  "Bombycilla cedrorum": {
+    "scientificReferences": [
+      {
+        "organization": "Missouri Bird Records Committee",
+        "title": "Species Spotlight for Cedar Waxwing",
+        "url": "https://mobirds.org/Birds/SpeciesSpotlight.aspx?id=307",
+        "supports": [
+          "Missouri occurrence",
+          "Missouri season and abundance"
+        ]
+      },
+      {
+        "organization": "Missouri Department of Conservation",
+        "title": "Cedar Waxwing field guide",
+        "url": "https://mdc.mo.gov/discover-nature/field-guide/cedar-waxwing",
+        "supports": [
+          "Identification",
+          "Habitat",
+          "Nesting and development",
+          "Diet",
+          "Missouri occurrence"
+        ]
+      }
+    ]
+  },
+  "Chaetura pelagica": {
+    "scientificReferences": [
+      {
+        "organization": "Missouri Bird Records Committee",
+        "title": "Species Spotlight for Chimney Swift",
+        "url": "https://mobirds.org/Birds/SpeciesSpotlight.aspx?id=215",
+        "supports": [
+          "Missouri occurrence",
+          "Missouri season and abundance"
+        ]
+      },
+      {
+        "organization": "Missouri Department of Conservation",
+        "title": "Chimney Swift field guide",
+        "url": "https://mdc.mo.gov/discover-nature/field-guide/chimney-swift",
+        "supports": [
+          "Identification",
+          "Habitat",
+          "Nesting and development",
+          "Diet",
+          "Missouri occurrence"
+        ]
+      }
+    ]
+  },
+  "Quiscalus quiscula": {
+    "scientificReferences": [
+      {
+        "organization": "Missouri Bird Records Committee",
+        "title": "Species Spotlight for Common Grackle",
+        "url": "https://mobirds.org/Birds/SpeciesSpotlight.aspx?id=400",
+        "supports": [
+          "Missouri occurrence",
+          "Missouri season and abundance"
+        ]
+      },
+      {
+        "organization": "Missouri Department of Conservation",
+        "title": "Common Grackle field guide",
+        "url": "https://mdc.mo.gov/discover-nature/field-guide/common-grackle",
+        "supports": [
+          "Identification",
+          "Habitat",
+          "Nesting and development",
+          "Diet",
+          "Missouri occurrence"
+        ]
+      }
+    ]
+  },
+  "Sialia sialis": {
+    "scientificReferences": [
+      {
+        "organization": "Missouri Bird Records Committee",
+        "title": "Species Spotlight for Eastern Bluebird",
+        "url": "https://mobirds.org/Birds/SpeciesSpotlight.aspx?id=289",
+        "supports": [
+          "Missouri occurrence",
+          "Missouri season and abundance"
+        ]
+      },
+      {
+        "organization": "Missouri Department of Conservation",
+        "title": "Eastern Bluebird field guide",
+        "url": "https://mdc.mo.gov/discover-nature/field-guide/eastern-bluebird",
+        "supports": [
+          "Identification",
+          "Habitat",
+          "Nesting and development",
+          "Diet",
+          "Missouri occurrence"
+        ]
+      }
+    ]
+  },
+  "Haemorhous purpureus": {
+    "scientificReferences": [
+      {
+        "organization": "Missouri Bird Records Committee",
+        "title": "Species Spotlight for Purple Finch",
+        "url": "https://mobirds.org/Birds/SpeciesSpotlight.aspx?id=408",
+        "supports": [
+          "Missouri occurrence",
+          "Missouri season and abundance"
+        ]
+      },
+      {
+        "organization": "Missouri Department of Conservation",
+        "title": "Purple Finch field guide",
+        "url": "https://mdc.mo.gov/discover-nature/field-guide/purple-finch",
+        "supports": [
+          "Identification",
+          "Habitat",
+          "Nesting and development",
+          "Diet",
+          "Missouri occurrence"
+        ]
+      }
+    ]
+  },
+  "Sitta canadensis": {
+    "scientificReferences": [
+      {
+        "organization": "Missouri Bird Records Committee",
+        "title": "Species Spotlight for Red-breasted Nuthatch",
+        "url": "https://mobirds.org/Birds/SpeciesSpotlight.aspx?id=275",
+        "supports": [
+          "Missouri occurrence",
+          "Missouri season and abundance"
+        ]
+      },
+      {
+        "organization": "Missouri Department of Conservation",
+        "title": "Red-Breasted Nuthatch field guide",
+        "url": "https://mdc.mo.gov/discover-nature/field-guide/red-breasted-nuthatch",
+        "supports": [
+          "Identification",
+          "Habitat",
+          "Nesting and development",
+          "Diet",
+          "Missouri occurrence"
+        ]
+      }
+    ]
+  },
+  "Bubo scandiacus": {
+    "scientificReferences": [
+      {
+        "organization": "Missouri Bird Records Committee",
+        "title": "Species Spotlight for Snowy Owl",
+        "url": "https://mobirds.org/Birds/SpeciesSpotlight.aspx?id=205",
+        "supports": [
+          "Missouri occurrence",
+          "Missouri season and abundance"
+        ]
+      },
+      {
+        "organization": "Missouri Department of Conservation",
+        "title": "Snowy Owl field guide",
+        "url": "https://mdc.mo.gov/discover-nature/field-guide/snowy-owl",
+        "supports": [
+          "Identification",
+          "Habitat",
+          "Nesting and development",
+          "Diet",
+          "Missouri occurrence"
+        ]
+      }
+    ]
+  },
+  "Antigone canadensis": {
+    "scientificReferences": [
+      {
+        "organization": "Missouri Bird Records Committee",
+        "title": "Species Spotlight for Sandhill Crane",
+        "url": "https://mobirds.org/Birds/SpeciesSpotlight.aspx?id=116",
+        "supports": [
+          "Missouri occurrence",
+          "Missouri season and abundance"
+        ]
+      },
+      {
+        "organization": "Missouri Department of Conservation",
+        "title": "Sandhill Crane field guide",
+        "url": "https://mdc.mo.gov/discover-nature/field-guide/sandhill-crane",
+        "supports": [
+          "Identification",
+          "Habitat",
+          "Nesting and development",
+          "Diet",
+          "Missouri occurrence"
+        ]
+      }
+    ]
+  },
+  "Junco hyemalis": {
+    "scientificReferences": [
+      {
+        "organization": "Missouri Bird Records Committee",
+        "title": "Species Spotlight for Dark-eyed Junco",
+        "url": "https://mobirds.org/Birds/SpeciesSpotlight.aspx?id=379",
+        "supports": [
+          "Missouri occurrence",
+          "Missouri season and abundance"
+        ]
+      },
+      {
+        "organization": "Missouri Department of Conservation",
+        "title": "Dark-Eyed Junco field guide",
+        "url": "https://mdc.mo.gov/discover-nature/field-guide/dark-eyed-junco",
+        "supports": [
+          "Identification",
+          "Habitat",
+          "Nesting and development",
+          "Diet",
+          "Missouri occurrence"
+        ]
+      }
+    ]
+  },
+  "Zonotrichia albicollis": {
+    "scientificReferences": [
+      {
+        "organization": "Missouri Bird Records Committee",
+        "title": "Species Spotlight for White-throated Sparrow",
+        "url": "https://mobirds.org/Birds/SpeciesSpotlight.aspx?id=375",
+        "supports": [
+          "Missouri occurrence",
+          "Missouri season and abundance"
+        ]
+      },
+      {
+        "organization": "Missouri Department of Conservation",
+        "title": "White-Throated Sparrow field guide",
+        "url": "https://mdc.mo.gov/discover-nature/field-guide/white-throated-sparrow",
+        "supports": [
+          "Identification",
+          "Habitat",
+          "Nesting and development",
+          "Diet",
+          "Missouri occurrence"
+        ]
+      }
+    ]
+  },
+  "Certhia americana": {
+    "scientificReferences": [
+      {
+        "organization": "Missouri Bird Records Committee",
+        "title": "Species Spotlight for Brown Creeper",
+        "url": "https://mobirds.org/Birds/SpeciesSpotlight.aspx?id=278",
+        "supports": [
+          "Missouri occurrence",
+          "Missouri season and abundance"
+        ]
+      }
+    ]
+  },
+  "Troglodytes hiemalis": {
+    "scientificReferences": [
+      {
+        "organization": "Missouri Bird Records Committee",
+        "title": "Species Spotlight for Winter Wren",
+        "url": "https://mobirds.org/Birds/SpeciesSpotlight.aspx?id=283",
+        "supports": [
+          "Missouri occurrence",
+          "Missouri season and abundance"
+        ]
+      }
+    ]
+  },
+  "Setophaga coronata": {
+    "scientificReferences": [
+      {
+        "organization": "Missouri Bird Records Committee",
+        "title": "Species Spotlight for Yellow-rumped Warbler",
+        "url": "https://mobirds.org/Birds/SpeciesSpotlight.aspx?id=320",
+        "supports": [
+          "Missouri occurrence",
+          "Missouri season and abundance"
+        ]
+      }
+    ]
+  },
+  "Aix sponsa": {
+    "scientificReferences": [
+      {
+        "organization": "Missouri Bird Records Committee",
+        "title": "Species Spotlight for Wood Duck",
+        "url": "https://mobirds.org/Birds/SpeciesSpotlight.aspx?id=12",
+        "supports": [
+          "Missouri occurrence",
+          "Missouri season and abundance"
+        ]
+      }
+    ]
+  },
+  "Spatula clypeata": {
+    "scientificReferences": [
+      {
+        "organization": "Missouri Bird Records Committee",
+        "title": "Species Spotlight for Northern Shoveler",
+        "url": "https://mobirds.org/Birds/SpeciesSpotlight.aspx?id=20",
+        "supports": [
+          "Missouri occurrence",
+          "Missouri season and abundance"
+        ]
+      }
+    ]
+  },
+  "Spatula discors": {
+    "scientificReferences": [
+      {
+        "organization": "Missouri Bird Records Committee",
+        "title": "Species Spotlight for Blue-winged Teal",
+        "url": "https://mobirds.org/Birds/SpeciesSpotlight.aspx?id=18",
+        "supports": [
+          "Missouri occurrence",
+          "Missouri season and abundance"
+        ]
+      }
+    ]
+  },
+  "Calidris minutilla": {
+    "scientificReferences": [
+      {
+        "organization": "Missouri Bird Records Committee",
+        "title": "Species Spotlight for Least Sandpiper",
+        "url": "https://mobirds.org/Birds/SpeciesSpotlight.aspx?id=144",
+        "supports": [
+          "Missouri occurrence",
+          "Missouri season and abundance"
+        ]
+      }
+    ]
+  },
+  "Actitis macularius": {
+    "scientificReferences": [
+      {
+        "organization": "Missouri Bird Records Committee",
+        "title": "Species Spotlight for Spotted Sandpiper",
+        "url": "https://mobirds.org/Birds/SpeciesSpotlight.aspx?id=132",
+        "supports": [
+          "Missouri occurrence",
+          "Missouri season and abundance"
+        ]
+      }
+    ]
+  },
+  "Grus americana": {
+    "scientificReferences": [
+      {
+        "organization": "Missouri Bird Records Committee",
+        "title": "Species Spotlight for Whooping Crane",
+        "url": "https://mobirds.org/Birds/SpeciesSpotlight.aspx?id=117",
+        "supports": [
+          "Missouri occurrence",
+          "Missouri season and abundance"
+        ]
+      }
+    ]
+  },
+  "Ictinia mississippiensis": {
+    "scientificReferences": [
+      {
+        "organization": "Missouri Bird Records Committee",
+        "title": "Species Spotlight for Mississippi Kite",
+        "url": "https://mobirds.org/Birds/SpeciesSpotlight.aspx?id=89",
+        "supports": [
+          "Missouri occurrence",
+          "Missouri season and abundance"
+        ]
+      }
+    ]
+  },
+  "Buteo platypterus": {
+    "scientificReferences": [
+      {
+        "organization": "Missouri Bird Records Committee",
+        "title": "Species Spotlight for Broad-winged Hawk",
+        "url": "https://mobirds.org/Birds/SpeciesSpotlight.aspx?id=97",
+        "supports": [
+          "Missouri occurrence",
+          "Missouri season and abundance"
+        ]
+      },
+      {
+        "organization": "Missouri Department of Conservation",
+        "title": "Broad-Winged Hawk field guide",
+        "url": "https://mdc.mo.gov/discover-nature/field-guide/broad-winged-hawk",
+        "supports": [
+          "Identification",
+          "Habitat",
+          "Nesting and development",
+          "Diet",
+          "Missouri occurrence"
+        ]
+      }
+    ]
+  },
+  "Asio flammeus": {
+    "scientificReferences": [
+      {
+        "organization": "Missouri Bird Records Committee",
+        "title": "Species Spotlight for Short-eared Owl",
+        "url": "https://mobirds.org/Birds/SpeciesSpotlight.aspx?id=209",
+        "supports": [
+          "Missouri occurrence",
+          "Missouri season and abundance"
+        ]
+      },
+      {
+        "organization": "Missouri Department of Conservation",
+        "title": "Short-Eared Owl",
+        "url": "https://mdc.mo.gov/discover-nature/field-guide/short-eared-owl",
+        "supports": "Missouri occurrence and species natural history"
+      },
+      {
+        "organization": "Cornell Lab of Ornithology",
+        "title": "Short-eared Owl Life History",
+        "url": "https://www.allaboutbirds.org/guide/Short-eared_Owl/lifehistory",
+        "supports": "Habitat, feeding, nesting, and development"
+      },
+      {
+        "organization": "National Audubon Society",
+        "title": "Short-eared Owl",
+        "url": "https://www.audubon.org/field-guide/bird/short-eared-owl",
+        "supports": "Species life history, identification, and reported global conservation category"
+      },
+      {
+        "organization": "Missouri Department of Conservation",
+        "title": "Missouri Species and Communities of Conservation Concern Checklist 2026",
+        "url": "https://mdc.mo.gov/sites/default/files/2025-12/2026%20SOCC%20Checklist.pdf",
+        "supports": "Missouri conservation rank"
+      }
+    ]
+  },
+  "Aegolius acadicus": {
+    "scientificReferences": [
+      {
+        "organization": "Missouri Bird Records Committee",
+        "title": "Species Spotlight for Northern Saw-whet Owl",
+        "url": "https://mobirds.org/Birds/SpeciesSpotlight.aspx?id=210",
+        "supports": [
+          "Missouri occurrence",
+          "Missouri season and abundance"
+        ]
+      },
+      {
+        "organization": "Missouri Department of Conservation",
+        "title": "Northern Saw-Whet Owl",
+        "url": "https://mdc.mo.gov/discover-nature/field-guide/northern-saw-whet-owl",
+        "supports": "Missouri occurrence and species natural history"
+      },
+      {
+        "organization": "Cornell Lab of Ornithology",
+        "title": "Northern Saw-whet Owl Life History",
+        "url": "https://www.allaboutbirds.org/guide/northern_saw-whet_owl/lifehistory",
+        "supports": "Habitat, feeding, nesting, and development"
+      },
+      {
+        "organization": "National Audubon Society",
+        "title": "Northern Saw-whet Owl",
+        "url": "https://www.audubon.org/field-guide/bird/northern-saw-whet-owl",
+        "supports": "Species life history, identification, and reported global conservation category"
+      },
+      {
+        "organization": "BirdLife International",
+        "title": "Northern Saw-whet Owl species factsheet",
+        "url": "https://datazone.birdlife.org/species/factsheet/northern-saw-whet-owl-aegolius-acadicus",
+        "supports": "Global IUCN conservation assessment"
+      }
+    ]
+  },
+  "Geothlypis trichas": {
+    "scientificReferences": [
+      {
+        "organization": "Missouri Bird Records Committee",
+        "title": "Species Spotlight for Common Yellowthroat",
+        "url": "https://mobirds.org/Birds/SpeciesSpotlight.aspx?id=344",
+        "supports": [
+          "Missouri occurrence",
+          "Missouri season and abundance"
+        ]
+      },
+      {
+        "organization": "Missouri Department of Conservation",
+        "title": "Common Yellowthroat | Field Guide",
+        "url": "https://mdc.mo.gov/discover-nature/field-guide/common-yellowthroat",
+        "supports": "Identification and voice; Habitat, Missouri seasonal occurrence and feeding; Nest placement, incubation and parental care"
+      },
+      {
+        "organization": "Cornell Lab of Ornithology",
+        "title": "Common Yellowthroat — Sounds",
+        "url": "https://www.allaboutbirds.org/guide/Common_Yellowthroat/sounds",
+        "supports": "Calls and song"
+      },
+      {
+        "organization": "Cornell Lab of Ornithology",
+        "title": "Common Yellowthroat — Life History",
+        "url": "https://www.allaboutbirds.org/guide/Common_Yellowthroat/lifehistory",
+        "supports": "Behavior and diet"
+      },
+      {
+        "organization": "National Audubon Society",
+        "title": "Common Yellowthroat | Audubon Field Guide",
+        "url": "https://www.audubon.org/field-guide/bird/common-yellowthroat",
+        "supports": "Nest placement, incubation and parental care; Global conservation category"
+      }
+    ]
+  },
+  "Setophaga petechia": {
+    "scientificReferences": [
+      {
+        "organization": "Missouri Bird Records Committee",
+        "title": "Species Spotlight for Yellow Warbler",
+        "url": "https://mobirds.org/Birds/SpeciesSpotlight.aspx?id=315",
+        "supports": [
+          "Missouri occurrence",
+          "Missouri season and abundance"
+        ]
+      },
+      {
+        "organization": "Missouri Department of Conservation",
+        "title": "Northern Yellow Warbler | Field Guide",
+        "url": "https://mdc.mo.gov/discover-nature/field-guide/northern-yellow-warbler",
+        "supports": "Identification and voice; Habitat, Missouri seasonal occurrence and feeding"
+      },
+      {
+        "organization": "Cornell Lab of Ornithology",
+        "title": "Northern Yellow Warbler — Identification",
+        "url": "https://www.allaboutbirds.org/guide/Yellow_Warbler/id",
+        "supports": "Identification and voice"
+      },
+      {
+        "organization": "Cornell Lab of Ornithology",
+        "title": "Northern Yellow Warbler — Life History",
+        "url": "https://www.allaboutbirds.org/guide/Yellow_Warbler/lifehistory",
+        "supports": "Behavior and diet; Nest placement, incubation and parental care"
+      },
+      {
+        "organization": "National Audubon Society",
+        "title": "Northern Yellow Warbler | Audubon Field Guide",
+        "url": "https://www.audubon.org/field-guide/bird/northern-yellow-warbler",
+        "supports": "Nest placement, incubation and parental care; Global conservation category for the pre-split taxon"
+      },
+      {
+        "organization": "Cornell Lab of Ornithology",
+        "title": "eBird/Clements Checklist: Updates and Corrections (October 2025)",
+        "url": "https://www.birds.cornell.edu/clementschecklist/updates-and-corrections-october-2025/",
+        "supports": "Current taxonomic name and legacy crosswalk"
+      }
+    ]
+  },
+  "Setophaga virens": {
+    "scientificReferences": [
+      {
+        "organization": "Missouri Bird Records Committee",
+        "title": "Species Spotlight for Black-throated Green Warbler",
+        "url": "https://mobirds.org/Birds/SpeciesSpotlight.aspx?id=321",
+        "supports": [
+          "Missouri occurrence",
+          "Missouri season and abundance"
+        ]
+      },
+      {
+        "organization": "Missouri Department of Conservation",
+        "title": "Black-Throated Green Warbler field guide",
+        "url": "https://mdc.mo.gov/discover-nature/field-guide/black-throated-green-warbler",
+        "supports": [
+          "Identification",
+          "Habitat",
+          "Nesting and development",
+          "Diet",
+          "Missouri occurrence"
+        ]
+      }
+    ]
+  },
+  "Setophaga magnolia": {
+    "scientificReferences": [
+      {
+        "organization": "Missouri Bird Records Committee",
+        "title": "Species Spotlight for Magnolia Warbler",
+        "url": "https://mobirds.org/Birds/SpeciesSpotlight.aspx?id=317",
+        "supports": [
+          "Missouri occurrence",
+          "Missouri season and abundance"
+        ]
+      }
+    ]
+  },
+  "Setophaga striata": {
+    "scientificReferences": [
+      {
+        "organization": "Missouri Bird Records Committee",
+        "title": "Species Spotlight for Blackpoll Warbler",
+        "url": "https://mobirds.org/Birds/SpeciesSpotlight.aspx?id=330",
+        "supports": [
+          "Missouri occurrence",
+          "Missouri season and abundance"
+        ]
+      },
+      {
+        "organization": "Cornell Lab of Ornithology",
+        "title": "Blackpoll Warbler — Identification",
+        "url": "https://www.allaboutbirds.org/guide/Blackpoll_Warbler/id",
+        "supports": "Identification and voice"
+      },
+      {
+        "organization": "Cornell Lab of Ornithology",
+        "title": "Blackpoll Warbler — Sounds",
+        "url": "https://www.allaboutbirds.org/guide/Blackpoll_Warbler/sounds",
+        "supports": "Calls and song"
+      },
+      {
+        "organization": "Missouri Department of Conservation",
+        "title": "Bay-Breasted Warbler",
+        "url": "https://mdc.mo.gov/discover-nature/field-guide/bay-breasted-warbler",
+        "supports": "Identification and voice"
+      },
+      {
+        "organization": "Cornell Lab of Ornithology",
+        "title": "Blackpoll Warbler — Life History",
+        "url": "https://www.allaboutbirds.org/guide/Blackpoll_Warbler/lifehistory",
+        "supports": "Behavior and diet; Nest placement, incubation and parental care"
+      },
+      {
+        "organization": "Cornell Lab of Ornithology",
+        "title": "Blackpoll Warbler — Overview",
+        "url": "https://www.allaboutbirds.org/guide/Blackpoll_Warbler/overview",
+        "supports": "Behavior and diet"
+      },
+      {
+        "organization": "National Audubon Society",
+        "title": "Blackpoll Warbler | Audubon Field Guide",
+        "url": "https://www.audubon.org/field-guide/bird/blackpoll-warbler",
+        "supports": "Nest placement, incubation and parental care; Global conservation category"
+      }
+    ]
+  },
+  "Leiothlypis peregrina": {
+    "scientificReferences": [
+      {
+        "organization": "Missouri Bird Records Committee",
+        "title": "Species Spotlight for Tennessee Warbler",
+        "url": "https://mobirds.org/Birds/SpeciesSpotlight.aspx?id=311",
+        "supports": [
+          "Missouri occurrence",
+          "Missouri season and abundance"
+        ]
+      }
+    ]
+  },
+  "Leiothlypis ruficapilla": {
+    "scientificReferences": [
+      {
+        "organization": "Missouri Bird Records Committee",
+        "title": "Species Spotlight for Nashville Warbler",
+        "url": "https://mobirds.org/Birds/SpeciesSpotlight.aspx?id=313",
+        "supports": [
+          "Missouri occurrence",
+          "Missouri season and abundance"
+        ]
+      }
+    ]
+  },
+  "Setophaga pensylvanica": {
+    "scientificReferences": [
+      {
+        "organization": "Missouri Bird Records Committee",
+        "title": "Species Spotlight for Chestnut-sided Warbler",
+        "url": "https://mobirds.org/Birds/SpeciesSpotlight.aspx?id=316",
+        "supports": [
+          "Missouri occurrence",
+          "Missouri season and abundance"
+        ]
+      }
+    ]
+  },
+  "Cardellina pusilla": {
+    "scientificReferences": [
+      {
+        "organization": "Missouri Bird Records Committee",
+        "title": "Species Spotlight for Wilson's Warbler",
+        "url": "https://mobirds.org/Birds/SpeciesSpotlight.aspx?id=346",
+        "supports": [
+          "Missouri occurrence",
+          "Missouri season and abundance"
+        ]
+      }
+    ]
+  },
+  "Setophaga tigrina": {
+    "scientificReferences": [
+      {
+        "organization": "Missouri Bird Records Committee",
+        "title": "Species Spotlight for Cape May Warbler",
+        "url": "https://mobirds.org/Birds/SpeciesSpotlight.aspx?id=318",
+        "supports": [
+          "Missouri occurrence",
+          "Missouri season and abundance"
+        ]
+      },
+      {
+        "organization": "Cornell Lab of Ornithology",
+        "title": "Cape May Warbler — Identification",
+        "url": "https://www.allaboutbirds.org/guide/Cape_May_Warbler/id",
+        "supports": "Identification and voice"
+      },
+      {
+        "organization": "Cornell Lab of Ornithology",
+        "title": "Cape May Warbler — Sounds",
+        "url": "https://www.allaboutbirds.org/guide/Cape_May_Warbler/sounds",
+        "supports": "Calls and song"
+      },
+      {
+        "organization": "Cornell Lab of Ornithology",
+        "title": "Cape May Warbler — Life History",
+        "url": "https://www.allaboutbirds.org/guide/Cape_May_Warbler/lifehistory",
+        "supports": "Behavior and diet; Nest placement, incubation and parental care"
+      },
+      {
+        "organization": "National Audubon Society",
+        "title": "Cape May Warbler | Audubon Field Guide",
+        "url": "https://www.audubon.org/field-guide/bird/cape-may-warbler",
+        "supports": "Behavior and diet; Nest placement, incubation and parental care; Global conservation category"
+      },
+      {
+        "organization": "Cornell Lab of Ornithology",
+        "title": "Cape May Warbler — Overview",
+        "url": "https://www.allaboutbirds.org/guide/Cape_May_Warbler/overview",
+        "supports": "Habitat, Missouri seasonal occurrence and feeding"
+      }
+    ]
+  },
+  "Spizella passerina": {
+    "scientificReferences": [
+      {
+        "organization": "Missouri Bird Records Committee",
+        "title": "Species Spotlight for Chipping Sparrow",
+        "url": "https://mobirds.org/Birds/SpeciesSpotlight.aspx?id=358",
+        "supports": [
+          "Missouri occurrence",
+          "Missouri season and abundance"
+        ]
+      },
+      {
+        "organization": "Missouri Department of Conservation",
+        "title": "Chipping Sparrow field guide",
+        "url": "https://mdc.mo.gov/discover-nature/field-guide/chipping-sparrow",
+        "supports": [
+          "Identification",
+          "Habitat",
+          "Nesting and development",
+          "Diet",
+          "Missouri occurrence"
+        ]
+      }
+    ]
+  },
+  "Spizella pallida": {
+    "scientificReferences": [
+      {
+        "organization": "Missouri Bird Records Committee",
+        "title": "Species Spotlight for Clay-colored Sparrow",
+        "url": "https://mobirds.org/Birds/SpeciesSpotlight.aspx?id=359",
+        "supports": [
+          "Missouri occurrence",
+          "Missouri season and abundance"
+        ]
+      }
+    ]
+  },
+  "Centronyx henslowii": {
+    "scientificReferences": [
+      {
+        "organization": "Missouri Bird Records Committee",
+        "title": "Species Spotlight for Henslow's Sparrow",
+        "url": "https://mobirds.org/Birds/SpeciesSpotlight.aspx?id=368",
+        "supports": [
+          "Missouri occurrence",
+          "Missouri season and abundance"
+        ]
+      },
+      {
+        "organization": "Missouri Department of Conservation",
+        "title": "Henslow’s Sparrow field guide",
+        "url": "https://mdc.mo.gov/discover-nature/field-guide/henslows-sparrow",
+        "supports": [
+          "Identification",
+          "Habitat",
+          "Nesting and development",
+          "Diet",
+          "Missouri occurrence"
+        ]
+      }
+    ]
+  },
+  "Ammodramus savannarum": {
+    "scientificReferences": [
+      {
+        "organization": "Missouri Bird Records Committee",
+        "title": "Species Spotlight for Grasshopper Sparrow",
+        "url": "https://mobirds.org/Birds/SpeciesSpotlight.aspx?id=366",
+        "supports": [
+          "Missouri occurrence",
+          "Missouri season and abundance"
+        ]
+      },
+      {
+        "organization": "Missouri Department of Conservation",
+        "title": "Grasshopper Sparrow field guide",
+        "url": "https://mdc.mo.gov/discover-nature/field-guide/grasshopper-sparrow",
+        "supports": [
+          "Identification",
+          "Habitat",
+          "Nesting and development",
+          "Diet",
+          "Missouri occurrence"
+        ]
+      }
+    ]
+  },
+  "Pooecetes gramineus": {
+    "scientificReferences": [
+      {
+        "organization": "Missouri Bird Records Committee",
+        "title": "Species Spotlight for Vesper Sparrow",
+        "url": "https://mobirds.org/Birds/SpeciesSpotlight.aspx?id=361",
+        "supports": [
+          "Missouri occurrence",
+          "Missouri season and abundance"
+        ]
+      },
+      {
+        "organization": "Missouri Department of Conservation",
+        "title": "Vesper Sparrow field guide",
+        "url": "https://mdc.mo.gov/discover-nature/field-guide/vesper-sparrow",
+        "supports": [
+          "Identification",
+          "Habitat",
+          "Nesting and development",
+          "Diet",
+          "Missouri occurrence"
+        ]
+      }
+    ]
+  },
+  "Melospiza lincolnii": {
+    "scientificReferences": [
+      {
+        "organization": "Missouri Bird Records Committee",
+        "title": "Species Spotlight for Lincoln's Sparrow",
+        "url": "https://mobirds.org/Birds/SpeciesSpotlight.aspx?id=373",
+        "supports": [
+          "Missouri occurrence",
+          "Missouri season and abundance"
+        ]
+      },
+      {
+        "organization": "Missouri Department of Conservation",
+        "title": "Lincoln's Sparrow field guide",
+        "url": "https://mdc.mo.gov/discover-nature/field-guide/lincolns-sparrow",
+        "supports": [
+          "Identification",
+          "Habitat",
+          "Nesting and development",
+          "Diet",
+          "Missouri occurrence"
+        ]
+      }
+    ]
+  },
+  "Zonotrichia leucophrys": {
+    "scientificReferences": [
+      {
+        "organization": "Missouri Bird Records Committee",
+        "title": "Species Spotlight for White-crowned Sparrow",
+        "url": "https://mobirds.org/Birds/SpeciesSpotlight.aspx?id=377",
+        "supports": [
+          "Missouri occurrence",
+          "Missouri season and abundance"
+        ]
+      },
+      {
+        "organization": "Missouri Department of Conservation",
+        "title": "White-Crowned Sparrow field guide",
+        "url": "https://mdc.mo.gov/discover-nature/field-guide/white-crowned-sparrow",
+        "supports": [
+          "Identification",
+          "Habitat",
+          "Nesting and development",
+          "Diet",
+          "Missouri occurrence"
+        ]
+      }
+    ]
+  },
+  "Chondestes grammacus": {
+    "scientificReferences": [
+      {
+        "organization": "Missouri Bird Records Committee",
+        "title": "Species Spotlight for Lark Sparrow",
+        "url": "https://mobirds.org/Birds/SpeciesSpotlight.aspx?id=362",
+        "supports": [
+          "Missouri occurrence",
+          "Missouri season and abundance"
+        ]
+      },
+      {
+        "organization": "Missouri Department of Conservation",
+        "title": "Lark Sparrow field guide",
+        "url": "https://mdc.mo.gov/discover-nature/field-guide/lark-sparrow",
+        "supports": [
+          "Identification",
+          "Habitat",
+          "Nesting and development",
+          "Diet",
+          "Missouri occurrence"
+        ]
+      }
+    ]
+  },
+  "Ammospiza leconteii": {
+    "scientificReferences": [
+      {
+        "organization": "Missouri Bird Records Committee",
+        "title": "Species Spotlight for LeConte's Sparrow",
+        "url": "https://mobirds.org/Birds/SpeciesSpotlight.aspx?id=369",
+        "supports": [
+          "Missouri occurrence",
+          "Missouri season and abundance"
+        ]
+      }
+    ]
+  },
+  "Zonotrichia querula": {
+    "scientificReferences": [
+      {
+        "organization": "Missouri Bird Records Committee",
+        "title": "Species Spotlight for Harris's Sparrow",
+        "url": "https://mobirds.org/Birds/SpeciesSpotlight.aspx?id=376",
+        "supports": [
+          "Missouri occurrence",
+          "Missouri season and abundance"
+        ]
+      }
+    ]
+  },
+  "Aythya valisineria": {
+    "scientificReferences": [
+      {
+        "organization": "Missouri Bird Records Committee",
+        "title": "Species Spotlight for Canvasback",
+        "url": "https://mobirds.org/Birds/SpeciesSpotlight.aspx?id=24",
+        "supports": [
+          "Missouri occurrence",
+          "Missouri season and abundance"
+        ]
+      }
+    ]
+  },
+  "Aythya americana": {
+    "scientificReferences": [
+      {
+        "organization": "Missouri Bird Records Committee",
+        "title": "Species Spotlight for Redhead",
+        "url": "https://mobirds.org/Birds/SpeciesSpotlight.aspx?id=25",
+        "supports": [
+          "Missouri occurrence",
+          "Missouri season and abundance"
+        ]
+      },
+      {
+        "organization": "Missouri Department of Conservation",
+        "title": "Redhead field guide",
+        "url": "https://mdc.mo.gov/discover-nature/field-guide/redhead",
+        "supports": [
+          "Identification",
+          "Habitat",
+          "Nesting and development",
+          "Diet",
+          "Missouri occurrence"
+        ]
+      }
+    ]
+  },
+  "Aythya collaris": {
+    "scientificReferences": [
+      {
+        "organization": "Missouri Bird Records Committee",
+        "title": "Species Spotlight for Ring-necked Duck",
+        "url": "https://mobirds.org/Birds/SpeciesSpotlight.aspx?id=26",
+        "supports": [
+          "Missouri occurrence",
+          "Missouri season and abundance"
+        ]
+      },
+      {
+        "organization": "Missouri Department of Conservation",
+        "title": "Ring-Necked Duck field guide",
+        "url": "https://mdc.mo.gov/discover-nature/field-guide/ring-necked-duck",
+        "supports": [
+          "Identification",
+          "Habitat",
+          "Nesting and development",
+          "Diet",
+          "Missouri occurrence"
+        ]
+      }
+    ]
+  },
+  "Aythya affinis": {
+    "scientificReferences": [
+      {
+        "organization": "Missouri Bird Records Committee",
+        "title": "Species Spotlight for Lesser Scaup",
+        "url": "https://mobirds.org/Birds/SpeciesSpotlight.aspx?id=28",
+        "supports": [
+          "Missouri occurrence",
+          "Missouri season and abundance"
+        ]
+      },
+      {
+        "organization": "Missouri Department of Conservation",
+        "title": "Lesser Scaup field guide",
+        "url": "https://mdc.mo.gov/discover-nature/field-guide/lesser-scaup",
+        "supports": [
+          "Identification",
+          "Habitat",
+          "Nesting and development",
+          "Diet",
+          "Missouri occurrence"
+        ]
+      }
+    ]
+  },
+  "Bucephala albeola": {
+    "scientificReferences": [
+      {
+        "organization": "Missouri Bird Records Committee",
+        "title": "Species Spotlight for Bufflehead",
+        "url": "https://mobirds.org/Birds/SpeciesSpotlight.aspx?id=35",
+        "supports": [
+          "Missouri occurrence",
+          "Missouri season and abundance"
+        ]
+      },
+      {
+        "organization": "Missouri Department of Conservation",
+        "title": "Bufflehead field guide",
+        "url": "https://mdc.mo.gov/discover-nature/field-guide/bufflehead",
+        "supports": [
+          "Identification",
+          "Habitat",
+          "Nesting and development",
+          "Diet",
+          "Missouri occurrence"
+        ]
+      }
+    ]
+  },
+  "Lophodytes cucullatus": {
+    "scientificReferences": [
+      {
+        "organization": "Missouri Bird Records Committee",
+        "title": "Species Spotlight for Hooded Merganser",
+        "url": "https://mobirds.org/Birds/SpeciesSpotlight.aspx?id=39",
+        "supports": [
+          "Missouri occurrence",
+          "Missouri season and abundance"
+        ]
+      },
+      {
+        "organization": "Missouri Department of Conservation",
+        "title": "Hooded Merganser field guide",
+        "url": "https://mdc.mo.gov/discover-nature/field-guide/hooded-merganser",
+        "supports": [
+          "Identification",
+          "Habitat",
+          "Nesting and development",
+          "Diet",
+          "Missouri occurrence"
+        ]
+      }
+    ]
+  },
+  "Mergus merganser": {
+    "scientificReferences": [
+      {
+        "organization": "Missouri Bird Records Committee",
+        "title": "Species Spotlight for Common Merganser",
+        "url": "https://mobirds.org/Birds/SpeciesSpotlight.aspx?id=40",
+        "supports": [
+          "Missouri occurrence",
+          "Missouri season and abundance"
+        ]
+      },
+      {
+        "organization": "Missouri Department of Conservation",
+        "title": "Common Merganser field guide",
+        "url": "https://mdc.mo.gov/discover-nature/field-guide/common-merganser",
+        "supports": [
+          "Identification",
+          "Habitat",
+          "Nesting and development",
+          "Diet",
+          "Missouri occurrence"
+        ]
+      }
+    ]
+  },
+  "Oxyura jamaicensis": {
+    "scientificReferences": [
+      {
+        "organization": "Missouri Bird Records Committee",
+        "title": "Species Spotlight for Ruddy Duck",
+        "url": "https://mobirds.org/Birds/SpeciesSpotlight.aspx?id=42",
+        "supports": [
+          "Missouri occurrence",
+          "Missouri season and abundance"
+        ]
+      },
+      {
+        "organization": "Missouri Department of Conservation",
+        "title": "Ruddy Duck field guide",
+        "url": "https://mdc.mo.gov/discover-nature/field-guide/ruddy-duck",
+        "supports": [
+          "Identification",
+          "Habitat",
+          "Nesting and development",
+          "Diet",
+          "Missouri occurrence"
+        ]
+      }
+    ]
+  },
+  "Cygnus buccinator": {
+    "scientificReferences": [
+      {
+        "organization": "Missouri Bird Records Committee",
+        "title": "Species Spotlight for Trumpeter Swan",
+        "url": "https://mobirds.org/Birds/SpeciesSpotlight.aspx?id=10",
+        "supports": [
+          "Missouri occurrence",
+          "Missouri season and abundance"
+        ]
+      },
+      {
+        "organization": "Missouri Department of Conservation",
+        "title": "Trumpeter Swan field guide",
+        "url": "https://mdc.mo.gov/discover-nature/field-guide/trumpeter-swan",
+        "supports": [
+          "Identification",
+          "Habitat",
+          "Nesting and development",
+          "Diet",
+          "Missouri occurrence"
+        ]
+      }
+    ]
+  },
+  "Cygnus columbianus": {
+    "scientificReferences": [
+      {
+        "organization": "Missouri Bird Records Committee",
+        "title": "Species Spotlight for Tundra Swan",
+        "url": "https://mobirds.org/Birds/SpeciesSpotlight.aspx?id=11",
+        "supports": [
+          "Missouri occurrence",
+          "Missouri season and abundance"
+        ]
+      },
+      {
+        "organization": "Missouri Department of Conservation",
+        "title": "Tundra Swan",
+        "url": "https://mdc.mo.gov/discover-nature/field-guide/tundra-swan",
+        "supports": "Missouri occurrence and species natural history"
+      },
+      {
+        "organization": "Cornell Lab of Ornithology",
+        "title": "Tundra Swan Life History",
+        "url": "https://www.allaboutbirds.org/guide/tundra_swan/lifehistory",
+        "supports": "Habitat, feeding, nesting, and development"
+      },
+      {
+        "organization": "National Audubon Society",
+        "title": "Tundra Swan",
+        "url": "https://www.audubon.org/field-guide/bird/tundra-swan",
+        "supports": "Species life history, identification, and reported global conservation category"
+      }
+    ]
+  },
+  "Aquila chrysaetos": {
+    "scientificReferences": [
+      {
+        "organization": "Missouri Bird Records Committee",
+        "title": "Species Spotlight for Golden Eagle",
+        "url": "https://mobirds.org/Birds/SpeciesSpotlight.aspx?id=102",
+        "supports": [
+          "Missouri occurrence",
+          "Missouri season and abundance"
+        ]
+      }
+    ]
+  },
+  "Buteo swainsoni": {
+    "scientificReferences": [
+      {
+        "organization": "Missouri Bird Records Committee",
+        "title": "Species Spotlight for Swainson's Hawk",
+        "url": "https://mobirds.org/Birds/SpeciesSpotlight.aspx?id=98",
+        "supports": [
+          "Missouri occurrence",
+          "Missouri season and abundance"
+        ]
+      },
+      {
+        "organization": "Cornell Lab of Ornithology",
+        "title": "Swainson's Hawk Life History",
+        "url": "https://www.allaboutbirds.org/guide/Swainsons_Hawk/lifehistory",
+        "supports": "Habitat, feeding, nesting, and development"
+      },
+      {
+        "organization": "National Audubon Society",
+        "title": "Swainson's Hawk",
+        "url": "https://www.audubon.org/field-guide/bird/swainsons-hawk",
+        "supports": "Species life history, identification, and reported global conservation category"
+      },
+      {
+        "organization": "Missouri Department of Conservation",
+        "title": "Missouri's Raptors",
+        "url": "https://mdc.mo.gov/sites/default/files/2025-06/Missouris%20Raptors%202025_508.pdf",
+        "supports": "Missouri occurrence and species natural history"
+      },
+      {
+        "organization": "Missouri Department of Conservation",
+        "title": "Missouri Species and Communities of Conservation Concern Checklist 2026",
+        "url": "https://mdc.mo.gov/sites/default/files/2025-12/2026%20SOCC%20Checklist.pdf",
+        "supports": "Missouri conservation rank"
+      },
+      {
+        "organization": "BirdLife International",
+        "title": "Swainson's Hawk species factsheet",
+        "url": "https://datazone.birdlife.org/species/factsheet/swainsons-hawk-buteo-swainsoni",
+        "supports": "Global IUCN conservation assessment"
+      }
+    ]
+  },
+  "Buteo regalis": {
+    "scientificReferences": [
+      {
+        "organization": "Missouri Bird Records Committee",
+        "title": "Species Spotlight for Ferruginous Hawk",
+        "url": "https://mobirds.org/Birds/SpeciesSpotlight.aspx?id=100",
+        "supports": [
+          "Missouri occurrence",
+          "Missouri season and abundance"
+        ]
+      }
+    ]
+  },
+  "Coragyps atratus": {
+    "scientificReferences": [
+      {
+        "organization": "Missouri Bird Records Committee",
+        "title": "Species Spotlight for Black Vulture",
+        "url": "https://mobirds.org/Birds/SpeciesSpotlight.aspx?id=83",
+        "supports": [
+          "Missouri occurrence",
+          "Missouri season and abundance"
+        ]
+      },
+      {
+        "organization": "Missouri Department of Conservation",
+        "title": "Black Vulture field guide",
+        "url": "https://mdc.mo.gov/discover-nature/field-guide/black-vulture",
+        "supports": [
+          "Identification",
+          "Habitat",
+          "Nesting and development",
+          "Diet",
+          "Missouri occurrence"
+        ]
+      }
+    ]
+  },
+  "Accipiter gentilis": {
+    "scientificReferences": [
+      {
+        "organization": "Missouri Bird Records Committee",
+        "title": "Species Spotlight for American Goshawk",
+        "url": "https://mobirds.org/Birds/SpeciesSpotlight.aspx?id=94",
+        "supports": [
+          "Missouri occurrence",
+          "Missouri season and abundance"
+        ]
+      }
+    ]
+  },
+  "Asio otus": {
+    "scientificReferences": [
+      {
+        "organization": "Missouri Bird Records Committee",
+        "title": "Species Spotlight for Long-eared Owl",
+        "url": "https://mobirds.org/Birds/SpeciesSpotlight.aspx?id=208",
+        "supports": [
+          "Missouri occurrence",
+          "Missouri season and abundance"
+        ]
+      },
+      {
+        "organization": "Missouri Department of Conservation",
+        "title": "Long-Eared Owl",
+        "url": "https://mdc.mo.gov/discover-nature/field-guide/long-eared-owl",
+        "supports": "Missouri occurrence and species natural history"
+      },
+      {
+        "organization": "Cornell Lab of Ornithology",
+        "title": "Long-eared Owl Life History",
+        "url": "https://www.allaboutbirds.org/guide/Long-eared_Owl/lifehistory",
+        "supports": "Habitat, feeding, nesting, and development"
+      },
+      {
+        "organization": "National Audubon Society",
+        "title": "Long-eared Owl",
+        "url": "https://www.audubon.org/field-guide/bird/long-eared-owl",
+        "supports": "Species life history, identification, and reported global conservation category"
+      },
+      {
+        "organization": "Missouri Department of Conservation",
+        "title": "Missouri Species and Communities of Conservation Concern Checklist 2026",
+        "url": "https://mdc.mo.gov/sites/default/files/2025-12/2026%20SOCC%20Checklist.pdf",
+        "supports": "Missouri conservation rank"
+      }
+    ]
+  },
+  "Athene cunicularia": {
+    "scientificReferences": [
+      {
+        "organization": "Missouri Bird Records Committee",
+        "title": "Species Spotlight for Burrowing Owl",
+        "url": "https://mobirds.org/Birds/SpeciesSpotlight.aspx?id=206",
+        "supports": [
+          "Missouri occurrence",
+          "Missouri season and abundance"
+        ]
+      }
+    ]
+  },
+  "Strix nebulosa": {
+    "scientificReferences": [
+      {
+        "organization": "Cornell Lab of Ornithology",
+        "title": "Great Gray Owl Identification",
+        "url": "https://www.allaboutbirds.org/guide/Great_Gray_Owl/id",
+        "supports": "Identification and general range; not evidence of Missouri occurrence"
+      }
+    ]
+  },
+  "Tyto alba": {
+    "scientificReferences": [
+      {
+        "organization": "Missouri Bird Records Committee",
+        "title": "Species Spotlight for American Barn Owl",
+        "url": "https://mobirds.org/Birds/SpeciesSpotlight.aspx?id=202",
+        "supports": [
+          "Missouri occurrence",
+          "Missouri season and abundance"
+        ]
+      },
+      {
+        "organization": "Missouri Department of Conservation",
+        "title": "American Barn Owl",
+        "url": "https://mdc.mo.gov/discover-nature/field-guide/american-barn-owl",
+        "supports": "Missouri occurrence and species natural history"
+      },
+      {
+        "organization": "Cornell Lab of Ornithology",
+        "title": "American Barn Owl Life History",
+        "url": "https://www.allaboutbirds.org/guide/Barn_Owl/lifehistory",
+        "supports": "Habitat, feeding, nesting, and development"
+      },
+      {
+        "organization": "Cornell Lab of Ornithology",
+        "title": "American Barn Owl Overview",
+        "url": "https://www.allaboutbirds.org/guide/barn_owl/overview",
+        "supports": "Species overview, identification, and behavior"
+      },
+      {
+        "organization": "National Audubon Society",
+        "title": "American Barn Owl",
+        "url": "https://www.audubon.org/field-guide/bird/american-barn-owl",
+        "supports": "Species life history, identification, and reported global conservation category"
+      }
+    ]
+  },
+  "Micrathene whitneyi": {
+    "scientificReferences": [
+      {
+        "organization": "Cornell Lab of Ornithology",
+        "title": "Elf Owl Identification",
+        "url": "https://www.allaboutbirds.org/guide/Elf_Owl/id",
+        "supports": "Identification and general range; not evidence of Missouri occurrence"
+      }
+    ]
+  },
+  "Pipilo erythrophthalmus": {
+    "scientificReferences": [
+      {
+        "organization": "Missouri Bird Records Committee",
+        "title": "Species Spotlight for Eastern Towhee",
+        "url": "https://mobirds.org/Birds/SpeciesSpotlight.aspx?id=354",
+        "supports": [
+          "Missouri occurrence",
+          "Missouri season and abundance"
+        ]
+      },
+      {
+        "organization": "Missouri Department of Conservation",
+        "title": "Eastern Towhee field guide",
+        "url": "https://mdc.mo.gov/discover-nature/field-guide/eastern-towhee",
+        "supports": [
+          "Identification",
+          "Habitat",
+          "Nesting and development",
+          "Diet",
+          "Missouri occurrence"
+        ]
+      }
+    ]
+  },
+  "Dolichonyx oryzivorus": {
+    "scientificReferences": [
+      {
+        "organization": "Missouri Bird Records Committee",
+        "title": "Species Spotlight for Bobolink",
+        "url": "https://mobirds.org/Birds/SpeciesSpotlight.aspx?id=393",
+        "supports": [
+          "Missouri occurrence",
+          "Missouri season and abundance"
+        ]
+      },
+      {
+        "organization": "Missouri Department of Conservation",
+        "title": "Bobolink | Field Guide",
+        "url": "https://mdc.mo.gov/discover-nature/field-guide/bobolink",
+        "supports": "Identification and voice; Habitat, Missouri seasonal occurrence and feeding; Nest placement, incubation and parental care"
+      },
+      {
+        "organization": "National Audubon Society",
+        "title": "Bobolink | Audubon Field Guide",
+        "url": "https://www.audubon.org/field-guide/bird/bobolink",
+        "supports": "Identification and voice; Nest placement, incubation and parental care"
+      },
+      {
+        "organization": "Cornell Lab of Ornithology",
+        "title": "Bobolink | Cornell Land Trust Bird Conservation Initiative",
+        "url": "https://www.birds.cornell.edu/landtrust/bobolink-bobo/",
+        "supports": "Habitat, Missouri seasonal occurrence and feeding; Ecology and conservation threats"
+      },
+      {
+        "organization": "BirdLife International",
+        "title": "Bobolink species factsheet",
+        "url": "https://datazone.birdlife.org/species/factsheet/bobolink-dolichonyx-oryzivorus",
+        "supports": "Global status and population trends; Global conservation category"
+      }
+    ]
+  },
+  "Icterus spurius": {
+    "scientificReferences": [
+      {
+        "organization": "Missouri Bird Records Committee",
+        "title": "Species Spotlight for Orchard Oriole",
+        "url": "https://mobirds.org/Birds/SpeciesSpotlight.aspx?id=404",
+        "supports": [
+          "Missouri occurrence",
+          "Missouri season and abundance"
+        ]
+      }
+    ]
+  },
+  "Xanthocephalus xanthocephalus": {
+    "scientificReferences": [
+      {
+        "organization": "Missouri Bird Records Committee",
+        "title": "Species Spotlight for Yellow-headed Blackbird",
+        "url": "https://mobirds.org/Birds/SpeciesSpotlight.aspx?id=397",
+        "supports": [
+          "Missouri occurrence",
+          "Missouri season and abundance"
+        ]
+      }
+    ]
+  },
+  "Euphagus carolinus": {
+    "scientificReferences": [
+      {
+        "organization": "Missouri Bird Records Committee",
+        "title": "Species Spotlight for Rusty Blackbird",
+        "url": "https://mobirds.org/Birds/SpeciesSpotlight.aspx?id=398",
+        "supports": [
+          "Missouri occurrence",
+          "Missouri season and abundance"
+        ]
+      },
+      {
+        "organization": "Missouri Department of Conservation",
+        "title": "Rusty Blackbird field guide",
+        "url": "https://mdc.mo.gov/discover-nature/field-guide/rusty-blackbird",
+        "supports": [
+          "Identification",
+          "Habitat",
+          "Nesting and development",
+          "Diet",
+          "Missouri occurrence"
+        ]
+      }
+    ]
+  },
+  "Gavia immer": {
+    "scientificReferences": [
+      {
+        "organization": "Missouri Bird Records Committee",
+        "title": "Species Spotlight for Common Loon",
+        "url": "https://mobirds.org/Birds/SpeciesSpotlight.aspx?id=51",
+        "supports": [
+          "Missouri occurrence",
+          "Missouri season and abundance"
+        ]
+      },
+      {
+        "organization": "Missouri Department of Conservation",
+        "title": "Common Loon field guide",
+        "url": "https://mdc.mo.gov/discover-nature/field-guide/common-loon",
+        "supports": [
+          "Identification",
+          "Habitat",
+          "Nesting and development",
+          "Diet",
+          "Missouri occurrence"
+        ]
+      }
+    ]
+  },
+  "Podiceps auritus": {
+    "scientificReferences": [
+      {
+        "organization": "Missouri Bird Records Committee",
+        "title": "Species Spotlight for Horned Grebe",
+        "url": "https://mobirds.org/Birds/SpeciesSpotlight.aspx?id=54",
+        "supports": [
+          "Missouri occurrence",
+          "Missouri season and abundance"
+        ]
+      },
+      {
+        "organization": "Missouri Department of Conservation",
+        "title": "Horned Grebe",
+        "url": "https://mdc.mo.gov/discover-nature/field-guide/horned-grebe",
+        "supports": "Missouri occurrence and species natural history"
+      },
+      {
+        "organization": "Missouri Department of Conservation",
+        "title": "Wild Guide",
+        "url": "https://mdc.mo.gov/wild-guide-5",
+        "supports": "Missouri passage timing"
+      },
+      {
+        "organization": "Cornell Lab of Ornithology",
+        "title": "Horned Grebe Life History",
+        "url": "https://www.allaboutbirds.org/guide/horned_grebe/lifehistory",
+        "supports": "Habitat, feeding, nesting, and development"
+      },
+      {
+        "organization": "National Audubon Society",
+        "title": "Horned Grebe",
+        "url": "https://www.audubon.org/field-guide/bird/horned-grebe",
+        "supports": "Species life history, identification, and reported global conservation category"
+      }
+    ]
+  },
+  "Podilymbus podiceps": {
+    "scientificReferences": [
+      {
+        "organization": "Missouri Bird Records Committee",
+        "title": "Species Spotlight for Pied-billed Grebe",
+        "url": "https://mobirds.org/Birds/SpeciesSpotlight.aspx?id=53",
+        "supports": [
+          "Missouri occurrence",
+          "Missouri season and abundance"
+        ]
+      },
+      {
+        "organization": "Missouri Department of Conservation",
+        "title": "Pied-Billed Grebe field guide",
+        "url": "https://mdc.mo.gov/discover-nature/field-guide/pied-billed-grebe",
+        "supports": [
+          "Identification",
+          "Habitat",
+          "Nesting and development",
+          "Diet",
+          "Missouri occurrence"
+        ]
+      }
+    ]
+  },
+  "Fulica americana": {
+    "scientificReferences": [
+      {
+        "organization": "Missouri Bird Records Committee",
+        "title": "Species Spotlight for American Coot",
+        "url": "https://mobirds.org/Birds/SpeciesSpotlight.aspx?id=115",
+        "supports": [
+          "Missouri occurrence",
+          "Missouri season and abundance"
+        ]
+      },
+      {
+        "organization": "Missouri Department of Conservation",
+        "title": "American Coot field guide",
+        "url": "https://mdc.mo.gov/discover-nature/field-guide/american-coot",
+        "supports": [
+          "Identification",
+          "Habitat",
+          "Nesting and development",
+          "Diet",
+          "Missouri occurrence"
+        ]
+      }
+    ]
+  },
+  "Porzana carolina": {
+    "scientificReferences": [
+      {
+        "organization": "Missouri Bird Records Committee",
+        "title": "Species Spotlight for Sora",
+        "url": "https://mobirds.org/Birds/SpeciesSpotlight.aspx?id=112",
+        "supports": [
+          "Missouri occurrence",
+          "Missouri season and abundance"
+        ]
+      },
+      {
+        "organization": "Missouri Department of Conservation",
+        "title": "Sora field guide",
+        "url": "https://mdc.mo.gov/discover-nature/field-guide/sora",
+        "supports": [
+          "Identification",
+          "Habitat",
+          "Nesting and development",
+          "Diet",
+          "Missouri occurrence"
+        ]
+      }
+    ]
+  },
+  "Piranga rubra": {
+    "scientificReferences": [
+      {
+        "organization": "Missouri Bird Records Committee",
+        "title": "Species Spotlight for Summer Tanager",
+        "url": "https://mobirds.org/Birds/SpeciesSpotlight.aspx?id=349",
+        "supports": [
+          "Missouri occurrence",
+          "Missouri season and abundance"
+        ]
+      },
+      {
+        "organization": "Missouri Department of Conservation",
+        "title": "Summer Tanager field guide",
+        "url": "https://mdc.mo.gov/discover-nature/field-guide/summer-tanager",
+        "supports": [
+          "Identification",
+          "Habitat",
+          "Nesting and development",
+          "Diet",
+          "Missouri occurrence"
+        ]
+      }
+    ]
+  },
+  "Ardea herodias": {
+    "scientificReferences": [
+      {
+        "organization": "Missouri Bird Records Committee",
+        "title": "Species Spotlight for Great Blue Heron",
+        "url": "https://mobirds.org/Birds/SpeciesSpotlight.aspx?id=68",
+        "supports": [
+          "Missouri occurrence",
+          "Missouri season and abundance"
+        ]
+      },
+      {
+        "organization": "Missouri Department of Conservation",
+        "title": "Great Blue Heron field guide",
+        "url": "https://mdc.mo.gov/discover-nature/field-guide/great-blue-heron",
+        "supports": [
+          "Identification",
+          "Habitat",
+          "Nesting and development",
+          "Diet",
+          "Missouri occurrence"
+        ]
+      }
+    ]
+  },
+  "Butorides virescens": {
+    "scientificReferences": [
+      {
+        "organization": "Missouri Bird Records Committee",
+        "title": "Species Spotlight for Green Heron",
+        "url": "https://mobirds.org/Birds/SpeciesSpotlight.aspx?id=75",
+        "supports": [
+          "Missouri occurrence",
+          "Missouri season and abundance"
+        ]
+      },
+      {
+        "organization": "Missouri Department of Conservation",
+        "title": "Green Heron field guide",
+        "url": "https://mdc.mo.gov/discover-nature/field-guide/green-heron",
+        "supports": [
+          "Identification",
+          "Habitat",
+          "Nesting and development",
+          "Diet",
+          "Missouri occurrence"
+        ]
+      }
+    ]
+  },
+  "Charadrius vociferus": {
+    "scientificReferences": [
+      {
+        "organization": "Missouri Bird Records Committee",
+        "title": "Species Spotlight for Killdeer",
+        "url": "https://mobirds.org/Birds/SpeciesSpotlight.aspx?id=124",
+        "supports": [
+          "Missouri occurrence",
+          "Missouri season and abundance"
+        ]
+      },
+      {
+        "organization": "Missouri Department of Conservation",
+        "title": "Killdeer field guide",
+        "url": "https://mdc.mo.gov/discover-nature/field-guide/killdeer",
+        "supports": [
+          "Identification",
+          "Habitat",
+          "Nesting and development",
+          "Diet",
+          "Missouri occurrence"
+        ]
+      }
+    ]
+  },
+  "Sayornis phoebe": {
+    "scientificReferences": [
+      {
+        "organization": "Missouri Bird Records Committee",
+        "title": "Species Spotlight for Eastern Phoebe",
+        "url": "https://mobirds.org/Birds/SpeciesSpotlight.aspx?id=241",
+        "supports": [
+          "Missouri occurrence",
+          "Missouri season and abundance"
+        ]
+      },
+      {
+        "organization": "Missouri Department of Conservation",
+        "title": "Eastern Phoebe field guide",
+        "url": "https://mdc.mo.gov/discover-nature/field-guide/eastern-phoebe",
+        "supports": [
+          "Identification",
+          "Habitat",
+          "Nesting and development",
+          "Diet",
+          "Missouri occurrence"
+        ]
+      }
+    ]
+  },
+  "Myiarchus crinitus": {
+    "scientificReferences": [
+      {
+        "organization": "Missouri Bird Records Committee",
+        "title": "Species Spotlight for Great Crested Flycatcher",
+        "url": "https://mobirds.org/Birds/SpeciesSpotlight.aspx?id=244",
+        "supports": [
+          "Missouri occurrence",
+          "Missouri season and abundance"
+        ]
+      }
+    ]
+  },
+  "Passerina cyanea": {
+    "scientificReferences": [
+      {
+        "organization": "Missouri Bird Records Committee",
+        "title": "Species Spotlight for Indigo Bunting",
+        "url": "https://mobirds.org/Birds/SpeciesSpotlight.aspx?id=390",
+        "supports": [
+          "Missouri occurrence",
+          "Missouri season and abundance"
+        ]
+      }
+    ]
+  },
+  "Piranga olivacea": {
+    "scientificReferences": [
+      {
+        "organization": "Missouri Bird Records Committee",
+        "title": "Species Spotlight for Scarlet Tanager",
+        "url": "https://mobirds.org/Birds/SpeciesSpotlight.aspx?id=350",
+        "supports": [
+          "Missouri occurrence",
+          "Missouri season and abundance"
+        ]
+      }
+    ]
+  },
+  "Dryocopus pileatus": {
+    "scientificReferences": [
+      {
+        "organization": "Missouri Bird Records Committee",
+        "title": "Species Spotlight for Pileated Woodpecker",
+        "url": "https://mobirds.org/Birds/SpeciesSpotlight.aspx?id=232",
+        "supports": [
+          "Missouri occurrence",
+          "Missouri season and abundance"
+        ]
+      }
+    ]
+  },
+  "Pandion haliaetus": {
+    "scientificReferences": [
+      {
+        "organization": "Missouri Bird Records Committee",
+        "title": "Species Spotlight for Osprey",
+        "url": "https://mobirds.org/Birds/SpeciesSpotlight.aspx?id=86",
+        "supports": [
+          "Missouri occurrence",
+          "Missouri season and abundance"
+        ]
+      }
+    ]
+  },
+  "Bubo virginianus": {
+    "scientificReferences": [
+      {
+        "organization": "Missouri Bird Records Committee",
+        "title": "Species Spotlight for Great Horned Owl",
+        "url": "https://mobirds.org/Birds/SpeciesSpotlight.aspx?id=204",
+        "supports": [
+          "Missouri occurrence",
+          "Missouri season and abundance"
+        ]
+      }
+    ]
+  },
+  "Strix varia": {
+    "scientificReferences": [
+      {
+        "organization": "Missouri Bird Records Committee",
+        "title": "Species Spotlight for Barred Owl",
+        "url": "https://mobirds.org/Birds/SpeciesSpotlight.aspx?id=207",
+        "supports": [
+          "Missouri occurrence",
+          "Missouri season and abundance"
+        ]
+      },
+      {
+        "organization": "Missouri Department of Conservation",
+        "title": "Barred Owl field guide",
+        "url": "https://mdc.mo.gov/discover-nature/field-guide/barred-owl",
+        "supports": [
+          "Identification",
+          "Habitat",
+          "Nesting and development",
+          "Diet",
+          "Missouri occurrence"
+        ]
+      }
+    ]
+  },
+  "Megaceryle alcyon": {
+    "scientificReferences": [
+      {
+        "organization": "Missouri Bird Records Committee",
+        "title": "Species Spotlight for Belted Kingfisher",
+        "url": "https://mobirds.org/Birds/SpeciesSpotlight.aspx?id=222",
+        "supports": [
+          "Missouri occurrence",
+          "Missouri season and abundance"
+        ]
+      },
+      {
+        "organization": "Missouri Department of Conservation",
+        "title": "Belted Kingfisher field guide",
+        "url": "https://mdc.mo.gov/discover-nature/field-guide/belted-kingfisher",
+        "supports": [
+          "Identification",
+          "Habitat",
+          "Nesting and development",
+          "Diet",
+          "Missouri occurrence"
+        ]
+      }
+    ]
+  },
+  "Tyrannus tyrannus": {
+    "scientificReferences": [
+      {
+        "organization": "Missouri Bird Records Committee",
+        "title": "Species Spotlight for Eastern Kingbird",
+        "url": "https://mobirds.org/Birds/SpeciesSpotlight.aspx?id=246",
+        "supports": [
+          "Missouri occurrence",
+          "Missouri season and abundance"
+        ]
+      },
+      {
+        "organization": "Missouri Department of Conservation",
+        "title": "Eastern Kingbird field guide",
+        "url": "https://mdc.mo.gov/discover-nature/field-guide/eastern-kingbird",
+        "supports": [
+          "Identification",
+          "Habitat",
+          "Nesting and development",
+          "Diet",
+          "Missouri occurrence"
+        ]
+      }
+    ]
+  },
+  "Lanius ludovicianus": {
+    "scientificReferences": [
+      {
+        "organization": "Missouri Bird Records Committee",
+        "title": "Species Spotlight for Loggerhead Shrike",
+        "url": "https://mobirds.org/Birds/SpeciesSpotlight.aspx?id=248",
+        "supports": [
+          "Missouri occurrence",
+          "Missouri season and abundance"
+        ]
+      },
+      {
+        "organization": "Missouri Department of Conservation",
+        "title": "Loggerhead Shrike | Field Guide",
+        "url": "https://mdc.mo.gov/discover-nature/field-guide/loggerhead-shrike",
+        "supports": "Identification and voice; Habitat, Missouri seasonal occurrence and feeding; Ecology and conservation threats"
+      },
+      {
+        "organization": "Cornell Lab of Ornithology",
+        "title": "Loggerhead Shrike — Life History",
+        "url": "https://www.allaboutbirds.org/guide/Loggerhead_Shrike/overview",
+        "supports": "Identification and voice"
+      },
+      {
+        "organization": "National Audubon Society",
+        "title": "Loggerhead Shrike | Audubon Field Guide",
+        "url": "https://www.audubon.org/field-guide/bird/loggerhead-shrike",
+        "supports": "Habitat, Missouri seasonal occurrence and feeding; Nest placement, incubation and parental care"
+      },
+      {
+        "organization": "BirdLife International",
+        "title": "Loggerhead Shrike species factsheet",
+        "url": "https://datazone.birdlife.org/species/factsheet/loggerhead-shrike-lanius-ludovicianus",
+        "supports": "Global status and population trends; Global conservation category"
+      },
+      {
+        "organization": "Missouri Department of Conservation",
+        "title": "Missouri Species and Communities of Conservation Concern Checklist (2026)",
+        "url": "https://mdc.mo.gov/sites/default/files/2025-12/2026%20SOCC%20Checklist.pdf",
+        "supports": "Missouri Natural Heritage rank (not a legal designation)"
+      }
+    ]
+  },
+  "Falco sparverius": {
+    "scientificReferences": [
+      {
+        "organization": "Missouri Bird Records Committee",
+        "title": "Species Spotlight for American Kestrel",
+        "url": "https://mobirds.org/Birds/SpeciesSpotlight.aspx?id=103",
+        "supports": [
+          "Missouri occurrence",
+          "Missouri season and abundance"
+        ]
+      },
+      {
+        "organization": "Missouri Department of Conservation",
+        "title": "American Kestrel field guide",
+        "url": "https://mdc.mo.gov/discover-nature/field-guide/american-kestrel",
+        "supports": [
+          "Identification",
+          "Habitat",
+          "Nesting and development",
+          "Diet",
+          "Missouri occurrence"
+        ]
+      }
+    ]
+  },
+  "Falco peregrinus": {
+    "scientificReferences": [
+      {
+        "organization": "Missouri Bird Records Committee",
+        "title": "Species Spotlight for Peregrine Falcon",
+        "url": "https://mobirds.org/Birds/SpeciesSpotlight.aspx?id=106",
+        "supports": [
+          "Missouri occurrence",
+          "Missouri season and abundance"
+        ]
+      },
+      {
+        "organization": "Missouri Department of Conservation",
+        "title": "Peregrine Falcon field guide",
+        "url": "https://mdc.mo.gov/discover-nature/field-guide/peregrine-falcon",
+        "supports": [
+          "Identification",
+          "Habitat",
+          "Nesting and development",
+          "Diet",
+          "Missouri occurrence"
+        ]
+      }
+    ]
+  },
+  "Cathartes aura": {
+    "scientificReferences": [
+      {
+        "organization": "Missouri Bird Records Committee",
+        "title": "Species Spotlight for Turkey Vulture",
+        "url": "https://mobirds.org/Birds/SpeciesSpotlight.aspx?id=84",
+        "supports": [
+          "Missouri occurrence",
+          "Missouri season and abundance"
+        ]
+      },
+      {
+        "organization": "Missouri Department of Conservation",
+        "title": "Turkey Vulture field guide",
+        "url": "https://mdc.mo.gov/discover-nature/field-guide/turkey-vulture",
+        "supports": [
+          "Identification",
+          "Habitat",
+          "Nesting and development",
+          "Diet",
+          "Missouri occurrence"
+        ]
+      }
+    ]
+  },
+  "Colaptes auratus": {
+    "scientificReferences": [
+      {
+        "organization": "Missouri Bird Records Committee",
+        "title": "Species Spotlight for Northern Flicker",
+        "url": "https://mobirds.org/Birds/SpeciesSpotlight.aspx?id=231",
+        "supports": [
+          "Missouri occurrence",
+          "Missouri season and abundance"
+        ]
+      },
+      {
+        "organization": "Missouri Department of Conservation",
+        "title": "Northern Flicker field guide",
+        "url": "https://mdc.mo.gov/discover-nature/field-guide/northern-flicker",
+        "supports": [
+          "Identification",
+          "Habitat",
+          "Nesting and development",
+          "Diet",
+          "Missouri occurrence"
+        ]
+      }
+    ]
+  },
+  "Melanerpes erythrocephalus": {
+    "scientificReferences": [
+      {
+        "organization": "Missouri Bird Records Committee",
+        "title": "Species Spotlight for Red-headed Woodpecker",
+        "url": "https://mobirds.org/Birds/SpeciesSpotlight.aspx?id=224",
+        "supports": [
+          "Missouri occurrence",
+          "Missouri season and abundance"
+        ]
+      },
+      {
+        "organization": "Missouri Department of Conservation",
+        "title": "Red-Headed Woodpecker field guide",
+        "url": "https://mdc.mo.gov/discover-nature/field-guide/red-headed-woodpecker",
+        "supports": [
+          "Identification",
+          "Habitat",
+          "Nesting and development",
+          "Diet",
+          "Missouri occurrence"
+        ]
+      }
+    ]
+  },
+  "Sphyrapicus varius": {
+    "scientificReferences": [
+      {
+        "organization": "Missouri Bird Records Committee",
+        "title": "Species Spotlight for Yellow-bellied Sapsucker",
+        "url": "https://mobirds.org/Birds/SpeciesSpotlight.aspx?id=226",
+        "supports": [
+          "Missouri occurrence",
+          "Missouri season and abundance"
+        ]
+      },
+      {
+        "organization": "Missouri Department of Conservation",
+        "title": "Yellow-Bellied Sapsucker field guide",
+        "url": "https://mdc.mo.gov/discover-nature/field-guide/yellow-bellied-sapsucker",
+        "supports": [
+          "Identification",
+          "Habitat",
+          "Nesting and development",
+          "Diet",
+          "Missouri occurrence"
+        ]
+      }
+    ]
+  },
+  "Troglodytes aedon": {
+    "scientificReferences": [
+      {
+        "organization": "Missouri Bird Records Committee",
+        "title": "Species Spotlight for Northern House Wren",
+        "url": "https://mobirds.org/Birds/SpeciesSpotlight.aspx?id=282",
+        "supports": [
+          "Missouri occurrence",
+          "Missouri season and abundance"
+        ]
+      },
+      {
+        "organization": "Missouri Department of Conservation",
+        "title": "Northern House Wren field guide",
+        "url": "https://mdc.mo.gov/discover-nature/field-guide/northern-house-wren",
+        "supports": [
+          "Identification",
+          "Habitat",
+          "Nesting and development",
+          "Diet",
+          "Missouri occurrence"
+        ]
+      }
+    ]
+  },
+  "Cistothorus palustris": {
+    "scientificReferences": [
+      {
+        "organization": "Missouri Bird Records Committee",
+        "title": "Species Spotlight for Eastern Marsh-Wren",
+        "url": "https://mobirds.org/Birds/SpeciesSpotlight.aspx?id=285",
+        "supports": [
+          "Missouri occurrence",
+          "Missouri season and abundance"
+        ]
+      }
+    ]
+  },
+  "Regulus satrapa": {
+    "scientificReferences": [
+      {
+        "organization": "Missouri Bird Records Committee",
+        "title": "Species Spotlight for Golden-crowned Kinglet",
+        "url": "https://mobirds.org/Birds/SpeciesSpotlight.aspx?id=286",
+        "supports": [
+          "Missouri occurrence",
+          "Missouri season and abundance"
+        ]
+      },
+      {
+        "organization": "Missouri Department of Conservation",
+        "title": "Golden-Crowned Kinglet field guide",
+        "url": "https://mdc.mo.gov/discover-nature/field-guide/golden-crowned-kinglet",
+        "supports": [
+          "Identification",
+          "Habitat",
+          "Nesting and development",
+          "Diet",
+          "Missouri occurrence"
+        ]
+      }
+    ]
+  },
+  "Melanerpes carolinus": {
+    "scientificReferences": [
+      {
+        "organization": "Missouri Bird Records Committee",
+        "title": "Species Spotlight for Red-bellied Woodpecker",
+        "url": "https://mobirds.org/Birds/SpeciesSpotlight.aspx?id=225",
+        "supports": [
+          "Missouri occurrence",
+          "Missouri season and abundance"
+        ]
+      }
+    ]
+  },
+  "Contopus virens": {
+    "scientificReferences": [
+      {
+        "organization": "Missouri Bird Records Committee",
+        "title": "Species Spotlight for Eastern Wood-Pewee",
+        "url": "https://mobirds.org/Birds/SpeciesSpotlight.aspx?id=235",
+        "supports": [
+          "Missouri occurrence",
+          "Missouri season and abundance"
+        ]
+      }
+    ]
+  },
+  "Empidonax virescens": {
+    "scientificReferences": [
+      {
+        "organization": "Missouri Bird Records Committee",
+        "title": "Species Spotlight for Acadian Flycatcher",
+        "url": "https://mobirds.org/Birds/SpeciesSpotlight.aspx?id=237",
+        "supports": [
+          "Missouri occurrence",
+          "Missouri season and abundance"
+        ]
+      }
+    ]
+  },
+  "Ardea alba": {
+    "scientificReferences": [
+      {
+        "organization": "Missouri Bird Records Committee",
+        "title": "Species Spotlight for American Egret",
+        "url": "https://mobirds.org/Birds/SpeciesSpotlight.aspx?id=69",
+        "supports": [
+          "Missouri occurrence",
+          "Missouri season and abundance"
+        ]
+      }
+    ]
+  },
+  "Egretta thula": {
+    "scientificReferences": [
+      {
+        "organization": "Missouri Bird Records Committee",
+        "title": "Species Spotlight for Snowy Egret",
+        "url": "https://mobirds.org/Birds/SpeciesSpotlight.aspx?id=70",
+        "supports": [
+          "Missouri occurrence",
+          "Missouri season and abundance"
+        ]
+      }
+    ]
+  },
+  "Bubulcus ibis": {
+    "scientificReferences": [
+      {
+        "organization": "Missouri Bird Records Committee",
+        "title": "Species Spotlight for Western Cattle Egret",
+        "url": "https://mobirds.org/Birds/SpeciesSpotlight.aspx?id=74",
+        "supports": [
+          "Missouri occurrence",
+          "Missouri season and abundance"
+        ]
+      }
+    ]
+  },
+  "Nannopterum auritum": {
+    "scientificReferences": [
+      {
+        "organization": "Missouri Bird Records Committee",
+        "title": "Species Spotlight for Double-crested Cormorant",
+        "url": "https://mobirds.org/Birds/SpeciesSpotlight.aspx?id=63",
+        "supports": [
+          "Missouri occurrence",
+          "Missouri season and abundance"
+        ]
+      }
+    ]
+  },
+  "Sturnus vulgaris": {
+    "scientificReferences": [
+      {
+        "organization": "Missouri Bird Records Committee",
+        "title": "Species Spotlight for European Starling",
+        "url": "https://mobirds.org/Birds/SpeciesSpotlight.aspx?id=303",
+        "supports": [
+          "Missouri occurrence",
+          "Missouri season and abundance"
+        ]
+      },
+      {
+        "organization": "Missouri Department of Conservation",
+        "title": "European Starling field guide",
+        "url": "https://mdc.mo.gov/discover-nature/field-guide/european-starling",
+        "supports": [
+          "Identification",
+          "Habitat",
+          "Nesting and development",
+          "Diet",
+          "Missouri occurrence"
+        ]
+      }
+    ]
+  },
+  "Molothrus ater": {
+    "scientificReferences": [
+      {
+        "organization": "Missouri Bird Records Committee",
+        "title": "Species Spotlight for Brown-headed Cowbird",
+        "url": "https://mobirds.org/Birds/SpeciesSpotlight.aspx?id=403",
+        "supports": [
+          "Missouri occurrence",
+          "Missouri season and abundance"
+        ]
+      },
+      {
+        "organization": "Missouri Department of Conservation",
+        "title": "Brown-Headed Cowbird field guide",
+        "url": "https://mdc.mo.gov/discover-nature/field-guide/brown-headed-cowbird",
+        "supports": [
+          "Identification",
+          "Habitat",
+          "Nesting and development",
+          "Diet",
+          "Missouri occurrence"
+        ]
+      }
+    ]
+  },
+  "Sturnella magna": {
+    "scientificReferences": [
+      {
+        "organization": "Missouri Bird Records Committee",
+        "title": "Species Spotlight for Eastern Meadowlark",
+        "url": "https://mobirds.org/Birds/SpeciesSpotlight.aspx?id=395",
+        "supports": [
+          "Missouri occurrence",
+          "Missouri season and abundance"
+        ]
+      },
+      {
+        "organization": "Missouri Department of Conservation",
+        "title": "Eastern Meadowlark field guide",
+        "url": "https://mdc.mo.gov/discover-nature/field-guide/eastern-meadowlark",
+        "supports": [
+          "Identification",
+          "Habitat",
+          "Nesting and development",
+          "Diet",
+          "Missouri occurrence"
+        ]
+      }
+    ]
+  },
+  "Sturnella neglecta": {
+    "scientificReferences": [
+      {
+        "organization": "Missouri Bird Records Committee",
+        "title": "Species Spotlight for Western Meadowlark",
+        "url": "https://mobirds.org/Birds/SpeciesSpotlight.aspx?id=396",
+        "supports": [
+          "Missouri occurrence",
+          "Missouri season and abundance"
+        ]
+      },
+      {
+        "organization": "Missouri Department of Conservation",
+        "title": "Western Meadowlark | Field Guide",
+        "url": "https://mdc.mo.gov/discover-nature/field-guide/western-meadowlark",
+        "supports": "Identification and voice; Habitat, Missouri seasonal occurrence and feeding; Nest placement, incubation and parental care; Ecology and conservation threats"
+      },
+      {
+        "organization": "Cornell Lab of Ornithology",
+        "title": "Western Meadowlark — Life History",
+        "url": "https://www.allaboutbirds.org/guide/Western_Meadowlark/",
+        "supports": "Identification and voice"
+      },
+      {
+        "organization": "National Audubon Society",
+        "title": "Western Meadowlark | Audubon Field Guide",
+        "url": "https://www.audubon.org/field-guide/bird/western-meadowlark",
+        "supports": "Habitat, Missouri seasonal occurrence and feeding; Nest placement, incubation and parental care"
+      },
+      {
+        "organization": "BirdLife International",
+        "title": "Western Meadowlark species factsheet",
+        "url": "https://datazone.birdlife.org/species/factsheet/western-meadowlark-sturnella-neglecta",
+        "supports": "Global status and population trends; Global conservation category"
+      }
+    ]
+  },
+  "Circus hudsonius": {
+    "scientificReferences": [
+      {
+        "organization": "Missouri Bird Records Committee",
+        "title": "Species Spotlight for Northern Harrier",
+        "url": "https://mobirds.org/Birds/SpeciesSpotlight.aspx?id=91",
+        "supports": [
+          "Missouri occurrence",
+          "Missouri season and abundance"
+        ]
+      },
+      {
+        "organization": "Missouri Department of Conservation",
+        "title": "Northern Harrier field guide",
+        "url": "https://mdc.mo.gov/discover-nature/field-guide/northern-harrier",
+        "supports": [
+          "Identification",
+          "Habitat",
+          "Nesting and development",
+          "Diet",
+          "Missouri occurrence"
+        ]
+      }
+    ]
+  },
+  "Buteo lagopus": {
+    "scientificReferences": [
+      {
+        "organization": "Missouri Bird Records Committee",
+        "title": "Species Spotlight for Rough-legged Hawk",
+        "url": "https://mobirds.org/Birds/SpeciesSpotlight.aspx?id=101",
+        "supports": [
+          "Missouri occurrence",
+          "Missouri season and abundance"
+        ]
+      },
+      {
+        "organization": "Cornell Lab of Ornithology",
+        "title": "Rough-legged Hawk Life History",
+        "url": "https://www.allaboutbirds.org/guide/Rough-legged_Hawk/lifehistory",
+        "supports": "Habitat, feeding, nesting, and development"
+      },
+      {
+        "organization": "Cornell Lab of Ornithology",
+        "title": "Rough-legged Hawk Identification",
+        "url": "https://www.allaboutbirds.org/guide/Rough-legged_Hawk/id",
+        "supports": "Identification and field marks"
+      },
+      {
+        "organization": "National Audubon Society",
+        "title": "Rough-legged Hawk",
+        "url": "https://www.audubon.org/field-guide/bird/rough-legged-hawk",
+        "supports": "Species life history, identification, and reported global conservation category"
+      },
+      {
+        "organization": "Missouri Department of Conservation",
+        "title": "Missouri's Raptors",
+        "url": "https://mdc.mo.gov/sites/default/files/2025-06/Missouris%20Raptors%202025_508.pdf",
+        "supports": "Missouri occurrence and species natural history"
+      }
+    ]
+  },
+  "Chordeiles minor": {
+    "scientificReferences": [
+      {
+        "organization": "Missouri Bird Records Committee",
+        "title": "Species Spotlight for Common Nighthawk",
+        "url": "https://mobirds.org/Birds/SpeciesSpotlight.aspx?id=211",
+        "supports": [
+          "Missouri occurrence",
+          "Missouri season and abundance"
+        ]
+      },
+      {
+        "organization": "Missouri Department of Conservation",
+        "title": "Common Nighthawk field guide",
+        "url": "https://mdc.mo.gov/discover-nature/field-guide/common-nighthawk",
+        "supports": [
+          "Identification",
+          "Habitat",
+          "Nesting and development",
+          "Diet",
+          "Missouri occurrence"
+        ]
+      }
+    ]
+  },
+  "Antrostomus carolinensis": {
+    "scientificReferences": [
+      {
+        "organization": "Missouri Bird Records Committee",
+        "title": "Species Spotlight for Chuck-will's-widow",
+        "url": "https://mobirds.org/Birds/SpeciesSpotlight.aspx?id=213",
+        "supports": [
+          "Missouri occurrence",
+          "Missouri season and abundance"
+        ]
+      },
+      {
+        "organization": "National Audubon Society",
+        "title": "Chuck-will’s-widow | Audubon Field Guide",
+        "url": "https://www.audubon.org/field-guide/bird/chuck-wills-widow",
+        "supports": "Identification and voice; Habitat, Missouri seasonal occurrence and feeding; Nest placement, incubation and parental care"
+      },
+      {
+        "organization": "Cornell Lab of Ornithology",
+        "title": "Chuck-will’s-widow — Life History",
+        "url": "https://www.allaboutbirds.org/guide/Chuck-wills-widow/overview",
+        "supports": "Identification and voice"
+      },
+      {
+        "organization": "BirdLife International",
+        "title": "Chuck-will’s-widow species factsheet",
+        "url": "https://datazone.birdlife.org/species/factsheet/chuck-wills-widow-antrostomus-carolinensis",
+        "supports": "Global status and population trends; Global conservation category"
+      },
+      {
+        "organization": "Missouri Department of Conservation",
+        "title": "Missouri Species and Communities of Conservation Concern Checklist (2026)",
+        "url": "https://mdc.mo.gov/sites/default/files/2025-12/2026%20SOCC%20Checklist.pdf",
+        "supports": "Missouri Natural Heritage rank (not a legal designation)"
+      }
+    ]
+  },
+  "Antrostomus vociferus": {
+    "scientificReferences": [
+      {
+        "organization": "Missouri Bird Records Committee",
+        "title": "Species Spotlight for Eastern Whip-poor-will",
+        "url": "https://mobirds.org/Birds/SpeciesSpotlight.aspx?id=214",
+        "supports": [
+          "Missouri occurrence",
+          "Missouri season and abundance"
+        ]
+      },
+      {
+        "organization": "Missouri Department of Conservation",
+        "title": "Eastern Whip-poor-will | Field Guide",
+        "url": "https://mdc.mo.gov/discover-nature/field-guide/eastern-whip-poor-will",
+        "supports": "Identification and voice; Habitat, Missouri seasonal occurrence and feeding; Nest placement, incubation and parental care; Ecology and conservation threats"
+      },
+      {
+        "organization": "Cornell Lab of Ornithology",
+        "title": "Eastern Whip-poor-will — Life History",
+        "url": "https://www.allaboutbirds.org/guide/Eastern_Whip-poor-will/overview",
+        "supports": "Identification and voice"
+      },
+      {
+        "organization": "National Audubon Society",
+        "title": "Eastern Whip-poor-will | Audubon Field Guide",
+        "url": "https://www.audubon.org/field-guide/bird/eastern-whip-poor-will",
+        "supports": "Habitat, Missouri seasonal occurrence and feeding; Nest placement, incubation and parental care"
+      },
+      {
+        "organization": "BirdLife International",
+        "title": "Eastern Whip-poor-will species factsheet",
+        "url": "https://datazone.birdlife.org/species/factsheet/eastern-whip-poor-will-antrostomus-vociferus",
+        "supports": "Global status and population trends; Global conservation category"
+      },
+      {
+        "organization": "Missouri Department of Conservation",
+        "title": "Missouri Species and Communities of Conservation Concern Checklist (2026)",
+        "url": "https://mdc.mo.gov/sites/default/files/2025-12/2026%20SOCC%20Checklist.pdf",
+        "supports": "Missouri Natural Heritage rank (not a legal designation)"
+      }
+    ]
+  },
+  "Larus delawarensis": {
+    "scientificReferences": [
+      {
+        "organization": "Missouri Bird Records Committee",
+        "title": "Species Spotlight for Ring-billed Gull",
+        "url": "https://mobirds.org/Birds/SpeciesSpotlight.aspx?id=170",
+        "supports": [
+          "Missouri occurrence",
+          "Missouri season and abundance"
+        ]
+      },
+      {
+        "organization": "Missouri Department of Conservation",
+        "title": "Ring-Billed Gull field guide",
+        "url": "https://mdc.mo.gov/discover-nature/field-guide/ring-billed-gull",
+        "supports": [
+          "Identification",
+          "Habitat",
+          "Nesting and development",
+          "Diet",
+          "Missouri occurrence"
+        ]
+      }
+    ]
+  },
+  "Larus argentatus": {
+    "scientificReferences": [
+      {
+        "organization": "Missouri Bird Records Committee",
+        "title": "Species Spotlight for American Herring Gull",
+        "url": "https://mobirds.org/Birds/SpeciesSpotlight.aspx?id=172",
+        "supports": [
+          "Missouri occurrence",
+          "Missouri season and abundance"
+        ]
+      },
+      {
+        "organization": "Missouri Department of Conservation",
+        "title": "American Herring Gull field guide",
+        "url": "https://mdc.mo.gov/discover-nature/field-guide/american-herring-gull",
+        "supports": [
+          "Identification",
+          "Habitat",
+          "Nesting and development",
+          "Diet",
+          "Missouri occurrence"
+        ]
+      }
+    ]
+  },
+  "Chroicocephalus philadelphia": {
+    "scientificReferences": [
+      {
+        "organization": "Missouri Bird Records Committee",
+        "title": "Species Spotlight for Bonaparte's Gull",
+        "url": "https://mobirds.org/Birds/SpeciesSpotlight.aspx?id=169",
+        "supports": [
+          "Missouri occurrence",
+          "Missouri season and abundance"
+        ]
+      },
+      {
+        "organization": "Missouri Department of Conservation",
+        "title": "Bonaparte's Gull",
+        "url": "https://mdc.mo.gov/discover-nature/field-guide/bonapartes-gull",
+        "supports": "Missouri occurrence and species natural history"
+      },
+      {
+        "organization": "Cornell Lab of Ornithology",
+        "title": "Bonaparte's Gull Life History",
+        "url": "https://www.allaboutbirds.org/guide/Bonapartes_Gull/lifehistory/",
+        "supports": "Habitat, feeding, nesting, and development"
+      },
+      {
+        "organization": "National Audubon Society",
+        "title": "Bonaparte's Gull",
+        "url": "https://www.audubon.org/field-guide/bird/bonapartes-gull",
+        "supports": "Species life history, identification, and reported global conservation category"
+      }
+    ]
+  },
+  "Sterna forsteri": {
+    "scientificReferences": [
+      {
+        "organization": "Missouri Bird Records Committee",
+        "title": "Species Spotlight for Forster's Tern",
+        "url": "https://mobirds.org/Birds/SpeciesSpotlight.aspx?id=185",
+        "supports": [
+          "Missouri occurrence",
+          "Missouri season and abundance"
+        ]
+      },
+      {
+        "organization": "Missouri Department of Conservation",
+        "title": "Forster's Tern",
+        "url": "https://mdc.mo.gov/discover-nature/field-guide/forsters-tern",
+        "supports": "Missouri occurrence and species natural history"
+      },
+      {
+        "organization": "Cornell Lab of Ornithology",
+        "title": "Forster's Tern Identification",
+        "url": "https://www.allaboutbirds.org/guide/Forsters_Tern/id/",
+        "supports": "Identification and field marks"
+      },
+      {
+        "organization": "Cornell Lab of Ornithology",
+        "title": "Forster's Tern Life History",
+        "url": "https://www.allaboutbirds.org/guide/Forsters_Tern/lifehistory",
+        "supports": "Habitat, feeding, nesting, and development"
+      },
+      {
+        "organization": "National Audubon Society",
+        "title": "Forster's Tern",
+        "url": "https://www.audubon.org/field-guide/bird/forsters-tern",
+        "supports": "Species life history, identification, and reported global conservation category"
+      }
+    ]
+  },
+  "Sterna hirundo": {
+    "scientificReferences": [
+      {
+        "organization": "Missouri Bird Records Committee",
+        "title": "Species Spotlight for Common Tern",
+        "url": "https://mobirds.org/Birds/SpeciesSpotlight.aspx?id=184",
+        "supports": [
+          "Missouri occurrence",
+          "Missouri season and abundance"
+        ]
+      },
+      {
+        "organization": "Cornell Lab of Ornithology",
+        "title": "Common Tern Life History",
+        "url": "https://www.allaboutbirds.org/guide/Common_Tern/lifehistory",
+        "supports": "Habitat, feeding, nesting, and development"
+      },
+      {
+        "organization": "Cornell Lab of Ornithology",
+        "title": "Common Tern Overview",
+        "url": "https://www.allaboutbirds.org/guide/Common_tern",
+        "supports": "Species overview, identification, and behavior"
+      },
+      {
+        "organization": "Missouri Department of Conservation",
+        "title": "Forster's Tern",
+        "url": "https://mdc.mo.gov/discover-nature/field-guide/forsters-tern",
+        "supports": "Identification comparison and Missouri passage timing"
+      },
+      {
+        "organization": "National Audubon Society",
+        "title": "Common Tern",
+        "url": "https://www.audubon.org/field-guide/bird/common-tern",
+        "supports": "Species life history, identification, and reported global conservation category"
+      }
+    ]
+  },
+  "Chlidonias niger": {
+    "scientificReferences": [
+      {
+        "organization": "Missouri Bird Records Committee",
+        "title": "Species Spotlight for Black Tern",
+        "url": "https://mobirds.org/Birds/SpeciesSpotlight.aspx?id=188",
+        "supports": [
+          "Missouri occurrence",
+          "Missouri season and abundance"
+        ]
+      },
+      {
+        "organization": "Cornell Lab of Ornithology",
+        "title": "Black Tern Life History",
+        "url": "https://www.allaboutbirds.org/guide/Black_Tern/lifehistory",
+        "supports": "Habitat, feeding, nesting, and development"
+      },
+      {
+        "organization": "National Audubon Society",
+        "title": "Black Tern",
+        "url": "https://www.audubon.org/field-guide/bird/black-tern",
+        "supports": "Species life history, identification, and reported global conservation category"
+      },
+      {
+        "organization": "Missouri Department of Conservation",
+        "title": "Tracking Birds with Motus",
+        "url": "https://mdc.mo.gov/discover-nature/activities/birdwatching/tracking-birds-motus",
+        "supports": "Migration tracking in Missouri"
+      }
+    ]
+  },
+  "Nycticorax nycticorax": {
+    "scientificReferences": [
+      {
+        "organization": "Missouri Bird Records Committee",
+        "title": "Species Spotlight for Black-crowned Night Heron",
+        "url": "https://mobirds.org/Birds/SpeciesSpotlight.aspx?id=76",
+        "supports": [
+          "Missouri occurrence",
+          "Missouri season and abundance"
+        ]
+      },
+      {
+        "organization": "Missouri Department of Conservation",
+        "title": "Black-Crowned Night Heron field guide",
+        "url": "https://mdc.mo.gov/discover-nature/field-guide/black-crowned-night-heron",
+        "supports": [
+          "Identification",
+          "Habitat",
+          "Nesting and development",
+          "Diet",
+          "Missouri occurrence"
+        ]
+      }
+    ]
+  },
+  "Nyctanassa violacea": {
+    "scientificReferences": [
+      {
+        "organization": "Missouri Bird Records Committee",
+        "title": "Species Spotlight for Yellow-crowned Night Heron",
+        "url": "https://mobirds.org/Birds/SpeciesSpotlight.aspx?id=77",
+        "supports": [
+          "Missouri occurrence",
+          "Missouri season and abundance"
+        ]
+      },
+      {
+        "organization": "Missouri Department of Conservation",
+        "title": "Yellow-Crowned Night Heron field guide",
+        "url": "https://mdc.mo.gov/discover-nature/field-guide/yellow-crowned-night-heron",
+        "supports": [
+          "Identification",
+          "Habitat",
+          "Nesting and development",
+          "Diet",
+          "Missouri occurrence"
+        ]
+      }
+    ]
+  },
+  "Eudocimus albus": {
+    "scientificReferences": [
+      {
+        "organization": "Missouri Bird Records Committee",
+        "title": "Species Spotlight for White Ibis",
+        "url": "https://mobirds.org/Birds/SpeciesSpotlight.aspx?id=78",
+        "supports": [
+          "Missouri occurrence",
+          "Missouri season and abundance"
+        ]
+      }
+    ]
+  },
+  "Plegadis falcinellus": {
+    "scientificReferences": [
+      {
+        "organization": "Missouri Bird Records Committee",
+        "title": "Species Spotlight for Glossy Ibis",
+        "url": "https://mobirds.org/Birds/SpeciesSpotlight.aspx?id=79",
+        "supports": [
+          "Missouri occurrence",
+          "Missouri season and abundance"
+        ]
+      }
+    ]
+  },
+  "Pelecanus erythrorhynchos": {
+    "scientificReferences": [
+      {
+        "organization": "Missouri Bird Records Committee",
+        "title": "Species Spotlight for American White Pelican",
+        "url": "https://mobirds.org/Birds/SpeciesSpotlight.aspx?id=60",
+        "supports": [
+          "Missouri occurrence",
+          "Missouri season and abundance"
+        ]
+      },
+      {
+        "organization": "Missouri Department of Conservation",
+        "title": "American White Pelican field guide",
+        "url": "https://mdc.mo.gov/discover-nature/field-guide/american-white-pelican",
+        "supports": [
+          "Identification",
+          "Habitat",
+          "Nesting and development",
+          "Diet",
+          "Missouri occurrence"
+        ]
+      }
+    ]
+  },
+  "Pelecanus occidentalis": {
+    "scientificReferences": [
+      {
+        "organization": "Missouri Bird Records Committee",
+        "title": "Species Spotlight for Brown Pelican",
+        "url": "https://mobirds.org/Birds/SpeciesSpotlight.aspx?id=61",
+        "supports": [
+          "Missouri occurrence",
+          "Missouri season and abundance"
+        ]
+      }
+    ]
+  },
+  "Nannopterum brasilianum": {
+    "scientificReferences": [
+      {
+        "organization": "Missouri Bird Records Committee",
+        "title": "Species Spotlight for Neotropic Cormorant",
+        "url": "https://mobirds.org/Birds/SpeciesSpotlight.aspx?id=62",
+        "supports": [
+          "Missouri occurrence",
+          "Missouri season and abundance"
+        ]
+      }
+    ]
+  },
+  "Anhinga anhinga": {
+    "scientificReferences": [
+      {
+        "organization": "Missouri Bird Records Committee",
+        "title": "Species Spotlight for Anhinga",
+        "url": "https://mobirds.org/Birds/SpeciesSpotlight.aspx?id=64",
+        "supports": [
+          "Missouri occurrence",
+          "Missouri season and abundance"
+        ]
+      }
+    ]
+  },
+  "Dendrocygna autumnalis": {
+    "scientificReferences": [
+      {
+        "organization": "Missouri Bird Records Committee",
+        "title": "Species Spotlight for Black-bellied Whistling-Duck",
+        "url": "https://mobirds.org/Birds/SpeciesSpotlight.aspx?id=1",
+        "supports": [
+          "Missouri occurrence",
+          "Missouri season and abundance"
+        ]
+      }
+    ]
+  },
+  "Haemorhous mexicanus": {
+    "scientificReferences": [
+      {
+        "organization": "Missouri Bird Records Committee",
+        "title": "Species Spotlight for House Finch",
+        "url": "https://mobirds.org/Birds/SpeciesSpotlight.aspx?id=409",
+        "supports": [
+          "Missouri occurrence",
+          "Missouri season and abundance"
+        ]
+      },
+      {
+        "organization": "Missouri Department of Conservation",
+        "title": "House Finch field guide",
+        "url": "https://mdc.mo.gov/discover-nature/field-guide/house-finch",
+        "supports": [
+          "Identification",
+          "Habitat",
+          "Nesting and development",
+          "Diet",
+          "Missouri occurrence"
+        ]
+      }
+    ]
+  },
+  "Spinus pinus": {
+    "scientificReferences": [
+      {
+        "organization": "Missouri Bird Records Committee",
+        "title": "Species Spotlight for Pine Siskin",
+        "url": "https://mobirds.org/Birds/SpeciesSpotlight.aspx?id=414",
+        "supports": [
+          "Missouri occurrence",
+          "Missouri season and abundance"
+        ]
+      }
+    ]
+  },
+  "Coccothraustes vespertinus": {
+    "scientificReferences": [
+      {
+        "organization": "Missouri Bird Records Committee",
+        "title": "Species Spotlight for Evening Grosbeak",
+        "url": "https://mobirds.org/Birds/SpeciesSpotlight.aspx?id=417",
+        "supports": [
+          "Missouri occurrence",
+          "Missouri season and abundance"
+        ]
+      },
+      {
+        "organization": "Missouri Department of Conservation",
+        "title": "Evening Grosbeak field guide",
+        "url": "https://mdc.mo.gov/discover-nature/field-guide/evening-grosbeak",
+        "supports": [
+          "Identification",
+          "Habitat",
+          "Nesting and development",
+          "Diet",
+          "Missouri occurrence"
+        ]
+      }
+    ]
+  },
+  "Pheucticus ludovicianus": {
+    "scientificReferences": [
+      {
+        "organization": "Missouri Bird Records Committee",
+        "title": "Species Spotlight for Rose-breasted Grosbeak",
+        "url": "https://mobirds.org/Birds/SpeciesSpotlight.aspx?id=386",
+        "supports": [
+          "Missouri occurrence",
+          "Missouri season and abundance"
+        ]
+      },
+      {
+        "organization": "Missouri Department of Conservation",
+        "title": "Rose-Breasted Grosbeak field guide",
+        "url": "https://mdc.mo.gov/discover-nature/field-guide/rose-breasted-grosbeak",
+        "supports": [
+          "Identification",
+          "Habitat",
+          "Nesting and development",
+          "Diet",
+          "Missouri occurrence"
+        ]
+      }
+    ]
+  },
+  "Passerina caerulea": {
+    "scientificReferences": [
+      {
+        "organization": "Missouri Bird Records Committee",
+        "title": "Species Spotlight for Blue Grosbeak",
+        "url": "https://mobirds.org/Birds/SpeciesSpotlight.aspx?id=388",
+        "supports": [
+          "Missouri occurrence",
+          "Missouri season and abundance"
+        ]
+      },
+      {
+        "organization": "Missouri Department of Conservation",
+        "title": "Blue Grosbeak field guide",
+        "url": "https://mdc.mo.gov/discover-nature/field-guide/blue-grosbeak",
+        "supports": [
+          "Identification",
+          "Habitat",
+          "Nesting and development",
+          "Diet",
+          "Missouri occurrence"
+        ]
+      }
+    ]
+  },
+  "Spiza americana": {
+    "scientificReferences": [
+      {
+        "organization": "Missouri Bird Records Committee",
+        "title": "Species Spotlight for Dickcissel",
+        "url": "https://mobirds.org/Birds/SpeciesSpotlight.aspx?id=392",
+        "supports": [
+          "Missouri occurrence",
+          "Missouri season and abundance"
+        ]
+      },
+      {
+        "organization": "Missouri Department of Conservation",
+        "title": "Dickcissel field guide",
+        "url": "https://mdc.mo.gov/discover-nature/field-guide/dickcissel",
+        "supports": [
+          "Identification",
+          "Habitat",
+          "Nesting and development",
+          "Diet",
+          "Missouri occurrence"
+        ]
+      }
+    ]
+  },
+  "Vireo bellii": {
+    "scientificReferences": [
+      {
+        "organization": "Missouri Bird Records Committee",
+        "title": "Species Spotlight for Bell's Vireo",
+        "url": "https://mobirds.org/Birds/SpeciesSpotlight.aspx?id=251",
+        "supports": [
+          "Missouri occurrence",
+          "Missouri season and abundance"
+        ]
+      },
+      {
+        "organization": "Missouri Department of Conservation",
+        "title": "Bell’s Vireo | Field Guide",
+        "url": "https://mdc.mo.gov/discover-nature/field-guide/bells-vireo",
+        "supports": "Identification and voice; Habitat, Missouri seasonal occurrence and feeding; Nest placement, incubation and parental care"
+      },
+      {
+        "organization": "Cornell Lab of Ornithology",
+        "title": "Bell’s Vireo — Identification",
+        "url": "https://www.allaboutbirds.org/guide/Bells_Vireo/id",
+        "supports": "Identification and voice"
+      },
+      {
+        "organization": "Cornell Lab of Ornithology",
+        "title": "Bell’s Vireo — Sounds",
+        "url": "https://www.allaboutbirds.org/guide/Bells_Vireo/sounds",
+        "supports": "Calls and song"
+      },
+      {
+        "organization": "Cornell Lab of Ornithology",
+        "title": "Bell’s Vireo — Life History",
+        "url": "https://www.allaboutbirds.org/guide/Bells_Vireo/lifehistory",
+        "supports": "Behavior and diet; Nest placement, incubation and parental care"
+      },
+      {
+        "organization": "National Audubon Society",
+        "title": "Bell’s Vireo | Audubon Field Guide",
+        "url": "https://www.audubon.org/field-guide/bird/bells-vireo",
+        "supports": "Nest placement, incubation and parental care; Global conservation category"
+      }
+    ]
+  },
+  "Vireo gilvus": {
+    "scientificReferences": [
+      {
+        "organization": "Missouri Bird Records Committee",
+        "title": "Species Spotlight for Eastern Warbling-Vireo",
+        "url": "https://mobirds.org/Birds/SpeciesSpotlight.aspx?id=254",
+        "supports": [
+          "Missouri occurrence",
+          "Missouri season and abundance"
+        ]
+      },
+      {
+        "organization": "Missouri Department of Conservation",
+        "title": "Eastern Warbling Vireo | Field Guide",
+        "url": "https://mdc.mo.gov/discover-nature/field-guide/eastern-warbling-vireo",
+        "supports": "Identification and voice; Habitat, Missouri seasonal occurrence and feeding"
+      },
+      {
+        "organization": "Cornell Lab of Ornithology",
+        "title": "Eastern Warbling Vireo — Identification",
+        "url": "https://www.allaboutbirds.org/guide/Eastern_Warbling_Vireo/id",
+        "supports": "Identification and voice"
+      },
+      {
+        "organization": "Cornell Lab of Ornithology",
+        "title": "Eastern Warbling Vireo — Sounds",
+        "url": "https://www.allaboutbirds.org/guide/Eastern_Warbling_Vireo/sounds",
+        "supports": "Calls and song"
+      },
+      {
+        "organization": "Cornell Lab of Ornithology",
+        "title": "Eastern Warbling Vireo — Life History",
+        "url": "https://www.allaboutbirds.org/guide/Eastern_Warbling_Vireo/lifehistory",
+        "supports": "Behavior and diet; Nest placement, incubation and parental care"
+      },
+      {
+        "organization": "National Audubon Society",
+        "title": "Eastern Warbling Vireo | Audubon Field Guide",
+        "url": "https://www.audubon.org/field-guide/bird/eastern-warbling-vireo",
+        "supports": "Nest placement, incubation and parental care; Global conservation category for the pre-split taxon"
+      },
+      {
+        "organization": "Cornell Lab of Ornithology",
+        "title": "eBird/Clements Checklist: Updates and Corrections (October 2025)",
+        "url": "https://www.birds.cornell.edu/clementschecklist/updates-and-corrections-october-2025/",
+        "supports": "Current taxonomic name and legacy crosswalk"
+      }
+    ]
+  },
+  "Corvus ossifragus": {
+    "scientificReferences": [
+      {
+        "organization": "Missouri Bird Records Committee",
+        "title": "Species Spotlight for Fish Crow",
+        "url": "https://mobirds.org/Birds/SpeciesSpotlight.aspx?id=262",
+        "supports": [
+          "Missouri occurrence",
+          "Missouri season and abundance"
+        ]
+      },
+      {
+        "organization": "Cornell Lab of Ornithology",
+        "title": "Fish Crow — Identification",
+        "url": "https://www.allaboutbirds.org/guide/Fish_Crow/id",
+        "supports": "Identification and voice"
+      },
+      {
+        "organization": "Missouri Department of Conservation",
+        "title": "American Crow | Missouri Department of Conservation Field Guide",
+        "url": "https://mdc.mo.gov/discover-nature/field-guide/american-crow",
+        "supports": "Identification and voice"
+      },
+      {
+        "organization": "Missouri Department of Conservation",
+        "title": "Getting Started: Crow Hunting",
+        "url": "https://mdc.mo.gov/hunting-trapping/species/crow/getting-started-crow-hunting",
+        "supports": "Habitat, Missouri seasonal occurrence and feeding"
+      },
+      {
+        "organization": "Cornell Lab of Ornithology",
+        "title": "Fish Crow — Life History",
+        "url": "https://www.allaboutbirds.org/guide/Fish_Crow/lifehistory",
+        "supports": "Habitat, Missouri seasonal occurrence and feeding; Nest placement, incubation and parental care; Ecology and conservation threats"
+      },
+      {
+        "organization": "National Audubon Society",
+        "title": "Fish Crow | Audubon Field Guide",
+        "url": "https://www.audubon.org/field-guide/bird/fish-crow",
+        "supports": "Nest placement, incubation and parental care; Ecology and conservation threats; Global conservation category"
+      }
+    ]
+  },
+  "Quiscalus mexicanus": {
+    "scientificReferences": [
+      {
+        "organization": "Missouri Bird Records Committee",
+        "title": "Species Spotlight for Great-tailed Grackle",
+        "url": "https://mobirds.org/Birds/SpeciesSpotlight.aspx?id=401",
+        "supports": [
+          "Missouri occurrence",
+          "Missouri season and abundance"
+        ]
+      },
+      {
+        "organization": "Missouri Department of Conservation",
+        "title": "Great-Tailed Grackle field guide",
+        "url": "https://mdc.mo.gov/discover-nature/field-guide/great-tailed-grackle",
+        "supports": [
+          "Identification",
+          "Habitat",
+          "Nesting and development",
+          "Diet",
+          "Missouri occurrence"
+        ]
+      }
+    ]
+  },
+  "Myiopsitta monachus": {
+    "scientificReferences": [
+      {
+        "organization": "Cornell Lab of Ornithology",
+        "title": "Monk Parakeet Identification",
+        "url": "https://www.allaboutbirds.org/guide/Monk_Parakeet/id",
+        "supports": "Identification and broad introduced range; not evidence of Missouri occurrence"
+      }
+    ]
+  },
+  "Passer domesticus": {
+    "scientificReferences": [
+      {
+        "organization": "Missouri Bird Records Committee",
+        "title": "Species Spotlight for House Sparrow",
+        "url": "https://mobirds.org/Birds/SpeciesSpotlight.aspx?id=418",
+        "supports": [
+          "Missouri occurrence",
+          "Missouri season and abundance"
+        ]
+      },
+      {
+        "organization": "Missouri Department of Conservation",
+        "title": "House Sparrow field guide",
+        "url": "https://mdc.mo.gov/discover-nature/field-guide/house-sparrow",
+        "supports": [
+          "Identification",
+          "Habitat",
+          "Nesting and development",
+          "Diet",
+          "Missouri occurrence"
+        ]
+      }
+    ]
+  },
+  "Columba livia": {
+    "scientificReferences": [
+      {
+        "organization": "Missouri Bird Records Committee",
+        "title": "Species Spotlight for Rock Pigeon",
+        "url": "https://mobirds.org/Birds/SpeciesSpotlight.aspx?id=189",
+        "supports": [
+          "Missouri occurrence",
+          "Missouri season and abundance"
+        ]
+      }
+    ]
+  },
+  "Meleagris gallopavo": {
+    "scientificReferences": [
+      {
+        "organization": "Missouri Bird Records Committee",
+        "title": "Species Spotlight for Wild Turkey",
+        "url": "https://mobirds.org/Birds/SpeciesSpotlight.aspx?id=47",
+        "supports": [
+          "Missouri occurrence",
+          "Missouri season and abundance"
+        ]
+      },
+      {
+        "organization": "Missouri Department of Conservation",
+        "title": "Wild Turkey field guide",
+        "url": "https://mdc.mo.gov/discover-nature/field-guide/wild-turkey",
+        "supports": [
+          "Identification",
+          "Habitat",
+          "Nesting and development",
+          "Diet",
+          "Missouri occurrence"
+        ]
+      }
+    ]
+  },
+  "Colinus virginianus": {
+    "scientificReferences": [
+      {
+        "organization": "Missouri Bird Records Committee",
+        "title": "Species Spotlight for Northern Bobwhite",
+        "url": "https://mobirds.org/Birds/SpeciesSpotlight.aspx?id=48",
+        "supports": [
+          "Missouri occurrence",
+          "Missouri season and abundance"
+        ]
+      },
+      {
+        "organization": "Missouri Department of Conservation",
+        "title": "Northern Bobwhite field guide",
+        "url": "https://mdc.mo.gov/discover-nature/field-guide/northern-bobwhite",
+        "supports": [
+          "Identification",
+          "Habitat",
+          "Nesting and development",
+          "Diet",
+          "Missouri occurrence"
+        ]
+      }
+    ]
+  },
+  "Branta canadensis": {
+    "scientificReferences": [
+      {
+        "organization": "Missouri Bird Records Committee",
+        "title": "Species Spotlight for Canada Goose",
+        "url": "https://mobirds.org/Birds/SpeciesSpotlight.aspx?id=6",
+        "supports": [
+          "Missouri occurrence",
+          "Missouri season and abundance"
+        ]
+      },
+      {
+        "organization": "Missouri Department of Conservation",
+        "title": "Canada Goose field guide",
+        "url": "https://mdc.mo.gov/discover-nature/field-guide/canada-goose",
+        "supports": [
+          "Identification",
+          "Habitat",
+          "Nesting and development",
+          "Diet",
+          "Missouri occurrence"
+        ]
+      }
+    ]
+  },
+  "Anas platyrhynchos": {
+    "scientificReferences": [
+      {
+        "organization": "Missouri Bird Records Committee",
+        "title": "Species Spotlight for Mallard",
+        "url": "https://mobirds.org/Birds/SpeciesSpotlight.aspx?id=17",
+        "supports": [
+          "Missouri occurrence",
+          "Missouri season and abundance"
+        ]
+      }
+    ]
+  },
+  "Megascops asio": {
+    "scientificReferences": [
+      {
+        "organization": "Missouri Bird Records Committee",
+        "title": "Species Spotlight for Eastern Screech-Owl",
+        "url": "https://mobirds.org/Birds/SpeciesSpotlight.aspx?id=203",
+        "supports": [
+          "Missouri occurrence",
+          "Missouri season and abundance"
+        ]
+      }
+    ]
+  },
+  "Mimus polyglottos": {
+    "scientificReferences": [
+      {
+        "organization": "Missouri Bird Records Committee",
+        "title": "Species Spotlight for Northern Mockingbird",
+        "url": "https://mobirds.org/Birds/SpeciesSpotlight.aspx?id=300",
+        "supports": [
+          "Missouri occurrence",
+          "Missouri season and abundance"
+        ]
+      }
+    ]
+  },
+  "Melospiza melodia": {
+    "scientificReferences": [
+      {
+        "organization": "Missouri Bird Records Committee",
+        "title": "Species Spotlight for Song Sparrow",
+        "url": "https://mobirds.org/Birds/SpeciesSpotlight.aspx?id=372",
+        "supports": [
+          "Missouri occurrence",
+          "Missouri season and abundance"
+        ]
+      }
+    ]
+  },
+  "Agelaius phoeniceus": {
+    "scientificReferences": [
+      {
+        "organization": "Missouri Bird Records Committee",
+        "title": "Species Spotlight for Red-winged Blackbird",
+        "url": "https://mobirds.org/Birds/SpeciesSpotlight.aspx?id=394",
+        "supports": [
+          "Missouri occurrence",
+          "Missouri season and abundance"
+        ]
+      }
+    ]
+  }
+}
