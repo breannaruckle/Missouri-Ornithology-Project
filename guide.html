@@ -17,7 +17,7 @@
     <meta name="viewport" content="width=device-width,initial-scale=1.0">
     <link rel="icon" type="image/png" href="images/icons/icon.png">
     <link rel="stylesheet" href="styles.css">
-    <title>Bird Guide</title>
+    <title>Missouri’s Bird Guide | Missouri Ornithology Project</title>
     <script src="java.js" defer></script>
     <link href="https://fonts.googleapis.com/css2?family=Saira+Condensed:wght@400;700&family=Montserrat:wght@400&display=swap" rel="stylesheet">
 
@@ -35,11 +35,85 @@
     </header>
 
     <main id="mainContent" class="guide-layout">
-        <div class="content-card guide-intro">
+        <section class="guide-hero" aria-labelledby="guide-title">
+            <img class="guide-hero-photo" src="images/birds/northerncardinal.jpg" alt="Northern Cardinal perched on a branch" fetchpriority="high">
+            <div class="guide-hero-shade" aria-hidden="true"></div>
+            <div class="guide-hero-content">
+                <p class="phase-kicker guide-hero-kicker">Explore the avian world</p>
+                <h1 id="guide-title">Missouri’s <em>Bird Guide.</em></h1>
+                <p class="guide-hero-deck">Discover the remarkable diversity of birds that inhabit Missouri’s forests, wetlands, prairies and backyards.</p>
+            </div>
+        </section>
 
-        <h2>A Closer Look at Missouri’s Native Species</h2>
+        <section class="guide-categories guide-frame" aria-labelledby="category-heading">
+            <h2 class="guide-bridge phase-kicker" id="category-heading">Explore by category</h2>
+            <div class="guide-category-grid">
+                <a class="guide-category" href="guide.html?type=Songbird#bird-index-heading">
+                    <img src="images/birds/easternbluebird.jpg" alt="" loading="lazy" decoding="async">
+                    <div><h3>Songbirds</h3><span>Explore species <span aria-hidden="true">→</span></span></div>
+                </a>
+                <a class="guide-category" href="guide.html?type=Raptor#bird-index-heading">
+                    <img src="images/birds/redtailedhawk.jpg" alt="" loading="lazy" decoding="async">
+                    <div><h3>Raptors</h3><span>Explore species <span aria-hidden="true">→</span></span></div>
+                </a>
+                <a class="guide-category" href="guide.html?type=Waterfowl#bird-index-heading">
+                    <img src="images/birds/woodduck.jpg" alt="" loading="lazy" decoding="async">
+                    <div><h3>Waterfowl</h3><span>Explore species <span aria-hidden="true">→</span></span></div>
+                </a>
+            </div>
+        </section>
 
-        <p>
+        <section class="guide-index guide-frame" aria-labelledby="bird-index-heading">
+            <div class="guide-bridge phase-kicker">Species explorer</div>
+            <h2 id="bird-index-heading">Missouri Bird Index</h2>
+            <p class="guide-index-deck">Find a familiar bird or discover something new.</p>
+
+            <div class="guide-controls">
+                <div class="guide-search">
+                    <label for="searchInput" class="guide-visually-hidden">Search by common or scientific name</label>
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true" focusable="false"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m15.5 15.5 5 5"/></svg>
+                    <input id="searchInput" type="search" placeholder="Search by common or scientific name…">
+                </div>
+                <div class="guide-filter-grid">
+                    <label for="typeFilter" class="guide-visually-hidden">Bird type</label>
+                    <select id="typeFilter">
+            <option value="">All Types</option>
+            <option value="Songbird">Songbird</option>
+            <option value="Raptor">Raptor</option>
+            <option value="Waterfowl">Waterfowl</option>
+            <option value="Shorebird">Shorebird</option>
+            <option value="Woodpecker">Woodpecker</option>
+            <option value="Gamebird">Gamebird</option>
+        </select>
+                    <label for="familyFilter" class="guide-visually-hidden">Bird family</label>
+                    <select id="familyFilter"><option value="">All Families</option></select>
+                    <label for="colorChoice" class="guide-visually-hidden">Find an example bird by color</label>
+                    <select id="colorChoice">
+            <option value="">Color Finder</option>
+            <option value="red">Red</option>
+            <option value="blue">Blue</option>
+            <option value="yellow">Yellow</option>
+            <option value="brown">Brown</option>
+            <option value="black">Black</option>
+            <option value="orange">Orange</option> 
+            <option value="blackwhite">Black and White</option>
+        </select>
+                    <label for="seasonFilter" class="guide-visually-hidden">Season category</label>
+                    <select id="seasonFilter"><option value="">Season</option></select>
+                </div>
+                <p class="guide-color-help">Color Finder suggests a match; it doesn’t filter the index.</p>
+                <div class="guide-color-result">
+                    <p id="birdResult" aria-live="polite"></p>
+                    <img id="birdImage" alt="Suggested bird" hidden>
+                </div>
+                <p class="guide-result-count" id="birdCount" role="status"></p>
+            </div>
+            <div id="birdContainer" class="bird-grid"></div>
+        </section>
+
+        <details class="guide-background guide-frame">
+            <summary>A Closer Look at Missouri’s Native Species</summary>
+            <p>
             This Bird Guide introduces a variety of native Missouri bird species found across 
             the state’s diverse landscapes. From colorful songbirds in forest canopies to waterfowl 
             in wetlands and raptors soaring above open prairies, Missouri provides habitat for an 
@@ -51,58 +125,7 @@
             common native species. As the site expands, detailed profiles will provide additional 
             information about appearance, diet, nesting habits, and seasonal movement patterns.
         </p>
-
-        <h3>Bird Color Finder</h3>
-        <p>Select the main color you noticed on a bird to find a possible match.</p>
-
-        <label for="colorChoice">Choose the main color you saw:</label>
-        <select id="colorChoice">
-            <option value="">Select a color</option>
-            <option value="red">Red</option>
-            <option value="blue">Blue</option>
-            <option value="yellow">Yellow</option>
-            <option value="brown">Brown</option>
-            <option value="black">Black</option>
-            <option value="orange">Orange</option> 
-            <option value="blackwhite">Black and White</option>
-        </select>
-
-        <p id="birdResult"></p>
-        <img id="birdImage" alt="Bird image" style="display:none;">
-
-        </div>
-
-        <section class="content-card guide-index" aria-labelledby="bird-index-heading">
-        <h3 id="bird-index-heading">Missouri Bird Index</h3>
-        <div class="filter-bar">
-
-        <!-- SEARCH -->
-        <input 
-            type="text" 
-            id="searchInput" 
-            placeholder="Search birds..."
-        >
-
-        <!-- TYPE FILTER -->
-        <select id="typeFilter">
-            <option value="">All Types</option>
-            <option value="Songbird">Songbird</option>
-            <option value="Raptor">Raptor</option>
-            <option value="Waterfowl">Waterfowl</option>
-            <option value="Shorebird">Shorebird</option>
-            <option value="Woodpecker">Woodpecker</option>
-            <option value="Gamebird">Gamebird</option>
-        </select>
-
-        <!-- FAMILY FILTER -->
-        <select id="familyFilter">
-            <option value="">All Families</option>
-        </select>
-
-        </div>
-        <div id="birdContainer" class="bird-grid"></div>
-        </section>
-
+        </details>
     </main>
 
     <footer>
@@ -227,7 +250,7 @@
 </div>
 
 <!-- ✅ FULL MODAL (correct and complete) -->
-<div id="birdModal" class="modal">
+<div id="birdModal" class="modal" role="dialog" aria-modal="true" aria-labelledby="modalName">
   <div class="modal-content guide-style">
 
     <div class="modal-toolbar">
