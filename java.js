@@ -59,37 +59,37 @@ function identifyBird() {
 
     if (color === "red") {
         birdResult.textContent = "Possible Match: Northern Cardinal";
-        birdImage.src = "images/northerncardinal.jpg";
+        birdImage.src = "images/birds/northerncardinal.jpg";
         birdImage.style.display = "block";
 
     } else if (color === "blue") {
         birdResult.textContent = "Possible Match: Blue Jay";
-        birdImage.src = "images/bluejay.jpg";
+        birdImage.src = "images/birds/bluejay.jpg";
         birdImage.style.display = "block";
 
     } else if (color === "yellow") {
         birdResult.textContent = "Possible Match: American Goldfinch";
-        birdImage.src = "images/americangoldfinch.jpg";
+        birdImage.src = "images/birds/americangoldfinch.jpg";
         birdImage.style.display = "block";
 
     } else if (color === "brown") {
         birdResult.textContent = "Possible Match: Carolina Wren";
-        birdImage.src = "images/carolinawren.jpg";
+        birdImage.src = "images/birds/carolinawren.jpg";
         birdImage.style.display = "block";
 
     } else if (color === "black") {
         birdResult.textContent = "Possible Match: American Crow";
-        birdImage.src = "images/americancrow.jpg";
+        birdImage.src = "images/birds/americancrow.jpg";
         birdImage.style.display = "block";
 
     } else if (color === "orange") {
         birdResult.textContent = "Possible Match: Baltimore Oriole";
-        birdImage.src = "images/baltimoreoriole.jpg";
+        birdImage.src = "images/birds/baltimoreoriole.jpg";
         birdImage.style.display = "block";
 
     } else if (color === "blackwhite") {
         birdResult.textContent = "Possible Match: Downy Woodpecker";
-        birdImage.src = "images/downywoodpecker.jpg";
+        birdImage.src = "images/birds/downywoodpecker.jpg";
         birdImage.style.display = "block";
 
     } else {
@@ -296,7 +296,7 @@ const fallbackTaxonomy = {
 
 let birds = [];
 
-fetch("birds.json")
+if (document.getElementById("typeFilter")) fetch("birds.json")
   .then(res => res.json())
   .then(data => {
 
@@ -343,6 +343,13 @@ function showProfileText(id, content) {
     });
 }
 
+// Resolve two legacy case mismatches without touching the species dataset.
+const imagePathOverrides = {
+    "images/birds/claycoloredsparrow.jpg": "images/birds/claycoloredsparrow.JPG",
+    "images/birds/henslowssparrow.jpg": "images/birds/henslowssparrow.JPG"
+};
+const birdImagePath = bird => imagePathOverrides[bird.image] || bird.image;
+
 function displayBirds(birdList) {
     let container = document.getElementById("birdContainer");
     if (!container) return;
@@ -354,7 +361,9 @@ function displayBirds(birdList) {
         card.classList.add("bird-card");
 
         const img = document.createElement("img");
-        img.src = bird.image;
+        img.loading = "lazy";
+        img.decoding = "async";
+        img.src = birdImagePath(bird);
         img.alt = bird.name;
         const h = document.createElement("h4");
         h.textContent = bird.name;
@@ -364,7 +373,7 @@ function displayBirds(birdList) {
 
     // CLICK EVENT → OPEN MODAL
     card.addEventListener("click", () => {
-        document.getElementById("modalImage").src = bird.image;
+        document.getElementById("modalImage").src = birdImagePath(bird);
         document.getElementById("modalName").textContent = bird.name;
         document.getElementById("modalScientific").textContent = bird.scientific || "";
         document.getElementById("modalConservation").textContent = bird.conservationStatus;
@@ -397,30 +406,19 @@ function displayBirds(birdList) {
 
 
 // ==========================
-// NAV LOAD
-// ==========================
-
-fetch("nav.html")
-  .then(response => response.text())
-  .then(data => {
-    document.getElementById("nav-placeholder").innerHTML = data;
-  });
-
-
-// ==========================
 // MODAL CLOSE
 // ==========================
 
 let modal = document.getElementById("birdModal");
 let closeBtn = document.getElementById("closeModal");
 
-closeBtn.onclick = () => {
+if (closeBtn && modal) closeBtn.onclick = () => {
     modal.classList.remove("show");
     document.body.style.overflow = "auto";
 };
 
 window.onclick = (e) => {
-    if (e.target === modal) {
+    if (modal && e.target === modal) {
         modal.classList.remove("show");
         document.body.style.overflow = "auto";
     }

@@ -14,18 +14,6 @@ body {
     font-family: Arial, sans-serif;
 }
 
-body::after {
-    content: "";
-    position: fixed;
-    bottom: 0;
-    left: 220px;
-    width: calc(100% - 220px);
-    height: 200px;
-    background: url("images/plants-overlay.png") no-repeat bottom center;
-    background-size: cover;
-    pointer-events: none;
-}
-
 /* ==========================
    PAGE BACKGROUNDS
    ========================== */
@@ -39,88 +27,9 @@ body::after {
 .prairies-page { background: url("images/backgrounds/prairiesbackground.png") no-repeat center center fixed; background-size: cover; }
 
 /* ==========================
-   SIDEBAR NAV
-   ========================== */
-nav {
-    position: fixed;
-    top: 0;
-    left: 0;
-    width: 220px;
-    height: 100vh;
-    z-index: 1000;
-
-    background: linear-gradient(to bottom, #7fb07f, #699f6d, #4e7c52);
-
-    box-shadow:
-        4px 0 12px rgba(0,0,0,0.15),
-        inset 0 2px 6px rgba(255,255,255,0.2),
-        inset 0 -4px 10px rgba(0,0,0,0.15);
-
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-}
-
-#navLogo {
-    width: 160px;
-    height: 160px;
-    border-radius: 50%;
-    margin: 10px auto;
-}
-
-nav ul { list-style: none; }
-
-nav li {
-    margin: 10px 0;
-    text-align: center;
-}
-
-nav a {
-    font-family: 'Saira Condensed', sans-serif;
-    font-weight: 700;
-    font-size: 20px;
-    letter-spacing: 1px;
-    text-decoration: none;
-    color: #121212;
-    display: block;
-    padding: 10px;
-    text-align: center;
-    transition: 0.2s;
-}
-
-nav a:hover {
-    background-color: rgba(255,255,255,0.15);
-    transform: translateX(5px);
-}
-
-/* ==========================
-   SUBMENU
-   ========================== */
-.has-submenu { position: relative; }
-
-.submenu {
-    position: absolute;
-    top: 0;
-    left: 100%;
-    display: none;
-
-    background: linear-gradient(to bottom, #7fb07f, #699f6d, #4e7c52);
-    padding: 10px;
-    border-radius: 10px;
-    min-width: 180px;
-    z-index: 9999;
-}
-
-.has-submenu:hover > .submenu {
-    display: block;
-}
-
-/* ==========================
    MAIN CONTENT
    ========================== */
 .content {
-    margin-left: 220px;
-    padding-top: 40px;
     display: flex;
     flex-direction: column;
     align-items: center;
@@ -405,11 +314,6 @@ nav a:hover {
 }
 
 @media (max-width: 700px) {
-    .guide-page::after {
-        left: 0;
-        width: 100%;
-    }
-
     .guide-page .content {
         margin-left: 0;
         padding-top: 0;
@@ -417,25 +321,6 @@ nav a:hover {
 
     .guide-page header {
         width: 100%;
-    }
-
-    .guide-page nav {
-        position: static;
-        width: 100%;
-        height: auto;
-    }
-
-    .guide-page #navLogo {
-        width: 80px;
-        height: 80px;
-    }
-
-    .guide-page .submenu {
-        position: static;
-    }
-
-    .guide-page .has-submenu:focus-within > .submenu {
-        display: block;
     }
 
     .guide-page .content-card {
@@ -447,101 +332,5 @@ nav a:hover {
     .guide-page .bird-grid,
     .modal-scroll {
         grid-template-columns: minmax(0, 1fr);
-    }
-}
-
-
-/* Separate arrow buttons preserve each section's main link. */
-nav .site-nav-item { position: relative; }
-
-nav .site-nav-toggle,
-nav .site-nav-menu {
-    display: none;
-}
-
-@supports selector(:popover-open) {
-    nav .site-nav-item > a { padding-inline: 26px 44px; }
-
-    nav .site-nav-toggle {
-        position: absolute;
-        inset: 0 0 auto auto;
-        display: grid;
-        place-items: center;
-        width: 44px;
-        min-height: 44px;
-        border: 0;
-        border-radius: 6px;
-        color: #121212;
-        background: transparent;
-        font: inherit;
-        cursor: pointer;
-    }
-
-    nav .site-nav-toggle:hover,
-    nav .site-nav-toggle:has(+ :popover-open) {
-        background: rgba(255,255,255,0.2);
-    }
-
-    nav .site-nav-toggle:focus-visible,
-    nav .site-nav-menu a:focus-visible {
-        outline: 2px solid #244c35;
-        outline-offset: -2px;
-    }
-
-    nav [popovertarget="bird-guide-links"] { anchor-name: --site-birds; }
-    nav [popovertarget="habitat-links"] { anchor-name: --site-habitats; }
-    nav [popovertarget="about-links"] { anchor-name: --site-about; }
-
-    nav #bird-guide-links { position-anchor: --site-birds; }
-    nav #habitat-links { position-anchor: --site-habitats; }
-    nav #about-links { position-anchor: --site-about; }
-
-    nav .site-nav-menu:popover-open {
-        display: block;
-        position: fixed;
-        inset: auto;
-        margin: 0;
-        top: anchor(top);
-        left: anchor(right);
-        margin-left: 4px;
-        position-try-fallbacks: --site-nav-inside;
-        min-width: 174px;
-        max-width: calc(100vw - 16px);
-        padding: 4px;
-        border: 1px solid #4e7c52;
-        border-radius: 8px;
-        background: #a4c3a0;
-        box-shadow: 0 5px 14px rgba(0,0,0,0.19);
-    }
-
-    nav .site-nav-menu li { margin: 0; }
-    nav .site-nav-menu a:hover { transform: none; }
-}
-
-@position-try --site-nav-inside {
-    inset: auto;
-    top: anchor(bottom);
-    right: 8px;
-    margin: 0;
-}
-
-@media (max-width: 700px) {
-    .about-page nav .site-nav-menu:popover-open,
-    .guide-page nav .site-nav-menu:popover-open {
-        top: anchor(bottom);
-        left: auto;
-        right: anchor(left);
-        margin: 0 4px 0 0;
-        position-try-fallbacks: flip-block, --site-nav-inside;
-    }
-}
-
-/* Keep a popover usable if light dismiss is supported without CSS anchors. */
-@supports selector(:popover-open) {
-    @supports not (top: anchor(bottom)) {
-        nav .site-nav-menu:popover-open {
-            inset: 14px 14px auto auto;
-            margin: 0;
-        }
     }
 }

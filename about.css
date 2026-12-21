@@ -152,16 +152,12 @@
     font-size: 0.95rem;
 }
 
-.about-page nav .has-submenu:focus-within > .submenu {
-    display: block;
-}
-
-/* Match the existing Bird Guide's mobile navigation breakpoint. */
+/* Keep the editorial reading layout comfortable on phones. */
 @media (max-width: 700px) {
-    .about-page .content { margin-left: 0; padding-top: 0; }
-    .about-page header { width: 100%; }
-    .about-page nav { position: static; width: 100%; height: auto; }
-    .about-page #navLogo { width: 80px; height: 80px; }
+
+
+
+
     .about-page .submenu { position: static; }
     .about-page .about-editorial { width: calc(100% - 24px); margin-top: 20px; }
 }

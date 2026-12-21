@@ -14,7 +14,7 @@ An interactive educational website that introduces users to Missouri bird specie
 
 The Missouri Ornithology Project is an educational website created to showcase information about Missouri bird species through an engaging and user-friendly interface. The project was developed to strengthen my front-end web development skills while building a practical website that combines educational content with interactive features.
 
-In addition to bird information, the website includes a page dedicated to staying safe while exploring bird-related websites, demonstrating an understanding of both web development and internet safety.
+The original Staying Safe page remains available at its legacy URL for existing bookmarks but is not part of the primary navigation.
 
 ---
 

@@ -58,10 +58,10 @@
 }
 
 @media (max-width: 700px) {
-    .gallery-page .content { margin-left: 0; padding-top: 0; }
-    .gallery-page header { width: 100%; }
-    .gallery-page nav { position: static; width: 100%; height: auto; }
-    .gallery-page #navLogo { width: 80px; height: 80px; }
+
+
+
+
     .gallery-page .submenu { position: static; }
     .gallery-page .backyard-gallery { width: calc(100% - 20px); margin-top: 16px; }
 }
