@@ -18,20 +18,37 @@
         <meta charset="utf-8">
         <meta name="viewport" content="width=device-width,initial-scale=1.0">
         <link rel="icon" type="image/png" href="images/icons/icon.png">
-        <title>Home</title>
+        <title>Missouri Ornithology Project | Home</title>
         <link rel="stylesheet" href="styles.css">
-        <script src="java.js" defer></script>
-        <link href="https://fonts.googleapis.com/css2?family=Saira+Condensed:wght@400;700&family=Montserrat:wght@400&display=swap" rel="stylesheet">
+        <link rel="stylesheet" href="phase-one.css">
+        <script src="site-nav.js" defer></script>
     </head>
 
     <body class="home-page">
         <div class="content">
     <header>
-        <div id="nav-placeholder"></div>
+        <div id="nav-placeholder"><nav class="nav-fallback" aria-label="Primary"><a href="index.html">Home</a><a href="guide.html">Bird Guide</a><a href="habitats.html">Habitats &amp; Seasons</a><a href="about.html">About</a></nav></div>
     </header>
 
-    <main class="content-card">
-        <h2>Welcome to Missouri Birding Guide</h2>
+    <main id="phase-main">
+        <section class="home-hero" aria-labelledby="hero-title">
+            <div class="hero-media">
+                <img src="images/about-feeder/feeder-04.webp" alt="A Blue Jay holds food in its bill beside a snowy Missouri backyard feeder." width="842" height="1500" fetchpriority="high">
+            </div>
+            <div class="hero-scrim" aria-hidden="true"></div>
+            <div class="hero-copy">
+                <p class="phase-kicker">Discover the natural world</p>
+                <h1 id="hero-title"><span>An extraordinary</span> <span>world exists</span> <em>alongside ours.</em></h1>
+                <p class="hero-deck">Explore the birds of Missouri and the intricate web of life that connects them.</p>
+                <a class="hero-action" href="guide.html">Begin exploring <span aria-hidden="true">→</span></a>
+            </div>
+            <a class="hero-scroll" href="#discover">Scroll to discover<span aria-hidden="true"></span></a>
+            <small class="hero-credit">Blue Jay · Photograph by Bre Ruckle</small>
+        </section>
+        <section class="home-discover" id="discover" aria-labelledby="discover-title" tabindex="-1">
+        <div class="discover-inner">
+        <p class="phase-kicker">Missouri’s avian world</p>
+        <h2 id="discover-title">Welcome to Missouri Birding Guide</h2>
         <p>
             Missouri is home to a rich variety of native bird species, shaped by the 
             state’s diverse landscapes and unique geology. From the limestone hills 
@@ -41,31 +58,41 @@
             natural features that make the state an important habitat for both resident
             and migratory species.
         </p>
-
-        <h2>Discover Missouri's Native Bird Species</h2>
+        <div class="discover-entries">
+        <section class="discover-entry">
+        <h3>Discover Missouri's Native Bird Species</h3>
         <p>
             Explore the incredible diversity of birds that call Missouri home, from 
             forest songbirds to wetland waterfowl. Learn about the species that thrive 
             across the state’s unique landscapes and what makes each one an important 
             part of Missouri’s natural heritage.
         </p>
-
-        <h2>Habitats and Seasonal Patterns</h2>
+            <a class="discover-link" href="guide.html">Explore the Bird Guide <span aria-hidden="true">↗</span></a>
+        </section>
+        <section class="discover-entry">
+        <h3>Habitats and Seasonal Patterns</h3>
         <p>
             Discover how Missouri’s forests, prairies, wetlands, and river valleys shape 
             where birds live and how they survive. Explore how changing seasons influence 
             migration, nesting, feeding, and behavior throughout the year.
         </p>
-
-        <h2>Why Native Birds Matter</h2>
+            <a class="discover-link" href="habitats.html">Explore habitats <span aria-hidden="true">↗</span></a>
+        </section>
+        <section class="discover-entry">
+        <h3>Why Native Birds Matter</h3>
         <p>
             Learn why native birds play a vital role in Missouri’s ecosystems, from 
             controlling insects to pollinating plants and spreading seeds. Discover how 
             protecting these species helps preserve the balance and beauty of the state’s 
             natural environment.
         </p>
+            <a class="discover-link" href="about.html">About the project <span aria-hidden="true">↗</span></a>
 
 
+            </section>
+        </div>
+        </div>
+        </section>
     </main>
 
     <footer>Bre Ruckle | Copyright 2026</footer>

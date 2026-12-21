@@ -8,13 +8,15 @@
     <link rel="stylesheet" href="styles.css">
     <link rel="stylesheet" href="gallery.css">
     <link href="https://fonts.googleapis.com/css2?family=Saira+Condensed:wght@400;700&family=Montserrat:wght@400&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="phase-one.css">
+    <script src="site-nav.js" defer></script>
 </head>
 <body class="about-page gallery-page">
     <div class="content">
         <header>
-            <div id="nav-placeholder"></div>
+            <div id="nav-placeholder"><nav class="nav-fallback" aria-label="Primary"><a href="index.html">Home</a><a href="guide.html">Bird Guide</a><a href="habitats.html">Habitats &amp; Seasons</a><a href="about.html">About</a></nav></div>
         </header>
-        <main class="backyard-gallery">
+        <main id="phase-main" class="backyard-gallery">
             <h1>Backyard Gallery</h1>
             <p class="backyard-intro">Over the years, I’ve captured all of these images right in my backyard. Photographing and recording the birds that visit is one of my favorite things to do. I love catching the little moments I might miss otherwise, like two birds meeting at the feeder or the detail in a Blue Jay’s feathers.</p>
             <p class="backyard-byline">Photographs by Bre Ruckle</p>
@@ -87,18 +89,5 @@
         Bre Ruckle | Missouri Ornithology Project | © 2026
     </footer>
     </div>
-    <script>
-        fetch("nav.html")
-            .then(response => {
-                if (!response.ok) throw new Error("Navigation could not be loaded.");
-                return response.text();
-            })
-            .then(markup => {
-                const target = document.getElementById("nav-placeholder");
-                target.innerHTML = markup;
-                target.querySelector('a[href="gallery.html"]')?.setAttribute("aria-current", "page");
-            })
-            .catch(error => console.error(error));
-    </script>
 </body>
 </html>
