@@ -1,0 +1,71 @@
+/* Bird Guide detail modal only. Tiles retain the existing five-column layout. */
+#birdModal .modal-content { background: #141614; color: #f7f3eb; }
+#birdModal .modal-right h2 {
+    font-family: var(--ph-serif);
+    font-size: clamp(1.75rem, 4vw, 2.35rem);
+    line-height: 1.08;
+}
+#birdModal .modal-sections { gap: 1.35rem; }
+#birdModal .section-block h3, #birdModal .bird-references h3 {
+    color: #e8d6af;
+    font-family: var(--ph-serif);
+    font-size: clamp(1.22rem, 2.3vw, 1.58rem);
+    font-weight: 700;
+}
+#birdModal .section-block h3 {
+    border-inline-start: 3px solid #cbb890;
+    padding-inline-start: .55rem;
+}
+#birdModal .section-block p { line-height: 1.55; }
+#birdModal .profile-label { font-weight: 700; }
+#birdModal .info-box { border: 1px solid var(--tile-edge); color: #fffaf0; }
+#birdModal .info-habitat     { background: #477c43; --tile-edge: #81a675; }
+#birdModal .info-food        { background: #a65048; --tile-edge: #ce8579; }
+#birdModal .info-nesting     { background: #386e9b; --tile-edge: #7fa1c1; }
+#birdModal .info-behavior    { background: #8a6924; --tile-edge: #bc9b54; }
+#birdModal .info-conservation { background: #487886; --tile-edge: #8dabb1; }
+
+#birdModal .bird-references {
+    grid-column: 1 / -1;
+    min-width: 0;
+    margin-top: -.25rem;
+    border-block: 1px solid var(--ph-border);
+}
+#birdModal .bird-references summary {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 1rem;
+    min-height: 44px;
+    padding: .65rem .6rem;
+    cursor: pointer;
+    color: #f7f3eb;
+    font: 700 clamp(1.06rem, 2vw, 1.25rem)/1.35 var(--ph-serif);
+    list-style: none;
+}
+#birdModal .bird-references summary::-webkit-details-marker { display: none; }
+#birdModal .bird-references summary::after {
+    content: "";
+    flex: 0 0 .49rem;
+    height: .49rem;
+    margin-inline-end: .14rem;
+    border-right: 2px solid #e8d6af;
+    border-bottom: 2px solid #e8d6af;
+    transform: translateY(-.15rem) rotate(45deg);
+}
+#birdModal .bird-references[open] summary::after { transform: translateY(.1rem) rotate(225deg); }
+#birdModal .bird-references summary:hover { background: var(--ph-raised); }
+#birdModal :is(summary, a, button):focus-visible { outline: 2px solid #e8d6af; outline-offset: -2px; }
+#birdModal .bird-references-body {
+    padding: 1rem .6rem 1.3rem;
+    border-top: 1px solid var(--ph-border);
+    font: .91rem/1.55 var(--ph-sans);
+    overflow-wrap: anywhere;
+}
+#birdModal .bird-references-body h3 { font-size: 1.13rem; }
+#birdModal .bird-references-body h3:not(:first-child) { margin-top: 1rem; }
+#birdModal .bird-references-body :is(h3, p, ul) { margin-bottom: .45rem; }
+#birdModal .bird-references-body li { margin-bottom: .6rem; }
+#birdModal .bird-references-body ul { list-style: disc; padding-inline-start: 1.1rem; }
+#birdModal .bird-references-body a { color: #e8d6af; text-underline-offset: .16em; }
+#birdModal .bird-reference-support { display: block; color: var(--ph-muted); }

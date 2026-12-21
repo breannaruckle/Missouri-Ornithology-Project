@@ -343,12 +343,25 @@ if (document.getElementById("typeFilter")) fetch("birds.json")
 // DISPLAY BIRDS
 // ==========================
 
+const profileLabel = /^((?:(?:(?:early|late)\s+)?(?:spring|summer|fall|autumn|winter)(?:\s*(?:,|\/|&|and|through|to)\s*(?:(?:early|late)\s+)?(?:spring|summer|fall|autumn|winter))*|Missouri occurrence)\s*:)/i;
+
 function showProfileText(id, content) {
     const target = document.getElementById(id);
     target.replaceChildren();
-    String(content ?? "").split(/\n\n+/).forEach((part, i) => {
-        if (i) target.append(document.createElement("br"), document.createElement("br"));
-        target.append(document.createTextNode(part));
+    String(content ?? "").split(/(\r?\n+)/).forEach(part => {
+        if (/^\r?\n/.test(part)) {
+            for (const newline of part.match(/\n/g)) target.append(document.createElement("br"));
+            return;
+        }
+        const match = part.match(profileLabel);
+        if (!match) {
+            target.append(document.createTextNode(part));
+            return;
+        }
+        const label = document.createElement("strong");
+        label.className = "profile-label";
+        label.textContent = match[0];
+        target.append(label, document.createTextNode(part.slice(match[0].length)));
     });
 }
 
@@ -421,6 +434,8 @@ function displayBirds(birdList) {
         document.getElementById("modalNesting").textContent = bird.nesting;
         document.getElementById("modalConservation").textContent = bird.conservation;
 
+        prepareBirdReferences(bird.scientific);
+
         /* show modal */
         modalReturnFocus = view;
         modal.classList.add("show");
@@ -446,6 +461,84 @@ const closeBtn = document.getElementById("closeModal");
 const pageShell = modal ? document.querySelector(".content") : null;
 let modalReturnFocus;
 
+const referenceDisclosure = document.getElementById("birdReferences");
+const referenceList = document.getElementById("birdReferenceList");
+const referenceStatus = document.getElementById("birdReferenceStatus");
+const photoCredit = document.getElementById("birdPhotoCredit");
+let referenceProfile = "";
+let referenceIndex;
+let referenceSelection = 0;
+
+function externalReference(url, title) {
+    let parsed;
+    try { parsed = new URL(url); } catch { return null; }
+    if (parsed.protocol !== "https:") return null;
+    const anchor = document.createElement("a");
+    anchor.href = parsed.href;
+    anchor.textContent = title;
+    anchor.target = "_blank";
+    anchor.rel = "noopener noreferrer";
+    return anchor;
+}
+
+function prepareBirdReferences(scientificName) {
+    if (!referenceDisclosure) return;
+    referenceSelection++;
+    referenceProfile = scientificName;
+    referenceDisclosure.open = false;
+    referenceList.replaceChildren();
+    photoCredit.replaceChildren();
+    referenceStatus.textContent = "";
+}
+
+function showPhotoAttribution(credit) {
+    const p = document.createElement("p");
+    if (!credit?.creator || !credit.sourceTitle || !credit.license) {
+        p.textContent = "Creator, original source, and usage rights have not been verified for this photograph.";
+        photoCredit.replaceChildren(p);
+        return;
+    }
+    const source = externalReference(credit.sourceUrl, credit.sourceTitle);
+    p.append(document.createTextNode(credit.creator + " · "), source || document.createTextNode(credit.sourceTitle));
+    const license = externalReference(credit.licenseUrl, credit.license);
+    p.append(document.createTextNode(" · "), license || document.createTextNode(credit.license));
+    if (credit.modifications) p.append(document.createTextNode(" · " + credit.modifications));
+    photoCredit.replaceChildren(p);
+}
+
+referenceDisclosure?.addEventListener("toggle", async () => {
+    if (!referenceDisclosure.open) return;
+    const selection = referenceSelection;
+    if (!referenceIndex) {
+        referenceIndex = fetch("bird-references.json").then(res => {
+            if (!res.ok) throw new Error("Source data unavailable");
+            return res.json();
+        }).catch(() => {
+            referenceIndex = undefined;
+            return null;
+        });
+    }
+    referenceStatus.textContent = "Loading references…";
+    const sourceIndex = await referenceIndex;
+    if (selection !== referenceSelection || !referenceDisclosure.open) return;
+    const record = sourceIndex && Object.hasOwn(sourceIndex, referenceProfile) ? sourceIndex[referenceProfile] : null;
+    const entries = [];
+    for (const ref of record?.scientificReferences ?? []) {
+        const anchor = externalReference(ref.url, ref.title);
+        if (!anchor) continue;
+        const li = document.createElement("li");
+        const scope = document.createElement("span");
+        scope.className = "bird-reference-support";
+        scope.textContent = Array.isArray(ref.supports) ? ref.supports.join(", ") : ref.supports;
+        li.append(document.createTextNode(ref.organization + " · "), anchor, scope);
+        entries.push(li);
+    }
+    referenceList.replaceChildren(...entries);
+    referenceStatus.textContent = sourceIndex ? (entries.length ? "" : "No species-specific references have been verified for this profile yet.") : "References could not be loaded. Close and reopen this section to try again.";
+    showPhotoAttribution(record?.photoCredit);
+});
+
+
 if (closeBtn && modal) {
     const closeProfile = () => {
         modal.classList.remove("show");
@@ -462,9 +555,17 @@ if (closeBtn && modal) {
             event.preventDefault();
             closeProfile();
         } else if (event.key === "Tab") {
-            // The close button is the only interactive control in this existing profile.
-            event.preventDefault();
-            closeBtn.focus();
+            const tabbable = [...modal.querySelectorAll("button, summary, a[href]")]
+                .filter(element => !element.disabled && element.getClientRects().length);
+            const first = tabbable[0];
+            const last = tabbable[tabbable.length - 1];
+            if (event.shiftKey && document.activeElement === first) {
+                event.preventDefault();
+                last.focus();
+            } else if (!event.shiftKey && document.activeElement === last) {
+                event.preventDefault();
+                first.focus();
+            }
         }
     });
 }
