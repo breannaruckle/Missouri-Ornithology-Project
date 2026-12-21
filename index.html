@@ -26,6 +26,7 @@
         <script src="home-seasons.js" defer></script>
         <link rel="stylesheet" href="home-science.css">
         <script src="home-discoveries.js" defer></script>
+        <link rel="stylesheet" href="home-ecology.css">
     </head>
 
     <body class="home-page">
@@ -313,6 +314,83 @@
                         <button type="button" data-step="1" aria-controls="quick-list" aria-label="Next discovery"><span aria-hidden="true">→</span></button>
                     </div>
                     <span class="quick-announcement" role="status" aria-atomic="true"></span>
+                </div>
+            </div>
+        </section>
+        <section class="home-ecology" id="ecology-conservation" aria-labelledby="home-ecology-title">
+            <div class="eco-wrap">
+                <div class="eco-intro">
+                    <div>
+                        <p class="eco-kicker">06 / Ecology &amp; Conservation</p>
+                        <h2 id="home-ecology-title">Nothing in nature exists <em>alone.</em></h2>
+                        <p class="eco-deck">Every bird is part of a larger living system, connected to the plants, insects, landscapes and other species that surround it.</p>
+                    </div>
+                    <figure class="eco-photo eco-hero-photo">
+                        <img src="images/home-ecology/goldfinch-coneflower.webp" width="1120" height="560" alt="American Goldfinch feeding on purple coneflower seeds" loading="lazy" decoding="async">
+                        <figcaption><a href="https://commons.wikimedia.org/wiki/File:Echinacea_purpurea_Spinus_tristis_JRVdH_01.jpg">Photo by Cephas</a> · <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a> · Cropped, resized and converted to WebP</figcaption>
+                    </figure>
+                </div>
+                <div class="eco-grid">
+                    <div class="eco-stories">
+                        <article class="eco-story">
+                            <figure class="eco-photo">
+                                <img src="images/home-ecology/chickadee-caterpillar.webp" width="736" height="414" alt="Black-capped Chickadee holding a small green caterpillar in its bill" loading="lazy" decoding="async">
+                                <figcaption><a href="https://commons.wikimedia.org/wiki/File:Black-capped_chickadee_4-13.jpg">Photo by Owebb44</a> · <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a> · Cropped, resized and converted to WebP</figcaption>
+                            </figure>
+                            <div class="eco-copy">
+                                <p class="eco-kicker">01 / Food Webs</p>
+                                <h3>Life sustains life.</h3>
+                                <p class="eco-summary">A leaf can help feed a bird that never eats it. Native plants support caterpillars and other insects, which many birds collect to feed their young. In a study of residential yards, Carolina Chickadees raised fewer young where nonnative plants dominated and insect prey was scarcer.</p>
+                                <ul class="eco-sources" aria-label="Food webs sources"><li><a href="https://doi.org/10.1073/pnas.1809259115">Carolina Chickadee study (PNAS)</a></li></ul>
+                            </div>
+                        </article>
+                        <article class="eco-story eco-story-reverse">
+                            <figure class="eco-photo">
+                                <img src="images/home-ecology/cedar-waxwing-berry.webp" width="736" height="414" alt="Cedar Waxwing holding a red berry amid leafy branches" loading="lazy" decoding="async">
+                                <figcaption><a href="https://commons.wikimedia.org/wiki/File:Cedar_waxwing_with_berry_(43638).jpg">Photo by Rhododendrites</a> · <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a> · Cropped, resized and converted to WebP</figcaption>
+                            </figure>
+                            <div class="eco-copy">
+                                <p class="eco-kicker">02 / Ecological Services</p>
+                                <h3>Nature’s quiet architects.</h3>
+                                <p class="eco-summary">A fruit-eating bird can carry seeds away from the parent plant. Other birds eat insects, moving energy through the food web. And when hummingbirds feed at certain flowers, they can move pollen from bloom to bloom. Different diets shape different relationships.</p>
+                                <ul class="eco-sources" aria-label="Ecological services sources">
+                                    <li><a href="https://research.fs.usda.gov/treesearch/29410">USFS seed dispersal research</a></li>
+                                    <li><a href="https://www.fws.gov/story/bird-pollinators">USFWS bird pollination</a></li>
+                                </ul>
+                            </div>
+                        </article>
+                        <article class="eco-story">
+                            <div class="eco-pending">Native garden photo to come</div>
+                            <div class="eco-copy">
+                                <p class="eco-kicker">03 / Stewardship</p>
+                                <h3>Conservation begins close to home.</h3>
+                                <p class="eco-summary">A backyard planting can offer more than flowers. Native shrubs such as serviceberry and dogwood can supply fruit and cover, while native flowers and trees support insects that birds feed on. A garden can provide food and shelter in places where wildlife might otherwise find little of either.</p>
+                                <ul class="eco-sources" aria-label="Stewardship sources"><li><a href="https://mdc.mo.gov/attracting-wildlife/attracting-birds/landscaping-birds">Missouri’s native landscaping guide</a></li></ul>
+                            </div>
+                        </article>
+                    </div>
+                    <figure class="eco-diagram" aria-labelledby="eco-flow-title">
+                        <h3 id="eco-flow-title">The connections that sustain life</h3>
+                        <div class="eco-flow" aria-hidden="true">
+                            <div class="eco-node eco-node-root"><strong>Native plants</strong><span>Foundation</span></div>
+                            <svg viewBox="0 0 300 42" preserveAspectRatio="none" focusable="false">
+                                <path vector-effect="non-scaling-stroke" d="M150 0V39 M50 39V17Q50 12 55 12H245Q250 12 250 17V39 M45 33l5 6 5-6 M145 33l5 6 5-6 M245 33l5 6 5-6"/>
+                            </svg>
+                            <div class="eco-paths">
+                                <div class="eco-node eco-node-insects"><strong>Insects</strong><span>Prey</span></div>
+                                <div class="eco-node eco-node-nectar"><strong>Flowers</strong><span>Nectar</span></div>
+                                <div class="eco-node eco-node-seeds"><strong>Seeds &amp; fruit</strong><span>Plant food</span></div>
+                            </div>
+                            <svg viewBox="0 0 300 42" preserveAspectRatio="none" focusable="false">
+                                <path vector-effect="non-scaling-stroke" d="M50 0V19Q50 24 55 24H245Q250 24 250 19V0 M150 0V39 M145 33l5 6 5-6"/>
+                            </svg>
+                            <div class="eco-node eco-node-birds"><strong>Birds</strong><span>Different diets, connected resources</span></div>
+                        </div>
+                        <figcaption class="eco-diagram-caption">Native plants support insects for insect-eating birds. Their flowers supply nectar for nectar-feeding birds, and their seeds and fruit feed birds that eat those foods. These are three examples, not the whole food web or the diet of every bird.</figcaption>
+                    </figure>
+                </div>
+                <div class="eco-footer">
+                    <a class="eco-gallery" href="gallery.html">Visit the Backyard Gallery <span aria-hidden="true">→</span></a>
                 </div>
             </div>
         </section>
