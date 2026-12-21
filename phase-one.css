@@ -1,7 +1,10 @@
-/* Shared editorial tokens. The original content-page themes remain intact in Phase 1. */
+/* Shared editorial tokens for the homepage and transitional interior styling. */
 :root {
     --ph-ink: #111311;
     --ph-panel: #191c18;
+    --ph-raised: #222621;
+    --ph-control: #141713;
+    --ph-input-border: #777d70;
     --ph-ivory: #f4efe4;
     --ph-muted: #d2cbbd;
     --ph-stone: #eee8dc;
@@ -262,4 +265,46 @@
 }
 @media (prefers-reduced-motion: reduce) {
     .phase-nav *, .home-hero * { transition: none !important; }
+}
+
+
+/* Transitional interior foundation. Do not scope these styles to the home hero. */
+body:not(.home-page) {
+    background: var(--ph-ink);
+    color: var(--ph-ivory);
+    color-scheme: dark;
+    font-family: var(--ph-sans);
+}
+
+body:not(.home-page) :is(main, .sources-box, .modal-content, footer) :is(h1, h2, h3, h4) {
+    font-family: var(--ph-serif);
+}
+
+body:not(.home-page) :is(main, .sources-box, .modal-content, footer) a {
+    color: var(--ph-accent);
+    text-underline-offset: .2em;
+}
+
+body:not(.home-page) :is(main, .modal-content) :is(input, select, textarea) {
+    background: var(--ph-control);
+    color: var(--ph-ivory);
+    border-color: var(--ph-input-border);
+    font-family: var(--ph-sans);
+}
+
+body:not(.home-page) :is(main, .modal-content) :is(input, textarea)::placeholder {
+    color: var(--ph-muted);
+    opacity: 1;
+}
+
+body:not(.home-page) main button {
+    background: var(--ph-raised);
+    color: var(--ph-ivory);
+    border-color: var(--ph-input-border);
+    font-family: var(--ph-sans);
+}
+
+body:not(.home-page) :is(main, .sources-box, .modal-content, footer) :is(a, button, input, select, textarea):focus-visible {
+    outline: 2px solid var(--ph-accent);
+    outline-offset: 2px;
 }

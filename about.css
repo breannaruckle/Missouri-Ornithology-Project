@@ -1,11 +1,11 @@
-/* About Me only. The rest of the site continues to use styles.css as-is. */
+/* About Me: existing editorial layout, shared Phase 1 colors and typography. */
 .about-page {
-    --about-paper: #fafbf6;
-    --about-ink: #25372d;
-    --about-green: #244c35;
-    --about-rule: #cbd9cb;
-    --about-olive: #3e5833;
-    --about-forest: #294d38;
+    --about-paper: var(--ph-panel);
+    --about-ink: var(--ph-ivory);
+    --about-green: var(--ph-ivory);
+    --about-rule: var(--ph-border);
+    --about-olive: var(--ph-accent);
+    --about-forest: var(--ph-ivory);
 }
 
 .about-page .about-editorial {
@@ -17,7 +17,7 @@
     border-radius: 20px;
     background: var(--about-paper);
     color: var(--about-ink);
-    box-shadow: 0 12px 32px rgb(24 58 33 / 18%);
+    box-shadow: 0 12px 32px rgb(0 0 0 / 24%);
     overflow-wrap: break-word;
 }
 
@@ -25,14 +25,13 @@
     padding: clamp(28px, 5vw, 62px) clamp(20px, 6vw, 76px);
     border-bottom: 1px solid var(--about-rule);
     border-radius: 19px 19px 0 0;
-    background: radial-gradient(ellipse at 95% 0%, #c9dfcb, transparent 64%),
-                linear-gradient(145deg, #e8f0e4, #f5f7ef);
+    background: var(--ph-raised);
 }
 
 .about-page .about-editorial h1,
 .about-page .about-editorial h2 {
-    font-family: "Saira Condensed", "Trebuchet MS", sans-serif;
-    font-weight: 700;
+    font-family: var(--ph-serif);
+    font-weight: 400;
     color: var(--about-green);
     line-height: 1.08;
 }
@@ -51,7 +50,7 @@
     max-width: 48rem;
     margin-inline: auto;
     padding: clamp(20px, 4.5vw, 52px);
-    font: 1.125rem/1.75 Georgia, "Times New Roman", serif;
+    font: 1.125rem/1.75 var(--ph-sans);
 }
 
 .about-page .about-section + .about-section {
@@ -70,10 +69,10 @@
 
 .about-page .about-section.about-section--technical {
     padding: clamp(16px, 3.5vw, 28px);
-    border: 1px solid #becfba;
-    border-inline-start: 4px solid #56774f;
+    border: 1px solid var(--ph-border);
+    border-inline-start: 4px solid var(--ph-border);
     border-radius: 12px;
-    background: #edf3e8;
+    background: var(--ph-raised);
 }
 
 .about-page .about-section--technical h2 {
@@ -83,7 +82,7 @@
 .about-page .about-work {
     margin-block: 0.75em 1.1em;
     padding-inline-start: 1.25em;
-    font: 1rem/1.6 Arial, sans-serif;
+    font: 1rem/1.6 var(--ph-sans);
 }
 
 .about-page .about-work li + li {
@@ -94,7 +93,7 @@
     margin-top: 1.4em;
     padding-top: 1em;
     border-top: 1px solid var(--about-rule);
-    font: 0.95rem/1.5 Arial, sans-serif;
+    font: 0.95rem/1.5 var(--ph-sans);
 }
 
 .about-page .about-architecture figcaption {
@@ -112,9 +111,9 @@
 .about-page .about-architecture dl > div {
     min-width: 0;
     padding: 0.65em 0.75em;
-    border: 1px solid #b8cab4;
+    border: 1px solid var(--ph-border);
     border-radius: 7px;
-    background: #fafbf6;
+    background: var(--ph-panel);
 }
 
 .about-page .about-architecture dl > div:last-child {

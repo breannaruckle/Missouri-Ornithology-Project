@@ -15,16 +15,9 @@ body {
 }
 
 /* ==========================
-   PAGE BACKGROUNDS
+   LEGACY HOMEPAGE BACKGROUND (overridden by Phase 1)
    ========================== */
 .home-page { background: url("images/backgrounds/homebackground.png") no-repeat center center fixed; background-size: cover; }
-.about-page { background: url("images/backgrounds/aboutbackground.png") no-repeat center center fixed; background-size: cover; }
-.guide-page { background: url("images/backgrounds/guidebackground.png") no-repeat center center fixed; background-size: cover; }
-.habitats-page { background: url("images/backgrounds/habitatsbackground.png") no-repeat center center fixed; background-size: cover; }
-.security-page { background: url("images/backgrounds/stayingsafebackground.png") no-repeat center center fixed; background-size: cover; }
-.forests-page { background: url("images/backgrounds/forestbackground.png") no-repeat center center fixed; background-size: cover; }
-.wetlands-page { background: url("images/backgrounds/wetlandsbackground.png") no-repeat center center fixed; background-size: cover; }
-.prairies-page { background: url("images/backgrounds/prairiesbackground.png") no-repeat center center fixed; background-size: cover; }
 
 /* ==========================
    MAIN CONTENT
@@ -43,11 +36,10 @@ body {
 
     border-radius: 16px;
 
-    background: rgba(255,255,255,0.6);
-    backdrop-filter: blur(8px);
+    background: var(--ph-panel);
 
     box-shadow: 0 8px 25px rgba(0,0,0,0.2);
-    border-left: 6px solid #4e7c52;
+    border-left: 6px solid var(--ph-border);
 }
 
 #mainContent h3 {
@@ -65,7 +57,7 @@ body {
 }
 
 .bird-card {
-    background: rgba(255,255,255,0.6);
+    background: var(--ph-panel);
     padding: 15px;
     border-radius: 10px;
     text-align: center;
@@ -76,7 +68,7 @@ body {
     height: 150px;
     object-fit: contain;
     object-position: center;
-    background: #e8eee3;
+    background: var(--ph-control);
     border-radius: 8px;
 }
 
@@ -101,8 +93,7 @@ body {
     margin: 25px auto;
     padding: 12px 18px;
 
-    background: rgba(255,255,255,0.75);
-    backdrop-filter: blur(8px);
+    background: var(--ph-raised);
 
     border-radius: 14px;
     width: fit-content;
@@ -114,7 +105,7 @@ body {
 .filter-bar select {
     padding: 10px 12px;
     border-radius: 8px;
-    border: 1px solid #ddd;
+    border: 1px solid var(--ph-input-border);
 }
 
 .filter-bar input {
@@ -148,7 +139,7 @@ body {
     max-height: calc(100dvh - var(--modal-inset) - var(--modal-inset));
     display: flex;
     flex-direction: column;
-    background: rgba(255, 255, 255, 0.96);
+    background: var(--ph-panel);
     border-radius: 16px;
     overflow: hidden;
 }
@@ -195,7 +186,7 @@ body {
     min-height: 44px;
     border: 0;
     background: transparent;
-    color: #333;
+    color: var(--ph-ivory);
     font: bold 26px/1 sans-serif;
     cursor: pointer;
 }
@@ -210,7 +201,7 @@ body {
     aspect-ratio: 16 / 11;
     object-fit: contain;
     object-position: center;
-    background: #e8eee3;
+    background: var(--ph-control);
     border-radius: 12px;
 }
 
@@ -227,7 +218,7 @@ body {
 
 .scientific-name {
   font-style: italic;
-  color: #555;
+  color: var(--ph-muted);
   margin-bottom: 10px; /* 🔥 space under scientific name */
 }
 
@@ -238,7 +229,7 @@ body {
   font-size: 16px;
   line-height: 1.6;
 
-  color: #333;
+  color: var(--ph-ivory);
 }
 
 .taxonomy {
@@ -284,7 +275,7 @@ body {
   }
 
   .info-box .label {
-    font-family: 'Saira Condensed', Arial, sans-serif;
+    font-family: var(--ph-sans);
     font-size: clamp(11px, 3.4vw, 16px);
     line-height: 1.15;
   }
@@ -294,12 +285,12 @@ body {
   }
 }
 
-/* COLORS */
-.blue { background: #4a7c96; }
-.green { background: #3c7a5a; }
-.yellow { background: #f2b705; }
-.orange { background: #f28c28; }
-.lightgreen { background: #a8d5ba; }
+/* Keep the five existing information boxes and their layout, with tonal surfaces. */
+.info-box.blue { background: #252d29; }
+.info-box.green { background: #253128; }
+.info-box.yellow { background: #302f25; }
+.info-box.orange { background: #362d26; }
+.info-box.lightgreen { background: #2b3228; }
 
 
 /* Bird Guide: keep the index and its controls usable on narrow screens. */

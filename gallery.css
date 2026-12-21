@@ -1,35 +1,35 @@
-/* Gallery only. Reuses the original About page artwork through styles.css. */
+/* Gallery: existing photo layout on the shared dark foundation. */
 .gallery-page .backyard-gallery {
     position: relative;
     z-index: 1;
     width: min(calc(100% - 40px), 57rem);
     margin: 28px auto 32px;
     padding: clamp(12px, 3.2vw, 32px);
-    border: 1px solid #cbd9cb;
+    border: 1px solid var(--ph-border);
     border-radius: 16px;
-    background: #fafbf6;
-    box-shadow: 0 10px 26px rgb(24 58 33 / 15%);
+    background: var(--ph-panel);
+    box-shadow: 0 10px 26px rgb(0 0 0 / 24%);
 }
 
 .gallery-page .backyard-gallery h1 {
-    font: 700 clamp(2.5rem, 6vw, 4.1rem)/1.08 "Saira Condensed", "Trebuchet MS", sans-serif;
+    font: 400 clamp(2.5rem, 6vw, 4.1rem)/1.08 var(--ph-serif);
     text-align: center;
-    color: #244c35;
+    color: var(--ph-ivory);
 }
 
 .gallery-page .backyard-intro {
     max-width: 52ch;
     margin: .75rem auto 0;
     text-align: center;
-    color: #25372d;
-    font: 1.06rem/1.6 Georgia, serif;
+    color: var(--ph-ivory);
+    font: 1.06rem/1.6 var(--ph-sans);
 }
 
 .gallery-page .backyard-byline {
     margin: .6rem 0 clamp(20px, 4vw, 34px);
     text-align: center;
-    color: #3e5833;
-    font: 1rem/1.5 Georgia, serif;
+    color: var(--ph-muted);
+    font: 1rem/1.5 var(--ph-sans);
 }
 
 .gallery-page .backyard-feed {
