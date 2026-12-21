@@ -1,0 +1,99 @@
+/* Final homepage chapter: shared typography and dark editorial tokens. */
+.home-closing {
+    padding: clamp(2.7rem, 5.2vw, 5.4rem) var(--ph-gutter) 0;
+    background: var(--ph-ink);
+    color: var(--ph-ivory);
+    text-align: center;
+    font: 400 1rem/1.58 var(--ph-sans);
+}
+.closing-inner { max-width: 76rem; margin-inline: auto; }
+.closing-kicker {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: clamp(.55rem, 2.4vw, 1.8rem);
+    margin: 0;
+    color: var(--ph-accent);
+    font-size: clamp(.7rem, 1.2vw, .85rem);
+    font-weight: 700;
+    letter-spacing: .2em;
+    line-height: 1.45;
+    text-transform: uppercase;
+}
+.closing-kicker::before, .closing-kicker::after {
+    content: "";
+    width: clamp(.8rem, 13vw, 11rem);
+    height: 1px;
+    background: var(--ph-border);
+}
+.home-closing :is(h2,h3) {
+    color: inherit;
+    font: 400 clamp(1.45rem, 2.3vw, 2.15rem)/1.12 var(--ph-serif);
+    letter-spacing: -.025em;
+}
+.home-closing h2 {
+    margin: .65rem 0 .65rem;
+    font-size: clamp(2.32rem, 4.85vw, 4.85rem);
+    line-height: 1.03;
+    letter-spacing: -.045em;
+}
+.home-closing h2 em { color: var(--ph-accent); }
+.closing-deck {
+    max-width: 67ch;
+    margin: 0 auto;
+    color: var(--ph-muted);
+    font-size: clamp(.97rem, 1.38vw, 1.15rem);
+}
+.closing-paths {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    margin-block: clamp(1.6rem, 3.5vw, 3rem) clamp(1.25rem, 2.8vw, 2.4rem);
+}
+.closing-path {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    min-width: 0;
+    padding-inline: clamp(.6rem, 2.45vw, 2.2rem);
+}
+.closing-path + .closing-path { border-left: 1px solid var(--ph-border); }
+.closing-icon {
+    display: block;
+    width: 2.2rem;
+    height: 2.2rem;
+    margin-bottom: .65rem;
+    color: var(--ph-accent);
+    fill: none;
+    stroke: currentColor;
+    stroke-width: 1.55;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+}
+.home-closing h3 { margin: 0 0 .55rem; }
+.closing-path p { max-width: 35ch; color: var(--ph-muted); margin: 0 0 .45rem; }
+.home-closing .closing-link {
+    display: inline-flex;
+    gap: .55rem;
+    align-items: center;
+    min-height: 44px;
+    margin-top: auto;
+    color: var(--ph-accent);
+    font-size: .88rem;
+    font-weight: 650;
+    text-underline-offset: .23em;
+}
+.home-closing .closing-link:focus-visible { outline: 2px solid var(--ph-accent); outline-offset: 4px; }
+.closing-motto {
+    margin: 0;
+    padding: clamp(1.2rem, 2.75vw, 2.3rem) 0 clamp(.85rem, 1.5vw, 1.4rem);
+    border-top: 1px solid var(--ph-border);
+    color: var(--ph-accent);
+    font: italic 400 clamp(1.75rem, 3.5vw, 3.5rem)/1.15 var(--ph-serif);
+    letter-spacing: -.025em;
+}
+@media (max-width: 42rem) {
+    .closing-paths { grid-template-columns: minmax(0, 1fr); max-width: 28rem; margin-inline: auto; }
+    .closing-path { padding: .95rem 0 .45rem; }
+    .closing-path:first-child { padding-top: 0; }
+    .closing-path + .closing-path { border-left: 0; border-top: 1px solid var(--ph-border); }
+}
