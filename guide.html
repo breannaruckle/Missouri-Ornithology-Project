@@ -24,6 +24,7 @@
     <link rel="stylesheet" href="phase-one.css">
     <script src="site-nav.js" defer></script>
     <link rel="stylesheet" href="guide-grid.css">
+    <link rel="stylesheet" href="bird-modal.css">
 </head>
 
 <body class="guide-page">
@@ -299,32 +300,44 @@
 
     <div class="info-grid">
 
-      <div class="info-box blue">
+      <div class="info-box info-habitat">
         <p class="label">Habitat</p>
         <p id="modalHabitatBox"></p>
       </div>
 
-      <div class="info-box green">
+      <div class="info-box info-food">
         <p class="label">Food</p>
         <p id="modalDiet"></p>
       </div>
 
-      <div class="info-box yellow">
+      <div class="info-box info-nesting">
         <p class="label">Nesting</p>
         <p id="modalNesting"></p>
       </div>
 
-      <div class="info-box orange">
+      <div class="info-box info-behavior">
         <p class="label">Behavior</p>
         <p id="modalBehaviorBox"></p>
       </div>
 
-      <div class="info-box lightgreen">
+      <div class="info-box info-conservation">
         <p class="label">Conservation</p>
         <p id="modalConservation"></p>
       </div>
 
     </div>
+
+    <details class="bird-references" id="birdReferences">
+      <summary>Sources &amp; References</summary>
+      <div class="bird-references-body">
+        <h3>Scientific references</h3>
+        <p id="birdReferenceStatus" role="status"></p>
+        <ul id="birdReferenceList"></ul>
+        <h3>Photography attribution</h3>
+        <div id="birdPhotoCredit"></div>
+      </div>
+    </details>
+
     </div><!-- .modal-scroll -->
 
   </div>
