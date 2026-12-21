@@ -4,13 +4,15 @@
 
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width,initial-scale=1.0">
-    <link rel="icon" type="image/png" href="images/icon.png">
+    <link rel="icon" type="image/png" href="images/icons/icon.png">
     <script src="java.js" defer></script>
     <title>Habitats and Seasons</title>
     <link rel="stylesheet" href="styles.css">
 
     <link href="https://fonts.googleapis.com/css2?family=Saira+Condensed:wght@400;700&family=Montserrat:wght@400&display=swap" rel="stylesheet">
 
+    <link rel="stylesheet" href="phase-one.css">
+    <script src="site-nav.js" defer></script>
 </head>
 
 <body class="habitats-page">
@@ -20,38 +22,10 @@
 <header>
 
 
-    <nav>
-        <img src="images/navlogo.png" alt="Site Logo" id="navLogo">
-
-        <ul>
-            <li><a href="index.html">Home</a></li>
-
-            <li class="has-submenu">
-                <a href="guide.html">Bird Guide</a>
-                <ul class="submenu">
-                    <li><a href="#">Songbirds</a></li>
-                    <li><a href="#">Raptors</a></li>
-                    <li><a href="#">Waterfowl</a></li>
-                </ul>
-            </li>
-
-            <li class="has-submenu">
-                <a href="habitats.html">Habitats and Seasons</a>
-                <ul class="submenu">
-                    <li><a href="forests.html">Forests</a></li>
-                    <li><a href="wetlands.html">Wetlands</a></li>
-                    <li><a href="prairies.html">Prairies</a></li>
-                </ul>
-            </li>
-
-            <li><a href="about.html">About</a></li>
-            <li><a href="security.html">Staying Safe</a></li>
-        </ul>
-
-    </nav>
+    <div id="nav-placeholder"><nav class="nav-fallback" aria-label="Primary"><a href="index.html">Home</a><a href="guide.html">Bird Guide</a><a href="habitats.html">Habitats &amp; Seasons</a><a href="about.html">About</a></nav></div>
 </header>
 
-<main class="content-card">
+<main id="phase-main" class="content-card">
 
     <h2>Understanding Where Birds Live and When They Migrate</h2>
 
