@@ -60,42 +60,42 @@ function identifyBird() {
     if (color === "red") {
         birdResult.textContent = "Possible Match: Northern Cardinal";
         birdImage.src = "images/birds/northerncardinal.jpg";
-        birdImage.style.display = "block";
+        birdImage.hidden = false;
 
     } else if (color === "blue") {
         birdResult.textContent = "Possible Match: Blue Jay";
         birdImage.src = "images/birds/bluejay.jpg";
-        birdImage.style.display = "block";
+        birdImage.hidden = false;
 
     } else if (color === "yellow") {
         birdResult.textContent = "Possible Match: American Goldfinch";
         birdImage.src = "images/birds/americangoldfinch.jpg";
-        birdImage.style.display = "block";
+        birdImage.hidden = false;
 
     } else if (color === "brown") {
         birdResult.textContent = "Possible Match: Carolina Wren";
         birdImage.src = "images/birds/carolinawren.jpg";
-        birdImage.style.display = "block";
+        birdImage.hidden = false;
 
     } else if (color === "black") {
         birdResult.textContent = "Possible Match: American Crow";
         birdImage.src = "images/birds/americancrow.jpg";
-        birdImage.style.display = "block";
+        birdImage.hidden = false;
 
     } else if (color === "orange") {
         birdResult.textContent = "Possible Match: Baltimore Oriole";
         birdImage.src = "images/birds/baltimoreoriole.jpg";
-        birdImage.style.display = "block";
+        birdImage.hidden = false;
 
     } else if (color === "blackwhite") {
         birdResult.textContent = "Possible Match: Downy Woodpecker";
         birdImage.src = "images/birds/downywoodpecker.jpg";
-        birdImage.style.display = "block";
+        birdImage.hidden = false;
 
     } else {
         birdResult.textContent = "Please select a color to identify a bird.";
         birdImage.src = "";
-        birdImage.style.display = "none";
+        birdImage.hidden = true;
     }
 }
 
@@ -319,6 +319,15 @@ if (document.getElementById("typeFilter")) fetch("birds.json")
     if (!typeFilter) return;
     const initialType = new URLSearchParams(window.location.search).get("type");
     populateFamilyFilter(birds);
+    const seasons = document.getElementById("seasonFilter");
+    if (seasons) {
+      const labels = { Resident: "Year-round resident", Summer: "Summer", Winter: "Winter", Migratory: "Migratory", Irruptive: "Irregular visitor" };
+      const available = new Set(birds.map(bird => bird.season));
+      Object.entries(labels).forEach(([value, label]) => {
+        if (available.has(value)) seasons.add(new Option(label, value));
+      });
+      seasons.addEventListener("change", filterBirds);
+    }
     if (initialType && Array.from(typeFilter.options).some(option => option.value === initialType)) {
         typeFilter.value = initialType;
         filterBirds();
@@ -354,10 +363,15 @@ function displayBirds(birdList) {
     let container = document.getElementById("birdContainer");
     if (!container) return;
 
-    container.innerHTML = "";
+    container.replaceChildren();
+    const counter = document.getElementById("birdCount");
+    if (counter) {
+        counter.textContent = birdList.length === 0 ? "No birds match. Try another search or filter." :
+            birdList.length === 1 ? "1 profile" : `${birdList.length} profiles`;
+    }
 
     birdList.forEach(bird => {
-        let card = document.createElement("div");
+        const card = document.createElement("article");
         card.classList.add("bird-card");
 
         const img = document.createElement("img");
@@ -369,7 +383,20 @@ function displayBirds(birdList) {
         h.textContent = bird.name;
         const p = document.createElement("p");
         p.textContent = bird.shortDescription?.trim() || bird.description || "";
-        card.append(img, h, p);
+        const scientific = document.createElement("p");
+        scientific.className = "guide-card-scientific";
+        scientific.textContent = bird.scientific || "";
+        p.className = "guide-card-teaser";
+        const view = document.createElement("button");
+        view.type = "button";
+        view.className = "guide-view-species";
+        view.setAttribute("aria-label", `View species: ${bird.name}`);
+        view.textContent = "View species ";
+        const arrow = document.createElement("span");
+        arrow.setAttribute("aria-hidden", "true");
+        arrow.textContent = "→";
+        view.append(arrow);
+        card.append(img, h, scientific, p, view);
 
     // CLICK EVENT → OPEN MODAL
     card.addEventListener("click", () => {
@@ -395,8 +422,13 @@ function displayBirds(birdList) {
         document.getElementById("modalConservation").textContent = bird.conservation;
 
         /* show modal */
-        document.getElementById("birdModal").classList.add("show");
+        modalReturnFocus = view;
+        modal.classList.add("show");
         document.body.style.overflow = "hidden";
+        const modalBody = modal.querySelector(".modal-scroll");
+        if (modalBody) modalBody.scrollTop = 0;
+        if (pageShell) pageShell.inert = true;
+        closeBtn.focus({ preventScroll: true });
     });
 
         // ✅ THIS WAS MISSING
@@ -409,20 +441,33 @@ function displayBirds(birdList) {
 // MODAL CLOSE
 // ==========================
 
-let modal = document.getElementById("birdModal");
-let closeBtn = document.getElementById("closeModal");
+const modal = document.getElementById("birdModal");
+const closeBtn = document.getElementById("closeModal");
+const pageShell = modal ? document.querySelector(".content") : null;
+let modalReturnFocus;
 
-if (closeBtn && modal) closeBtn.onclick = () => {
-    modal.classList.remove("show");
-    document.body.style.overflow = "auto";
-};
-
-window.onclick = (e) => {
-    if (modal && e.target === modal) {
+if (closeBtn && modal) {
+    const closeProfile = () => {
         modal.classList.remove("show");
-        document.body.style.overflow = "auto";
-    }
-};
+        document.body.style.removeProperty("overflow");
+        if (pageShell) pageShell.inert = false;
+        if (modalReturnFocus?.isConnected) modalReturnFocus.focus({ preventScroll: true });
+    };
+    closeBtn.addEventListener("click", closeProfile);
+    modal.addEventListener("click", event => {
+        if (event.target === modal) closeProfile();
+    });
+    modal.addEventListener("keydown", event => {
+        if (event.key === "Escape") {
+            event.preventDefault();
+            closeProfile();
+        } else if (event.key === "Tab") {
+            // The close button is the only interactive control in this existing profile.
+            event.preventDefault();
+            closeBtn.focus();
+        }
+    });
+}
 
 // ==========================
 // AUTO TAXONOMY MAPPING
@@ -476,17 +521,18 @@ function populateFamilyFilter(birds) {
 }
 
 function filterBirds() {
-  const search = document.getElementById("searchInput").value.toLowerCase();
+  const search = document.getElementById("searchInput").value.trim().toLowerCase();
   const type = document.getElementById("typeFilter").value;
   const family = document.getElementById("familyFilter").value;
+  const season = document.getElementById("seasonFilter")?.value || "";
 
   const filtered = birds.filter(bird => {
 
-    const matchesSearch = bird.name.toLowerCase().includes(search);
+    const matchesSearch = [bird.name, bird.scientific].some(name => name?.toLowerCase().includes(search));
     const matchesType = !type || bird.type === type;
     const matchesFamily = !family || bird.family === family;
 
-    return matchesSearch && matchesType && matchesFamily;
+    return matchesSearch && matchesType && matchesFamily && (!season || bird.season === season);
   });
 
   displayBirds(filtered);
