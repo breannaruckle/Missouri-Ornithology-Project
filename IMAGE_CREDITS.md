@@ -116,3 +116,21 @@ Verified December 22, 2026. These four independent assets are separate from the 
 - **Original dimensions / SHA-256:** 1116 × 713; `0837815dcec2ebd40ff81c72ccd67652c7ae9943d4a19d27305e3e575620e5ef`.
 - **Modifications:** EXIF orientation respected; resized to 1116 × 713; WebP quality 82 (69,778 bytes); browser crop and dark gradient overlay only. No retouching or generated content.
 - **Usage:** `habitats.html`, Explore the Habitats panel. Visible source/creator and rights links below the panel.
+
+
+## Phase 3A.4 — The Seasonal Cycle
+
+### Decorative landscape — `images/habitats-seasons/missouri-ground-fog.webp`
+
+- **Original:** [Ground Fog Sunrise On The Farm (228321961)](https://commons.wikimedia.org/wiki/File:Ground_Fog_Sunrise_On_The_Farm_(228321961).jpeg), Brian Hunter, photographed September 13, 2017. [Exact archived original image](https://upload.wikimedia.org/wikipedia/commons/d/dc/Ground_Fog_Sunrise_On_The_Farm_%28228321961%29.jpeg). Originally published [on 500px](https://500px.com/photo/228321961/ground-fog-sunrise-on-the-farm-by-brian-hunter); imported by Archive Team. The archived image linked from the Commons record was inspected and visibly matches the downloaded original. Original location and GPS (38.184948, -93.298874) support Benton County, Missouri. Landscape includes farm pasture, trees and ground fog; no claim of pristine habitat.
+- **Rights:** [CC0 1.0 Universal](https://creativecommons.org/publicdomain/zero/1.0/) as documented by the Commons source and archived 500px import. Allows copying, modifying, public website publication and public repository distribution without permission. Voluntary visible credit included.
+- **Evidence:** Source specifies Brian Hunter, actual landscape, CC0, original dimensions and matching SHA-1 `38cc2a89f4b4a41dcd136226cb1a7ca736f1508d`. Verified December 22, 2026.
+- **Original dimensions / SHA-256:** 2048 × 884; `cddb9318087a2eac074e8083f460a443e26b8d965b3d171b94ec94f01a80cb69`.
+- **Modifications:** Resized to 1800 × 777; WebP quality 83 (70,802 bytes); CSS crop, gradient fade and subdued opacity. No generated imagery, editing of subject, or mockup extraction.
+- **Usage:** Decorative background of the Seasonal Cycle section in `habitats.html`. Empty alt and aria-hidden; linked source and license visible.
+
+### Seasonal vector icons — inline SVG in `habitats.html`
+
+- **Source:** [Tabler Icons v3.34.1](https://github.com/tabler/tabler-icons/tree/v3.34.1), Paweł Kuna. [MIT license](https://github.com/tabler/tabler-icons/blob/v3.34.1/LICENSE); copyright (c) 2020–2024 Paweł Kuna. Full original notice retained in `images/habitats-seasons/TABLER-LICENSE.txt`. MIT permits public publication, modification and redistribution while retaining the notice.
+- **Exact originals:** [flower](https://github.com/tabler/tabler-icons/blob/v3.34.1/icons/outline/flower.svg), [sun](https://github.com/tabler/tabler-icons/blob/v3.34.1/icons/outline/sun.svg), [leaf](https://github.com/tabler/tabler-icons/blob/v3.34.1/icons/outline/leaf.svg), [snowflake](https://github.com/tabler/tabler-icons/blob/v3.34.1/icons/outline/snowflake.svg).
+- **Modifications:** Original path geometry retained; all four share stroke-width 1.65, olive currentColor via CSS, matching circular border and decorative aria-hidden/focusable=false treatment. No dependencies; original license notice included. Verified December 22, 2026.
