@@ -27,3 +27,11 @@ The three adapted WebP photographs below are distributed under the same [CC BY-S
 | `images/home-ecology/cedar-waxwing-berry.webp` | Rhododendrites | [Cedar waxwing with berry (43638)](https://commons.wikimedia.org/wiki/File:Cedar_waxwing_with_berry_(43638).jpg) | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) | Cedar waxwing with berry (43638), Rhododendrites, CC BY-SA 4.0; source linked and changes noted. | Cropped, resized to 736 × 414, converted to WebP. | 2026-12-21 | Homepage → Ecology & Conservation → Ecological Services |
 
 **Stewardship photo slot:** Held for Bre’s own native-garden photograph; no photo or substitute credit included.
+
+
+## Phase 3A.1: Habitats & Seasons hero
+
+| File | Creator | Original source | Rights verification and license | Attribution | Modifications | Verified | Usage |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `images/habitats-hero/castlewood-meramec-panorama.webp` | Kbh3rd | [Castlewood SP Panorama 20090802 — Meramec River valley, Castlewood State Park, Missouri](https://commons.wikimedia.org/wiki/File:Castlewood_SP_Panorama_20090802.jpg) | [Original author's own-work license declaration](https://commons.wikimedia.org/wiki/File:Castlewood_SP_Panorama_20090802.jpg); [CC BY 3.0 Unported](https://creativecommons.org/licenses/by/3.0/) | Castlewood SP Panorama 20090802, Kbh3rd, CC BY 3.0; photo source and license linked on page and here. No endorsement implied or additional restrictions imposed. | Original 9378 × 2296 panoramic composite resized to 3200 × 783, converted to WebP; responsive presentation may crop to fit and applies a separate CSS gradient. No color edits. | 2026-12-22 | Habitats & Seasons hero |
+| `images/habitats-hero/missouri-outline.svg` | U.S. Census Bureau (boundary data); project SVG derivative | [2025 Cartographic Boundary Files](https://www.census.gov/geographies/mapping-files/time-series/geo/cartographic-boundary.2025.html); [States 1:5,000,000 shapefile](https://www2.census.gov/geo/tiger/GENZ2025/shp/cb_2025_us_state_5m.zip) | U.S. federal government boundary data, public domain | U.S. Census Bureau data source acknowledged. | Missouri FIPS 29 extracted, projected north-up and converted to SVG paths; decorative simplified outline, not a legal boundary or navigation map. | 2026-12-22 | Decorative Habitats & Seasons hero overlay |
