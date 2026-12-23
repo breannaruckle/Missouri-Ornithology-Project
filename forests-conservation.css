@@ -1,0 +1,159 @@
+/* Section 07 — forest conservation, spatial ecology and stewardship. */
+.forests-page .forest-conservation {
+    --forest-botanical:#c4ceaa;
+    --forest-olive:#405536;
+    --forest-rule:#b5baaa;
+    --forest-core:#294c35;
+    --forest-edge:#86a263;
+    --forest-nonforest:#dfc99d;
+    font-family:var(--ph-sans);
+}
+.forests-page .forest-conservation :where(h2,h3,h4,p,figure,ul) { margin:0; }
+.forests-page .forest-conservation :is(section,div,article,figure) { min-width:0; }
+.forests-page .forest-conservation-dark {
+    color:var(--ph-ivory); background:var(--ph-ink); color-scheme:dark;
+    padding:clamp(3.5rem,6.7vw,7rem) var(--ph-gutter);
+}
+.forests-page .forest-conservation-light {
+    color:var(--ph-ink); background:var(--ph-ivory); color-scheme:light;
+    padding:clamp(3.5rem,6.7vw,7rem) var(--ph-gutter);
+}
+.forests-page .forest-conservation-inner { max-width:83rem; margin-inline:auto; }
+.forests-page .forest-conservation-kicker {
+    display:flex; align-items:center; gap:1.5rem; margin:0 0 .85rem;
+    font:650 clamp(.7rem,1vw,.95rem)/1.45 var(--ph-sans);
+    letter-spacing:.16em; color:var(--forest-olive);
+}
+.forests-page .forest-conservation-kicker::after { content:""; height:1px; flex:1; background:var(--forest-rule); }
+.forests-page .forest-conservation-dark .forest-conservation-kicker { color:var(--forest-botanical); }
+.forests-page .forest-conservation-dark .forest-conservation-kicker::after { background:var(--ph-border); }
+.forests-page .forest-conservation h2 {
+    font:400 clamp(2.6rem,5vw,4.8rem)/1.05 var(--ph-serif);
+    letter-spacing:-.035em; margin:0 0 1rem; color:inherit;
+}
+.forests-page .forest-conservation h3 {
+    font:400 clamp(1.9rem,3.2vw,3.15rem)/1.16 var(--ph-serif);
+    letter-spacing:-.025em; margin:0 0 .75rem; color:inherit;
+}
+.forests-page .forest-conservation h4 {
+    font:400 clamp(1.3rem,2.15vw,2rem)/1.17 var(--ph-serif);
+    letter-spacing:-.015em; margin:0 0 .55rem; color:inherit;
+}
+.forests-page .forest-conservation-subtitle,
+.forests-page .forest-conservation-lede {
+    font:italic 400 clamp(1.13rem,2vw,1.65rem)/1.46 var(--ph-serif);
+    max-width:62rem; margin:0 0 clamp(1.8rem,4vw,3.5rem);
+}
+.forests-page .forest-conservation-dark .forest-conservation-subtitle,
+.forests-page .forest-conservation-dark .forest-conservation-lede { color:var(--ph-muted); }
+.forests-page .forest-conservation-light .forest-conservation-subtitle,
+.forests-page .forest-conservation-light .forest-conservation-lede { color:var(--ph-dark-muted); }
+.forests-page .forest-conservation figure img {
+    display:block; width:100%; height:auto; aspect-ratio:16/9; object-fit:cover;
+    border-radius:0; box-shadow:none;
+}
+.forests-page .forest-conservation .forest-conservation-panorama img { aspect-ratio:2.85/1; }
+.forests-page .forest-conservation-credit {
+    font:400 .76rem/1.5 var(--ph-sans); margin-top:.48rem; overflow-wrap:anywhere;
+}
+.forests-page .forest-conservation-dark .forest-conservation-credit { color:var(--ph-muted); }
+.forests-page .forest-conservation-light .forest-conservation-credit { color:var(--ph-dark-muted); }
+body.forests-page main .forest-conservation-dark a { color:var(--forest-botanical); text-decoration:underline; text-underline-offset:.18em; }
+body.forests-page main .forest-conservation-light a { color:var(--forest-olive); text-decoration:underline; text-underline-offset:.18em; }
+.forests-page .forest-conservation :is(a,summary):focus-visible { outline:3px solid var(--forest-olive); outline-offset:4px; }
+.forests-page .forest-conservation-dark :is(a,summary):focus-visible { outline-color:var(--forest-botanical); }
+.forests-page .forest-conservation-beyond { margin-top:clamp(2.2rem,4vw,4rem); }
+.forests-page .forest-conservation-features { margin-top:clamp(2rem,3.4vw,3rem); }
+.forests-page .forest-conservation-feature {
+    display:grid; grid-template-columns:minmax(0,1fr) minmax(0,1.02fr); gap:clamp(1.7rem,4.2vw,4.2rem);
+    align-items:center; border-top:1px solid var(--ph-border);
+    padding-block:clamp(1.85rem,3.5vw,3.8rem);
+}
+.forests-page .forest-conservation-feature:last-child { padding-bottom:0; }
+.forests-page .forest-conservation-feature:nth-child(even) figure { grid-column:2; grid-row:1; }
+.forests-page .forest-conservation-feature:nth-child(even) .forest-conservation-copy { grid-column:1; grid-row:1; }
+.forests-page .forest-conservation-copy p, .forests-page .forest-stewardship-feature p {
+    font:400 clamp(.96rem,1.25vw,1.09rem)/1.72 var(--ph-sans); max-width:45rem;
+}
+.forests-page .forest-conservation-dark .forest-conservation-copy p { color:var(--ph-muted); }
+.forests-page .forest-conservation-light .forest-stewardship-feature p { color:var(--ph-dark-muted); }
+.forests-page .forest-conservation-copy p+p { margin-top:.85rem; }
+.forests-page .forest-connectivity-layout {
+    display:grid; grid-template-columns:minmax(0,2.15fr) minmax(0,1fr);
+    align-items:center; gap:clamp(1.7rem,3.4vw,3.5rem);
+}
+.forests-page .forest-connectivity-pair {
+    display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:clamp(.65rem,2vw,1.5rem);
+}
+.forests-page .forest-connectivity-pair svg {
+    display:block; width:100%; height:auto; border:1px solid #b7ab91;
+}
+.forests-page .forest-connectivity-pair figcaption { text-align:center; margin-top:.9rem; }
+.forests-page .forest-connectivity-pair figcaption strong {
+    display:block; font:400 clamp(1.25rem,2vw,1.8rem)/1.2 var(--ph-serif); margin-bottom:.35rem;
+}
+.forests-page .forest-connectivity-pair figcaption span { display:block; font:.87rem/1.45 var(--ph-sans); color:var(--ph-dark-muted); }
+.forests-page .forest-connectivity-reasons { border-left:1px solid var(--forest-rule); padding-left:clamp(1rem,2.4vw,2.5rem); }
+.forests-page .forest-connectivity-reasons h3 { color:var(--forest-olive); font-size:clamp(1.6rem,2.45vw,2.25rem); }
+.forests-page .forest-connectivity-reasons ul { padding-left:1.15rem; font:.96rem/1.63 var(--ph-sans); color:var(--ph-dark-muted); }
+.forests-page .forest-connectivity-reasons li+li { margin-top:.65rem; }
+.forests-page .forest-connectivity-reasons li::marker { color:var(--forest-olive); }
+.forests-page .forest-connectivity-legend {
+    display:flex; flex-wrap:wrap; gap:.75rem 2rem; align-items:center;
+    padding:1rem 0; border-block:1px solid var(--forest-rule); margin-top:1.6rem;
+    font:.88rem/1.4 var(--ph-sans);
+}
+.forests-page .forest-connectivity-legend span { display:inline-flex; align-items:center; gap:.55rem; }
+.forests-page .forest-connectivity-legend i { width:2rem; height:1.3rem; border:1px solid #5e6954; flex:none; }
+.forests-page .forest-connectivity-legend .core { background:var(--forest-core); }
+.forests-page .forest-connectivity-legend .edge { background:repeating-linear-gradient(135deg,#546b42 0 1px,transparent 1px 6px),var(--forest-edge); }
+.forests-page .forest-connectivity-legend .nonforest { background:radial-gradient(#8c7957 1px, transparent 1.3px) 0 0/7px 7px,var(--forest-nonforest); }
+.forests-page .forest-connectivity-note {
+    font:italic .93rem/1.52 var(--ph-serif); color:var(--ph-dark-muted); margin-top:.9rem; max-width:70rem;
+}
+.forests-page .forest-stewardship { margin-top:clamp(3.6rem,7vw,7rem); border-top:1px solid var(--forest-rule); padding-top:clamp(2.6rem,5vw,4.5rem); }
+.forests-page .forest-stewardship-heading { display:grid; grid-template-columns:minmax(0,1.25fr) minmax(0,1fr); gap:1.5rem; align-items:end; margin-bottom:clamp(1.8rem,3.6vw,3.1rem); }
+.forests-page .forest-stewardship-heading h2,.forests-page .forest-stewardship-heading .forest-conservation-lede { margin-bottom:0; }
+.forests-page .forest-stewardship-grid { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:clamp(2.5rem,5vw,5rem) clamp(1.6rem,3.8vw,3.8rem); }
+.forests-page .forest-stewardship-feature figure { margin-bottom:1.1rem; }
+.forests-page .forest-stewardship-feature:nth-child(n+3) { border-top:1px solid var(--forest-rule); padding-top:clamp(1.6rem,3vw,2.6rem); }
+.forests-page .forest-next { margin-top:clamp(3rem,6vw,6rem); padding-top:clamp(2rem,3.5vw,3rem); border-top:1px solid var(--forest-rule); }
+.forests-page .forest-next h3 { color:var(--forest-olive); }
+.forests-page .forest-next-list { border-top:1px solid var(--forest-rule); margin-top:1.25rem; }
+.forests-page .forest-next-row {
+    display:grid; grid-template-columns:minmax(0,1fr) auto; gap:.8rem 1.4rem; align-items:center;
+    padding:1.15rem .1rem; border-bottom:1px solid var(--forest-rule); color:var(--ph-ink);
+}
+body.forests-page main .forest-conservation-light a.forest-next-row { text-decoration:none; }
+.forests-page .forest-next-row h4 { color:var(--ph-ink); margin:0 0 .25rem; font-size:clamp(1.45rem,2vw,1.85rem); }
+.forests-page .forest-next-row p { font:.93rem/1.5 var(--ph-sans); color:var(--ph-dark-muted); }
+.forests-page .forest-next-arrow { color:var(--forest-olive); font:400 1.8rem/1 var(--ph-serif); }
+.forests-page .forest-next-row a:hover,.forests-page .forest-next-row:is(a):hover h4 { text-decoration:underline; text-underline-offset:.15em; }
+.forests-page .forest-next-status { font:600 .72rem/1.4 var(--ph-sans); color:var(--ph-dark-muted); text-align:right; letter-spacing:.04em; }
+.forests-page .forest-resources { margin-top:clamp(2rem,4vw,3.5rem); display:grid; grid-template-columns:auto 1fr; align-items:baseline; gap:.7rem 1.7rem; }
+.forests-page .forest-resources h3 { font:400 1.4rem/1.2 var(--ph-serif); color:var(--forest-olive); margin:0; }
+.forests-page .forest-resources ul { display:flex; flex-wrap:wrap; list-style:none; padding:0; gap:.65rem 1.35rem; font:.88rem/1.5 var(--ph-sans); }
+.forests-page .forest-conservation-sources { margin-top:1.8rem; padding-top:1rem; border-top:1px solid var(--forest-rule); font:.86rem/1.6 var(--ph-sans); color:var(--ph-dark-muted); }
+.forests-page .forest-conservation-sources summary { font-weight:650; cursor:pointer; color:var(--forest-olive); }
+.forests-page .forest-conservation-sources ul { padding-left:1.25rem; margin-top:.8rem; }
+.forests-page .forest-conservation-sources li+li { margin-top:.5rem; }
+@media(max-width:1050px) {
+    .forests-page .forest-connectivity-layout { grid-template-columns:1fr; gap:1.7rem; }
+    .forests-page .forest-connectivity-reasons { border-left:0; border-top:1px solid var(--forest-rule); padding:1.3rem 0 0; }
+}
+@media(max-width:680px) {
+    .forests-page .forest-conservation-feature,.forests-page .forest-stewardship-grid,.forests-page .forest-stewardship-heading { grid-template-columns:1fr; }
+    .forests-page .forest-conservation-feature:nth-child(even) figure,.forests-page .forest-conservation-feature:nth-child(even) .forest-conservation-copy { grid-column:auto; grid-row:auto; }
+    .forests-page .forest-conservation .forest-conservation-panorama img { aspect-ratio:16/9; }
+    .forests-page .forest-stewardship-feature:nth-child(n+2) { border-top:1px solid var(--forest-rule); padding-top:1.6rem; }
+    .forests-page .forest-resources { grid-template-columns:1fr; }
+    .forests-page .forest-next-row { gap:.7rem; }
+    .forests-page .forest-next-status { max-width:6rem; }
+}
+@media(max-width:410px) {
+    .forests-page .forest-connectivity-pair { gap:.55rem; }
+    .forests-page .forest-connectivity-pair figcaption span { font-size:.78rem; }
+    .forests-page .forest-connectivity-pair figcaption strong { font-size:1.18rem; }
+}
+/* Preserve the stewardship originals' horizontal 3:2 compositions. */
+.forests-page .forest-stewardship-feature figure img { aspect-ratio:3/2; }

@@ -83,11 +83,6 @@ body.forests-page main .forests-hero-credit a {
     color: inherit;
     text-decoration: underline;
 }
-.forests-page .forests-existing-content {
-    display: flow-root;
-    background: var(--ph-stone);
-    /* The original educational card and its content remain unchanged. */
-}
 @media (max-width: 1050px) {
     .forests-page .forests-hero-subtitle { max-width: 36rem; }
     .forests-page .forests-hero::before {
