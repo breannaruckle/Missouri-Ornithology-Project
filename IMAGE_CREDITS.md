@@ -67,3 +67,52 @@ The three adapted WebP photographs below are distributed under the same [CC BY-S
 | License | [CC BY-SA 4.0 International](https://creativecommons.org/licenses/by-sa/4.0/), matches source page and embedded SVG metadata. Public display, redistribution and adaptation permitted with attribution and share-alike compliance. |
 | Modifications | Original SVG byte-identical. Layered with two differently scaled and angled instances of Tracey Saxby's Indian grass SVG; CSS rotation, clipping, olive tint and opacity create the decorative composition. The adapted artwork presentation is offered under CC BY-SA 4.0, not unrelated website code. Both artists and organization credited with links alongside the illustration. |
 | Verification | 2026-12-22 (Central): exact source SVG and license verified. [Missouri Department of Conservation: Sideoats Grama](https://mdc.mo.gov/discover-nature/field-guide/sideoats-grama) verifies native status. |
+
+
+## Phase 3A.3 — Explore the Habitats photographs
+
+Verified December 22, 2026. These four independent assets are separate from the suspected Envato photographs; no existing assets were modified or reused. The two bird photographs depict the relevant native species in representative habitats outside Missouri; their actual locations are credited. CC BY-SA derivatives retain their stated licenses; this does not change unrelated application code licenses.
+
+### Forests & Woodlands — `images/habitat-panels/forests.webp`
+
+- **Subject / location:** Sunlit deciduous woodland and leafy understory along a rocky trail at Buford Mountain, Missouri.
+- **Creator:** Fredlyfish4
+- **Original asset:** [Buford Mountain trail.JPG](https://commons.wikimedia.org/wiki/File:Buford_Mountain_trail.JPG); [original image](https://upload.wikimedia.org/wikipedia/commons/f/f0/Buford_Mountain_trail.JPG).
+- **Rights:** [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). Website display and US public-repository redistribution and adaptation are permitted; CC BY-SA files must retain attribution, license, indication of modifications and same-license adaptations.
+- **Evidence:** Creator’s own work; source record grants CC BY-SA 3.0 and explicitly permits CC BY-SA 4.0. MDC management plan confirms local forest and woodland habitat: https://mdc.mo.gov/sites/default/files/2020-12/2015%20Buford%20Mountain%20Conservation%20Area%20Plan.pdf
+- **Original dimensions / SHA-256:** 4608 × 3456; `2dbf2c2fe21e97f26f7f9d0709dab8cd8d780eb96d14a08152d53291980b73e4`.
+- **Modifications:** EXIF orientation respected; resized to 1440 × 1080; WebP quality 82 (575,592 bytes); browser crop and dark gradient overlay only. No retouching or generated content.
+- **Usage:** `habitats.html`, Explore the Habitats panel. Visible source/creator and rights links below the panel.
+
+### Wetlands & Waterways — `images/habitat-panels/wetlands.webp`
+
+- **Subject / location:** Great Blue Heron among green emergent wetland plants beside freshwater in Minnesota.
+- **Creator:** Courtney Celley / USFWS
+- **Original asset:** [Great blue heron along a wetland (53074721912).jpg](https://commons.wikimedia.org/wiki/File:Great_blue_heron_along_a_wetland_(53074721912).jpg); [original image](https://upload.wikimedia.org/wikipedia/commons/9/96/Great_blue_heron_along_a_wetland_(53074721912).jpg); [original upload](https://www.flickr.com/photos/usfwsmidwest/53074721912/).
+- **Rights:** [U.S. public domain](https://www.fws.gov/disclaimer). Website display and US public-repository redistribution and adaptation are permitted; CC BY-SA files must retain attribution, license, indication of modifications and same-license adaptations.
+- **Evidence:** USFWS Midwest Region’s original Flickr upload credits Courtney Celley; Commons verifies federal official-work public domain and license review dated 13 August 2023. Great Blue Heron (Ardea herodias) occurs in Missouri and uses wetlands: https://mdc.mo.gov/discover-nature/field-guide/great-blue-heron. Plant species not asserted.
+- **Original dimensions / SHA-256:** 7200 × 4801; `b332d11e9a6053cd4f3736c04b66164b527a6a6a862514050b484a1987f25199`.
+- **Modifications:** EXIF orientation respected; resized to 1440 × 960; WebP quality 82 (147,170 bytes); browser crop and dark gradient overlay only. No retouching or generated content.
+- **Usage:** `habitats.html`, Explore the Habitats panel. Visible source/creator and rights links below the panel.
+
+### Prairies & Grasslands — `images/habitat-panels/prairies.webp`
+
+- **Subject / location:** Open green prairie dotted with red wildflowers at Prairie State Park, Missouri.
+- **Creator:** Missouri State Parks
+- **Original asset:** [Prairie State Park - 53100688959.jpg](https://commons.wikimedia.org/wiki/File:Prairie_State_Park_-_53100688959.jpg); [original image](https://upload.wikimedia.org/wikipedia/commons/6/63/Prairie_State_Park_-_53100688959.jpg); [original upload](https://www.flickr.com/photos/47969339@N02/53100688959/).
+- **Rights:** [Public domain (U.S.)](https://creativecommons.org/publicdomain/mark/1.0/). Website display and US public-repository redistribution and adaptation are permitted; CC BY-SA files must retain attribution, license, indication of modifications and same-license adaptations.
+- **Evidence:** Official Missouri State Parks account mostateparks released this own work as a Public Domain Work; Commons Flickr review confirmed Public Domain Mark on June 2, 2024. Public Domain Mark is not a license; the copyright holder’s explicit release supports U.S. publication, modification and repository redistribution. Status outside jurisdictions recognizing that release can differ. Prairie State Park site verifies native tallgrass and wildflowers: https://mostateparks.com/page/prairie-state-park/general-information-prairie. No specific flowers identified.
+- **Original dimensions / SHA-256:** 4032 × 3024; `4ac38baa1a32a3e117eb06693b708ccd1047e6c81973f11497b9633f891b8ce1`.
+- **Modifications:** EXIF orientation respected; resized to 1440 × 1080; WebP quality 82 (506,514 bytes); browser crop and dark gradient overlay only. No retouching or generated content.
+- **Usage:** `habitats.html`, Explore the Habitats panel. Visible source/creator and rights links below the panel.
+
+### Urban & Suburban Habitats — `images/habitat-panels/urban.webp`
+
+- **Subject / location:** Eastern Bluebird perched on a wooden post beside a human-made nesting box in North Carolina.
+- **Creator:** William H. Majoros
+- **Original asset:** [Eastern bluebird at nest box.jpg](https://commons.wikimedia.org/wiki/File:Eastern_bluebird_at_nest_box.jpg); [original image](https://upload.wikimedia.org/wikipedia/commons/4/47/Eastern_bluebird_at_nest_box.jpg).
+- **Rights:** [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/). Website display and US public-repository redistribution and adaptation are permitted; CC BY-SA files must retain attribution, license, indication of modifications and same-license adaptations.
+- **Evidence:** Creator’s own photograph granted CC BY-SA 3.0; EXIF copyright holder matches. Eastern Bluebird (Sialia sialis) is a native Missouri species using nest boxes: https://mdc.mo.gov/discover-nature/field-guide/eastern-bluebird. The nest box illustrates human-shaped habitat; residential location is not verified and is not claimed.
+- **Original dimensions / SHA-256:** 1116 × 713; `0837815dcec2ebd40ff81c72ccd67652c7ae9943d4a19d27305e3e575620e5ef`.
+- **Modifications:** EXIF orientation respected; resized to 1116 × 713; WebP quality 82 (69,778 bytes); browser crop and dark gradient overlay only. No retouching or generated content.
+- **Usage:** `habitats.html`, Explore the Habitats panel. Visible source/creator and rights links below the panel.
