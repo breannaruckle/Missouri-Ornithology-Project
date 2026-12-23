@@ -1,0 +1,283 @@
+/* Phase 3A.5 — Migration, scoped to Habitats & Seasons. */
+.habitats-page .habitats-migration {
+    --migration-olive: #a6ad74;
+    --migration-button: #586435;
+    color: var(--ph-ivory);
+    background: var(--ph-ink);
+    overflow: hidden;
+    padding-bottom: clamp(2.4rem,3.7vw,4rem);
+}
+.habitats-page .habitats-migration-stage {
+    position: relative;
+    isolation: isolate;
+    min-height: clamp(31rem,37vw,43rem);
+    padding: clamp(2.7rem,4vw,4.5rem) var(--ph-gutter) 1.1rem;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+.habitats-page .habitats-migration-photo {
+    position: absolute;
+    inset: 0 0 0 auto;
+    width: 82%;
+    height: 100%;
+    object-fit: cover;
+    object-position: 55% 35%;
+    z-index: -2;
+    display: block;
+}
+.habitats-page .habitats-migration-stage::before {
+    content: "";
+    position: absolute;
+    z-index: -1;
+    inset: 0;
+    background: linear-gradient(90deg,var(--ph-ink) 0%,rgba(17,19,17,.97) 23%,rgba(17,19,17,.84) 38%,rgba(17,19,17,.12) 59%,rgba(17,19,17,.35) 72%,rgba(17,19,17,.88) 100%),
+                linear-gradient(0deg,var(--ph-ink),rgba(17,19,17,.18) 36%,transparent 76%,rgba(17,19,17,.32));
+}
+.habitats-page .habitats-migration-content {
+    width: 100%;
+    max-width: 101rem;
+    margin-inline: auto;
+    display: grid;
+    grid-template-columns: minmax(0,1.13fr) minmax(2rem,.25fr) minmax(0,1fr);
+    align-items: center;
+    gap: clamp(.75rem,1.6vw,1.8rem);
+}
+.habitats-page .habitats-migration-copy {
+    grid-column: 1;
+    max-width: 47rem;
+    min-width: 0;
+}
+.habitats-page .habitats-migration-heading-row {
+    display: flex;
+    align-items: center;
+    gap: clamp(.7rem,1.5vw,1.4rem);
+    margin-bottom: .9rem;
+}
+.habitats-page .habitats-migration-heading-row::before,
+.habitats-page .habitats-migration-heading-row::after {
+    content: "";
+    height: 2px;
+    flex: 1 1 2rem;
+    min-width: .75rem;
+    max-width: 4rem;
+    background: var(--migration-olive);
+}
+.habitats-page .habitats-migration h2 {
+    color: var(--ph-ivory);
+    font: 600 clamp(2rem,3.1vw,3.45rem)/1.08 var(--ph-serif);
+    margin: 0;
+    letter-spacing: -.032em;
+    text-wrap: balance;
+}
+.habitats-page .habitats-migration-lead {
+    color: var(--ph-ivory);
+    font: italic 400 clamp(1.15rem,1.65vw,1.65rem)/1.43 var(--ph-serif);
+    margin: 0 0 clamp(1.2rem,1.8vw,1.85rem);
+}
+.habitats-page .habitats-migration-body {
+    max-width: 45rem;
+    font: 400 clamp(1.05rem,1.46vw,1.3rem)/1.65 var(--ph-serif);
+    color: var(--ph-ivory);
+    margin: 0 0 clamp(1.5rem,2.1vw,2.3rem);
+    text-wrap: pretty;
+}
+.habitats-page .habitats-migration .habitats-migration-button {
+    padding: .8rem 1.45rem;
+    border: 1px solid var(--migration-olive);
+    border-radius: 999px;
+    color: var(--ph-ivory);
+    background: var(--migration-button);
+    font: 600 clamp(1rem,1.38vw,1.25rem)/1.3 var(--ph-serif);
+    opacity: 1;
+    box-shadow: none;
+    cursor: default;
+}
+.habitats-page .habitats-migration-status {
+    color: var(--ph-muted);
+    font: 400 .77rem/1.45 var(--ph-sans);
+    margin-top: .45rem;
+}
+.habitats-page .habitats-migration-map {
+    grid-column: 3;
+    min-width: 0;
+    width: 100%;
+    display: grid;
+    grid-template-columns: minmax(0,1.15fr) minmax(0,.85fr);
+    align-items: center;
+    column-gap: .6rem;
+    margin: 0;
+}
+.habitats-page .habitats-migration-map > img {
+    width: 100%;
+    height: auto;
+    display: block;
+    max-height: clamp(25rem,32vw,34rem);
+    object-fit: contain;
+}
+.habitats-page .habitats-migration-map figcaption {
+    min-width: 0;
+    text-align: left;
+    padding: .75rem 0 .75rem .35rem;
+    text-shadow: 0 1px 5px rgba(0,0,0,.85);
+}
+.habitats-page .habitats-migration-map h3 {
+    color: var(--ph-ivory);
+    font: 600 clamp(1.05rem,1.35vw,1.35rem)/1.35 var(--ph-serif);
+    letter-spacing: .13em;
+    text-wrap: balance;
+    margin: 0 0 1.1rem;
+}
+.habitats-page .habitats-migration-map h3::after {
+    content: "";
+    display: block;
+    margin-top: .85rem;
+    width: 3.2rem;
+    height: 2px;
+    background: var(--migration-olive);
+}
+.habitats-page .habitats-migration-map figcaption > p:first-of-type {
+    color: var(--ph-ivory);
+    font: italic 400 clamp(1rem,1.2vw,1.2rem)/1.5 var(--ph-serif);
+    margin: 0 0 .9rem;
+}
+.habitats-page .habitats-migration-legend {
+    display: flex;
+    gap: .45rem;
+    align-items: center;
+    color: var(--ph-ivory);
+    font: 600 .76rem/1.45 var(--ph-sans);
+}
+.habitats-page .habitats-migration-legend span {
+    width: .8rem;
+    height: .8rem;
+    background: #839052;
+    border: 1px solid #c3cc9b;
+    flex: 0 0 auto;
+}
+.habitats-page .habitats-migration-map-note {
+    color: var(--ph-muted);
+    font: 400 .76rem/1.5 var(--ph-sans);
+    margin: .4rem 0 .65rem;
+}
+.habitats-page .habitats-migration-map-credit,
+.habitats-page .habitats-migration-photo-credit,
+.habitats-page .habitats-migration-references {
+    color: var(--ph-muted);
+    font: 400 .72rem/1.5 var(--ph-sans);
+}
+.habitats-page .habitats-migration-photo-credit {
+    width: fit-content;
+    max-width: 100%;
+    align-self: flex-end;
+    padding: .25rem .5rem;
+    margin: .6rem 0 0;
+    text-align: right;
+    background: rgba(17,19,17,.84);
+}
+.habitats-page .habitats-migration :is(.habitats-migration-map-credit,.habitats-migration-photo-credit,.habitats-migration-references) a {
+    color: inherit;
+    text-decoration: underline;
+    text-underline-offset: .15em;
+}
+.habitats-page .habitats-migration-highlights {
+    max-width: 101rem;
+    margin-inline: auto;
+    display: grid;
+    grid-template-columns: repeat(3,minmax(0,1fr));
+    padding: clamp(1.45rem,2.6vw,2.75rem) var(--ph-gutter) .6rem;
+}
+.habitats-page .habitats-migration-highlight {
+    display: grid;
+    grid-template-columns: auto minmax(0,1fr);
+    align-content: start;
+    gap: clamp(.8rem,1.45vw,1.5rem);
+    padding: .25rem clamp(.8rem,1.7vw,1.65rem);
+}
+.habitats-page .habitats-migration-highlight:first-child { padding-left: 0; }
+.habitats-page .habitats-migration-highlight:last-child { padding-right: 0; }
+.habitats-page .habitats-migration-highlight + .habitats-migration-highlight {
+    border-left: 1px solid var(--migration-olive);
+}
+.habitats-page .habitats-migration-icon {
+    display: grid;
+    place-items: center;
+    width: clamp(3.6rem,4.85vw,4.8rem);
+    aspect-ratio: 1;
+    border-radius: 50%;
+    border: 2px solid var(--migration-olive);
+    color: var(--migration-olive);
+}
+.habitats-page .habitats-migration-icon svg { width: 66%;height: 66%;display: block; }
+.habitats-page .habitats-migration-highlight h3 {
+    color: var(--ph-ivory);
+    font: 600 clamp(1.2rem,1.65vw,1.65rem)/1.18 var(--ph-serif);
+    margin: 0 0 .5rem;
+}
+.habitats-page .habitats-migration-highlight p {
+    color: var(--ph-ivory);
+    font: 400 clamp(.98rem,1.3vw,1.15rem)/1.48 var(--ph-serif);
+    margin: 0;
+}
+.habitats-page .habitats-migration-references {
+    margin: 1.45rem var(--ph-gutter) 0;
+    text-align: center;
+}
+@media (max-width: 1180px) and (min-width: 901px) {
+    .habitats-page .habitats-migration-content {
+        grid-template-columns: minmax(0,1.15fr) minmax(1rem,.1fr) minmax(0,1fr);
+    }
+    .habitats-page .habitats-migration-map { grid-template-columns: 1fr; justify-items: center; }
+    .habitats-page .habitats-migration-map > img { max-height: 21rem; }
+    .habitats-page .habitats-migration-map figcaption { text-align: center; max-width: 25rem; padding: 0; }
+    .habitats-page .habitats-migration-map h3::after { margin-inline: auto; }
+    .habitats-page .habitats-migration-legend { justify-content: center; }
+}
+@media (max-width: 900px) {
+    .habitats-page .habitats-migration-stage {
+        padding: 2.6rem var(--ph-gutter) .8rem;
+        min-height: 0;
+    }
+    .habitats-page .habitats-migration-content { display: contents; }
+    .habitats-page .habitats-migration-copy { order: 0; max-width: 42rem; margin: auto; }
+    .habitats-page .habitats-migration-heading-row::before,
+    .habitats-page .habitats-migration-heading-row::after { max-width: 3rem; flex-basis: 1rem; }
+    .habitats-page .habitats-migration-stage::before { display: none; }
+    .habitats-page .habitats-migration-photo {
+        order: 1;
+        position: static;
+        width: calc(100% + 2 * var(--ph-gutter));
+        height: auto;
+        aspect-ratio: 1.65;
+        margin: 1.4rem calc(-1 * var(--ph-gutter)) 0;
+        object-position: center 38%;
+        mask-image: linear-gradient(0deg, transparent 0%, #000 16%, #000 88%, transparent 100%);
+    }
+    .habitats-page .habitats-migration-photo-credit { order: 2; text-align: center; align-self: center; }
+    .habitats-page .habitats-migration-map {
+        order: 3;
+        grid-template-columns: minmax(0,1fr);
+        max-width: 30rem;
+        margin: 1.65rem auto .75rem;
+        justify-items: center;
+    }
+    .habitats-page .habitats-migration-map > img { max-height: 28rem; width: min(100%,22rem); }
+    .habitats-page .habitats-migration-map figcaption { text-align: center; padding: .7rem 0 0; }
+    .habitats-page .habitats-migration-map h3::after { margin-inline: auto; }
+    .habitats-page .habitats-migration-legend { justify-content: center; }
+    .habitats-page .habitats-migration-highlights {
+        grid-template-columns: 1fr;
+        gap: 1.25rem;
+        max-width: 38rem;
+    }
+    .habitats-page .habitats-migration-highlight {
+        padding: 0 0 1.25rem;
+    }
+    .habitats-page .habitats-migration-highlight + .habitats-migration-highlight { border-left: none; border-top: 1px solid var(--ph-border); padding-top: 1.25rem; }
+}
+@media (max-width: 440px) {
+    .habitats-page .habitats-migration-map > img { max-height: 25rem; }
+    .habitats-page .habitats-migration h2 { font-size: 2rem; }
+    .habitats-page .habitats-migration-heading-row::before,
+    .habitats-page .habitats-migration-heading-row::after { max-width: 1.4rem; }
+}
