@@ -1,8 +1,7 @@
 /* Phase 3A.6 — Native Gardening feature, scoped to this section only. */
 .habitats-page .habitats-gardening {
-    --garden-green: #14261b;
-    --garden-olive: #a8b17b;
-    --garden-button: #56643a;
+    /* Match the existing ivory sections and their muted olive accents. */
+    --garden-olive: #566331;
     position: relative;
     isolation: isolate;
     overflow: hidden;
@@ -10,8 +9,9 @@
     grid-template-columns: minmax(0,.78fr) minmax(0,1.22fr);
     align-items: center;
     min-height: clamp(34rem,43vw,47rem);
-    color: var(--ph-ivory);
-    background: var(--garden-green);
+    color: var(--ph-ink);
+    background: var(--ph-stone);
+    color-scheme: light;
 }
 .habitats-page .habitats-gardening-media {
     position: absolute;
@@ -33,7 +33,7 @@
     content: "";
     position: absolute;
     inset: 0;
-    background: linear-gradient(0deg,rgba(20,38,27,.48),transparent 21%);
+    background: linear-gradient(0deg,color-mix(in srgb, var(--ph-stone) 48%, transparent),transparent 21%);
     pointer-events: none;
 }
 .habitats-page .habitats-gardening-credit {
@@ -44,7 +44,7 @@
     max-width: min(31rem,calc(75% - var(--ph-gutter)));
     margin: 0;
     padding: .3rem .48rem;
-    background: rgba(14,26,18,.9);
+    background: color-mix(in srgb, var(--ph-ink) 90%, transparent);
     color: var(--ph-ivory);
     font: 400 .72rem/1.5 var(--ph-sans);
     text-align: left;
@@ -75,21 +75,21 @@
 }
 .habitats-page .habitats-gardening h2 {
     margin: 0;
-    color: var(--ph-ivory);
+    color: var(--ph-ink);
     font: 600 clamp(2.1rem,3.6vw,3.65rem)/1.1 var(--ph-serif);
     letter-spacing: -.028em;
     text-align: center;
     text-wrap: balance;
 }
 .habitats-page .habitats-gardening-lead {
-    color: var(--ph-ivory);
+    color: var(--ph-ink);
     font: italic 400 clamp(1.13rem,1.65vw,1.65rem)/1.42 var(--ph-serif);
     margin: 0 0 1.35rem;
     text-align: center;
     text-wrap: balance;
 }
 .habitats-page .habitats-gardening-body {
-    color: var(--ph-ivory);
+    color: var(--ph-ink);
     font: 400 clamp(1.04rem,1.42vw,1.31rem)/1.58 var(--ph-serif);
     margin: 0 0 clamp(1.75rem,3vw,2.85rem);
     text-wrap: pretty;
@@ -126,16 +126,16 @@
     border: 2px solid var(--garden-olive);
     color: var(--garden-olive);
     border-radius: 50%;
-    background: rgba(20,38,27,.7);
+    background: var(--ph-stone);
 }
 .habitats-page .habitats-gardening-icon svg { width: 65%; height: 65%; display: block; }
 .habitats-page .habitats-gardening-highlight h3 {
-    color: var(--ph-ivory);
+    color: var(--ph-ink);
     margin: 0 0 .45rem;
     font: 600 clamp(1.35rem,2.05vw,1.85rem)/1.1 var(--ph-serif);
 }
 .habitats-page .habitats-gardening-highlight p {
-    color: var(--ph-ivory);
+    color: var(--ph-ink);
     margin: 0;
     font: 400 clamp(.98rem,1.2vw,1.13rem)/1.48 var(--ph-serif);
     text-wrap: balance;
@@ -150,7 +150,7 @@
     padding: .8rem 1.5rem;
     border: 1px solid var(--garden-olive);
     border-radius: 999px;
-    background: var(--garden-button);
+    background: var(--garden-olive);
     color: var(--ph-ivory);
     font: 600 clamp(1rem,1.4vw,1.25rem)/1.3 var(--ph-serif);
     opacity: 1;
@@ -158,12 +158,12 @@
     cursor: default;
 }
 .habitats-page .habitats-gardening-next p {
-    color: var(--ph-muted);
+    color: var(--ph-dark-muted);
     font: 400 .75rem/1.5 var(--ph-sans);
     margin: 0;
 }
 .habitats-page .habitats-gardening-references {
-    color: var(--ph-muted);
+    color: var(--ph-dark-muted);
     font: 400 .72rem/1.5 var(--ph-sans);
     margin: 1.2rem 0 0;
     text-align: center;
@@ -172,6 +172,9 @@
     color: inherit;
     text-decoration: underline;
     text-underline-offset: .15em;
+}
+.habitats-page .habitats-gardening .habitats-gardening-references a:focus-visible {
+    outline-color: var(--ph-ink);
 }
 @media (max-width: 900px) {
     .habitats-page .habitats-gardening { grid-template-columns: 1fr; }
