@@ -35,3 +35,35 @@ The three adapted WebP photographs below are distributed under the same [CC BY-S
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | `images/habitats-hero/castlewood-meramec-panorama.webp` | Kbh3rd | [Castlewood SP Panorama 20090802 — Meramec River valley, Castlewood State Park, Missouri](https://commons.wikimedia.org/wiki/File:Castlewood_SP_Panorama_20090802.jpg) | [Original author's own-work license declaration](https://commons.wikimedia.org/wiki/File:Castlewood_SP_Panorama_20090802.jpg); [CC BY 3.0 Unported](https://creativecommons.org/licenses/by/3.0/) | Castlewood SP Panorama 20090802, Kbh3rd, CC BY 3.0; photo source and license linked on page and here. No endorsement implied or additional restrictions imposed. | Original 9378 × 2296 panoramic composite resized to 3200 × 783, converted to WebP; responsive presentation may crop to fit and applies a separate CSS gradient. No color edits. | 2026-12-22 | Habitats & Seasons hero |
 | `images/habitats-hero/missouri-outline.svg` | U.S. Census Bureau (boundary data); project SVG derivative | [2025 Cartographic Boundary Files](https://www.census.gov/geographies/mapping-files/time-series/geo/cartographic-boundary.2025.html); [States 1:5,000,000 shapefile](https://www2.census.gov/geo/tiger/GENZ2025/shp/cb_2025_us_state_5m.zip) | U.S. federal government boundary data, public domain | U.S. Census Bureau data source acknowledged. | Missouri FIPS 29 extracted, projected north-up and converted to SVG paths; decorative simplified outline, not a legal boundary or navigation map. | 2026-12-22 | Decorative Habitats & Seasons hero overlay |
+
+
+## Habitats & Seasons — introductory botanical artwork (Phase 3A.2)
+
+| Field | Record |
+| --- | --- |
+| File | `images/habitats-intro/indiangrass-ian.svg` |
+| Subject | Indian grass (*Sorghastrum nutans*), a Missouri native perennial bunchgrass |
+| Creator | Tracey Saxby, Integration and Application Network (ian.umces.edu/media-library) |
+| Original | “Sorghastrum nutans (Indian Grass)”, created March 1, 2010. |
+| Source | [IAN original illustration and licensing record](https://ian.umces.edu/media-library/sorghastrum-nutans-indian-grass/) · [Original SVG](https://ian.umces.edu/site/assets/files/18641/sorghastrum-nutans-indian-grass.svg) |
+| Original SHA-256 | 030cbb3fe1dbf01286b8dfdfabb9fd907ab131ca1a7e04a2c51b8585907b95b4 |
+| License | [CC BY-SA 4.0 International](https://creativecommons.org/licenses/by-sa/4.0/), explicitly stated by the creator's organization on the current asset and library pages. The original SVG contains historical [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/) metadata; retained unchanged. |
+| Permissions | Both license versions permit public display, copying, redistribution and adaptation with attribution and applicable share-alike conditions. This original SVG is redistributed unchanged; its olive-tinted presentation (CSS filter, opacity and cropping) is likewise offered under CC BY-SA 4.0, scoped to the artwork rather than unrelated website code. |
+| Attribution | Tracey Saxby, Integration and Application Network (ian.umces.edu/media-library), linked to the original asset and license beside the illustration. Original metadata preserved. |
+| Modifications | No alteration to downloaded SVG bytes. CSS provides muted olive color, low opacity, responsive scaling, varied rotation, layering with the companion native grass below, and partial bottom-right crop. |
+| Usage | Decorative right-edge art on `habitats.html` introduction, empty alt and aria-hidden. Artwork and credit hidden under 1200px to avoid interfering with reading. |
+| Verification | 2026-12-22 (Central): matched exact original asset with IAN source page, verified license and author, preserved original SVG and checksum. [Missouri Department of Conservation: Indian Grass](https://mdc.mo.gov/discover-nature/field-guide/indian-grass) verifies native status and identification. |
+
+### Companion artwork in the fuller prairie cluster
+
+| Field | Record |
+| --- | --- |
+| File | `images/habitats-intro/sideoats-grama-ian.svg` |
+| Subject | Sideoats grama (*Bouteloua curtipendula*), Missouri native grass |
+| Creator | Dylan Taillie, Integration and Application Network (ian.umces.edu/media-library) |
+| Original | “Bouteloua curtipendula (Sideoats grama)”, created January 19, 2022 |
+| Source | [IAN original and licensing record](https://ian.umces.edu/media-library/bouteloua-curtipendula-sideoats-grama/) · [Original SVG](https://ian.umces.edu/site/assets/files/28145/bouteloua-curtipendula-sideoats-grama.svg) |
+| Original SHA-256 | 67471e2f444e1d2819eae2b1fd09b462eb171d0dce1c1ef97f5633ed0d25b2c3 |
+| License | [CC BY-SA 4.0 International](https://creativecommons.org/licenses/by-sa/4.0/), matches source page and embedded SVG metadata. Public display, redistribution and adaptation permitted with attribution and share-alike compliance. |
+| Modifications | Original SVG byte-identical. Layered with two differently scaled and angled instances of Tracey Saxby's Indian grass SVG; CSS rotation, clipping, olive tint and opacity create the decorative composition. The adapted artwork presentation is offered under CC BY-SA 4.0, not unrelated website code. Both artists and organization credited with links alongside the illustration. |
+| Verification | 2026-12-22 (Central): exact source SVG and license verified. [Missouri Department of Conservation: Sideoats Grama](https://mdc.mo.gov/discover-nature/field-guide/sideoats-grama) verifies native status. |
