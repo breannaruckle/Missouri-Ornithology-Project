@@ -12,6 +12,9 @@
     <link rel="stylesheet" href="forests-hero.css">
     <link rel="stylesheet" href="forests-understanding.css">
     <link rel="stylesheet" href="forests-diversity.css">
+    <link rel="stylesheet" href="forests-layers.css">
+    <script src="forests-layer-data.js" defer></script>
+    <script src="forests-layers.js" defer></script>
     <script src="site-nav.js" defer></script>
 </head>
 
@@ -166,6 +169,54 @@
             </div>
         </div>
     </section>
+    <section class="forest-layers" aria-labelledby="forest-layers-heading">
+        <div class="forest-layers-inner">
+            <div class="forest-layers-kicker">THE VERTICAL STRUCTURE OF A FOREST</div>
+            <div class="forest-layers-header">
+                <div>
+                    <h2 id="forest-layers-heading">Life at Every Level</h2>
+                    <p class="forest-layers-subtitle">Explore the forest from the open skies above to the living ground beneath your feet.</p>
+                </div>
+                <p class="forest-layers-intro">A forest is more than just a collection of trees. It is a layered community, where each level provides distinct food, shelter, and nesting opportunities for birds and other wildlife.</p>
+            </div>
+            <div class="forest-layers-layout">
+                <div class="forest-layers-visual">
+                    <div class="forest-layer-art">
+                        <img class="forest-layer-illustration" src="images/forests-layers/woodland-ecosystem.webp" width="1161" height="1355" loading="lazy" decoding="async" alt="Conceptual forest cutaway showing a flying bird above mature trees, birds among branches and understory plants, a leaf-littered forest floor with fallen wood and fungi, and exposed roots below.">
+                        <div class="forest-layer-hotspots" role="group" aria-label="Explore forest layers on the diagram">
+                    <button type="button" class="forest-layer-hotspot" data-forest-layer="above" aria-pressed="true" aria-controls="forest-layer-panel"><span>Above the Canopy</span><span class="forest-layer-dot" aria-hidden="true"></span></button>
+                    <button type="button" class="forest-layer-hotspot" data-forest-layer="canopy" aria-pressed="false" aria-controls="forest-layer-panel"><span>Within the Canopy</span><span class="forest-layer-dot" aria-hidden="true"></span></button>
+                    <button type="button" class="forest-layer-hotspot" data-forest-layer="beneath" aria-pressed="false" aria-controls="forest-layer-panel"><span>Beneath the Canopy</span><span class="forest-layer-dot" aria-hidden="true"></span></button>
+                    <button type="button" class="forest-layer-hotspot" data-forest-layer="floor" aria-pressed="false" aria-controls="forest-layer-panel"><span>Forest Floor</span><span class="forest-layer-dot" aria-hidden="true"></span></button>
+                        <div class="forest-layer-soil" aria-hidden="true"><span>Soil &amp; roots</span></div>
+                        </div>
+                    </div>
+                    <p class="forest-layer-art-credit">AI-generated conceptual natural-history illustration supplied by Bre Ruckle. Organisms, seasons, and relative sizes are illustrative; use the verified photographs and species references for identification.</p>
+                    <p class="forest-layer-note">Forest layers overlap, and many birds use more than one level. Explore how different parts of the forest work together to support a rich community of wildlife.</p>
+                </div>
+                <div class="forest-layers-info">
+                    <div class="forest-layer-controls" role="group" aria-label="Choose a forest layer">
+                    <button type="button" data-forest-layer="above" aria-pressed="true" aria-controls="forest-layer-panel">Above the Canopy</button>
+                    <button type="button" data-forest-layer="canopy" aria-pressed="false" aria-controls="forest-layer-panel">Within the Canopy</button>
+                    <button type="button" data-forest-layer="beneath" aria-pressed="false" aria-controls="forest-layer-panel">Beneath the Canopy</button>
+                    <button type="button" data-forest-layer="floor" aria-pressed="false" aria-controls="forest-layer-panel">Forest Floor</button>
+                    </div>
+                    <p class="forest-layer-status" role="status" aria-live="polite"></p>
+                    <div id="forest-layer-panel" aria-labelledby="forest-layer-title">
+                        <h3 id="forest-layer-title">Above the Canopy</h3>
+                        <p class="forest-layer-summary">Above the treetops, open air connects the forest to the wider landscape. Rising currents of warm air help large birds travel with less effort, especially during migration.</p>
+                        <div class="forest-layer-facts"></div>
+                        <h4 class="forest-layer-birds-heading">Representative birds</h4>
+                        <div class="forest-layer-birds"></div>
+                        <p class="forest-layer-guide-note">Bird Guide links open the relevant category; search for the species by name. MDC links open species not yet in the guide.</p>
+                        <div class="forest-layer-references"></div>
+                    </div>
+                    <noscript><p>Enable JavaScript to explore the four forest layers.</p></noscript>
+                </div>
+            </div>
+        </div>
+    </section>
+
     <div class="forests-existing-content">
         <div class="content-card">
 
