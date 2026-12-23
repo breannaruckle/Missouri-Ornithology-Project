@@ -1,0 +1,114 @@
+/* Prairies & Grasslands — Section 02; editorial treatment stays page-scoped. */
+.prairies-page .prairie-understanding {
+    --prairie-forest: #30452a;
+    --prairie-text-accent: #4e5d2e;
+    --prairie-rule: #b9b49f;
+    background: var(--ph-stone);
+    color: var(--ph-ink);
+    width: 100%;
+    padding: clamp(3.2rem,6vw,6.8rem) var(--ph-gutter);
+    color-scheme: light;
+}
+.prairies-page .prairie-understanding-inner { max-width: 83rem; margin-inline: auto; }
+.prairies-page .prairie-understanding-block + .prairie-understanding-block {
+    padding-top: clamp(2.9rem,6vw,6rem);
+    margin-top: clamp(2.9rem,6vw,6rem);
+    border-top: 1px solid var(--prairie-rule);
+}
+.prairies-page .prairie-kicker {
+    display:flex; align-items:center; gap:1.1rem;
+    color:var(--prairie-text-accent);
+    font:650 clamp(.7rem,1.12vw,.95rem)/1.45 var(--ph-sans);
+    letter-spacing:.16em; margin:0 0 .8rem;
+}
+.prairies-page .prairie-kicker::after { content:""; flex:1; height:1px; background:var(--prairie-green); }
+.prairies-page .prairie-understanding h2 {
+    margin:0 0 clamp(1.15rem,2.4vw,2.4rem);
+    font:400 clamp(2.35rem,4.55vw,4.65rem)/1.06 var(--ph-serif);
+    letter-spacing:-.035em; color:var(--prairie-forest);
+}
+.prairies-page .prairie-understanding h3 {
+    margin:0 0 .65rem;
+    font:500 clamp(1.45rem,2.25vw,2.2rem)/1.14 var(--ph-serif);
+    color:var(--prairie-forest); letter-spacing:-.025em;
+}
+.prairies-page .prairie-understanding p:not(.prairie-kicker):not(.prairie-lead):not(.prairie-credit):not(.prairie-closing):not(.prairie-stat-number) {
+    font:400 clamp(1rem,1.2vw,1.16rem)/1.68 var(--ph-sans); color:var(--ph-dark-muted);
+}
+.prairies-page .prairie-lead, .prairies-page .prairie-closing {
+    font:italic 400 clamp(1.2rem,2.05vw,1.8rem)/1.45 var(--ph-serif);
+    color:var(--prairie-forest); max-width:64rem;
+}
+.prairies-page .prairie-lead { margin:-.6rem 0 clamp(1.6rem,3vw,2.8rem); }
+.prairies-page .prairie-closing { margin:clamp(1.6rem,3vw,2.8rem) auto 0; text-align:center; border-top:1px solid var(--prairie-rule); padding-top:1.3rem; }
+.prairies-page .prairie-understanding figure { margin:0; min-width:0; }
+.prairies-page .prairie-understanding img { display:block; width:100%; height:auto; object-fit:cover; border-radius:0; }
+.prairies-page .prairie-panorama img { aspect-ratio:3.15/1; }
+.prairies-page .prairie-two-column, .prairies-page .prairie-three-column {
+    display:grid; align-items:start; gap:clamp(1.5rem,3vw,3.1rem);
+}
+.prairies-page .prairie-two-column { grid-template-columns:repeat(2,minmax(0,1fr)); margin-top:clamp(1.5rem,3vw,3rem); }
+.prairies-page .prairie-three-column { grid-template-columns:repeat(3,minmax(0,1fr)); }
+.prairies-page .prairie-column { position:relative; min-width:0; }
+.prairies-page .prairie-column + .prairie-column::before {
+    content:""; position:absolute; left:calc(-1 * clamp(.75rem,1.5vw,1.55rem)); top:0; bottom:0; border-left:1px solid var(--prairie-rule);
+}
+.prairies-page .prairie-portrait img { aspect-ratio:3/4; }
+.prairies-page .prairie-bird-photo img { aspect-ratio:4/3; }
+.prairies-page .prairie-three-column h3 { margin-top:1.05rem; }
+.prairies-page .prairie-understanding .prairie-credit {
+    margin:.55rem 0 0;
+    font:400 .75rem/1.45 var(--ph-sans); color:var(--ph-dark-muted);
+    overflow-wrap:anywhere;
+}
+.prairies-page .prairie-characteristics {
+    margin-top:1rem; padding-top:.85rem; border-top:1px solid var(--prairie-rule);
+}
+.prairies-page .prairie-characteristics strong { color:var(--prairie-text-accent); }
+body.prairies-page main .prairie-understanding a { color:var(--prairie-text-accent); text-decoration:underline; text-underline-offset:.18em; }
+body.prairies-page main .prairie-understanding a:focus-visible,
+.prairies-page .prairie-understanding summary:focus-visible { outline:2px solid var(--prairie-forest); outline-offset:4px; }
+/* Original acreage comparison: both SVGs contain exactly 40 × 25 equal cells. */
+.prairies-page .prairie-history-intro { max-width: 68rem; margin-bottom: clamp(1.65rem,3vw,3rem); }
+.prairies-page .prairie-acreage-grid {
+    display:grid; grid-template-columns:repeat(2,minmax(0,1fr));
+    align-items:start; gap:clamp(1.4rem,3.5vw,3.5rem);
+}
+.prairies-page .prairie-acreage-figure figcaption {
+    margin-bottom:clamp(.9rem,1.7vw,1.5rem);
+    min-height:clamp(8.5rem,12vw,11rem);
+}
+.prairies-page .prairie-stat-number {
+    color:var(--prairie-forest); font:400 clamp(2.7rem,5.1vw,5.5rem)/1.04 var(--ph-serif);
+    letter-spacing:-.045em; margin:.5rem 0 .6rem;
+}
+.prairies-page .prairie-stat-label {
+    font:650 clamp(.82rem,1.15vw,1.02rem)/1.45 var(--ph-sans);
+    letter-spacing:.09em; text-transform:uppercase; color:var(--prairie-text-accent);
+}
+.prairies-page .prairie-unit-grid { display:block; width:100%; height:auto; shape-rendering:crispEdges; }
+.prairies-page .prairie-unit-active { fill:#68743f; } /* Darkened prairie green for 3.34:1 contrast against inactive cells. */
+.prairies-page .prairie-unit-inactive { fill:#d7d2c4; }
+.prairies-page .prairie-grid-caption {
+    margin-top:.8rem; text-align:center; font-weight:650;
+}
+.prairies-page .prairie-acreage-conclusion {
+    border-top:1px solid var(--prairie-rule); margin-top:clamp(1.8rem,3vw,3rem);
+    padding-top:clamp(1.6rem,3vw,2.6rem); text-align:center;
+}
+.prairies-page .prairie-acreage-conclusion h3 { font-size:clamp(2rem,3.6vw,3.4rem); }
+.prairies-page .prairie-acreage-conclusion .prairie-closing { border:0; padding:0; margin:.9rem auto 1.15rem; }
+.prairies-page .prairie-acreage-conclusion > p { max-width:68rem; margin-inline:auto; }
+.prairies-page .prairie-acreage-conclusion .prairie-credit { margin:.9rem auto 0; }
+.prairies-page .prairie-understanding details { margin-top:clamp(1.5rem,2.7vw,2.6rem); border-top:1px solid var(--prairie-rule); padding:1rem 0 0; }
+.prairies-page .prairie-understanding summary { color:var(--prairie-forest); cursor:pointer; font:650 .9rem/1.55 var(--ph-sans); }
+.prairies-page .prairie-understanding details ul { padding:1rem 0 0 1.3rem; font:400 .9rem/1.7 var(--ph-sans); color:var(--ph-dark-muted); }
+@media(max-width:760px){
+    .prairies-page .prairie-two-column,.prairies-page .prairie-three-column,.prairies-page .prairie-acreage-grid { grid-template-columns:minmax(0,1fr); }
+    .prairies-page .prairie-acreage-figure figcaption { min-height:0; }
+    .prairies-page .prairie-column + .prairie-column::before { display:none; }
+    .prairies-page .prairie-column + .prairie-column { border-top:1px solid var(--prairie-rule); padding-top:1.4rem; }
+    .prairies-page .prairie-panorama img { aspect-ratio:2/1; }
+    .prairies-page .prairie-portrait img { aspect-ratio:3/4; }
+    .prairies-page .prairie-kicker { letter-spacing:.11em; }
+}
