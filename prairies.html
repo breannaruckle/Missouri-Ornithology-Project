@@ -4,11 +4,12 @@
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width,initial-scale=1.0">
     <link rel="icon" type="image/png" href="images/icons/icon.png">
-    <title>Prairies</title>
+    <title>Prairies &amp; Grasslands | Missouri Ornithology Project</title>
     <link rel="stylesheet" href="styles.css">
 
     <link href="https://fonts.googleapis.com/css2?family=Saira+Condensed:wght@400;700&family=Montserrat:wght@400&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="phase-one.css">
+    <link rel="stylesheet" href="prairies-hero.css">
     <script src="site-nav.js" defer></script>
 </head>
 
@@ -20,7 +21,29 @@
     <div id="nav-placeholder"><nav class="nav-fallback" aria-label="Primary"><a href="index.html">Home</a><a href="guide.html">Bird Guide</a><a href="habitats.html">Habitats &amp; Seasons</a><a href="about.html">About</a></nav></div>
 </header>
 
-<main id="phase-main" class="content-card">
+<main id="phase-main" class="prairies-main">
+    <!-- Section 01: Immersive prairie hero. -->
+    <section class="prairies-hero" aria-labelledby="prairies-hero-title">
+        <picture>
+            <source media="(max-width: 760px)" srcset="images/prairies-hero/prairie-mobile.webp">
+            <img class="prairies-hero-photo" src="images/prairies-hero/prairie-desktop.webp" width="2200" height="1650" alt="Red-orange prairie wildflowers among grasses stretching to an open horizon under an expansive cloudy sky in Prairie State Park, Missouri." fetchpriority="high" decoding="async">
+        </picture>
+        <div class="prairies-hero-inner">
+            <nav class="prairies-breadcrumb" aria-label="Breadcrumb">
+                <ol>
+                    <li><a href="habitats.html">Habitats &amp; Seasons</a></li>
+                    <li><span aria-hidden="true">/</span><span aria-current="page">Prairies &amp; Grasslands</span></li>
+                </ol>
+            </nav>
+            <h1 id="prairies-hero-title">Prairies &amp;<br>Grasslands</h1>
+            <p class="prairies-hero-subtitle">Beyond the waving grasses lies a world shaped by deep roots, seasonal rhythms, and the birds of Missouri's open landscapes.</p>
+        </div>
+        <p class="prairies-hero-credit">Prairie State Park, Barton County, Missouri · <a href="https://commons.wikimedia.org/wiki/File:Prairie_State_Park_-_53100688959.jpg">Missouri State Parks (mostateparks)</a> · <a href="https://creativecommons.org/publicdomain/mark/1.0/">Public domain</a> · optimized WebP</p>
+    </section>
+
+    <!-- Sections 02–07 will be implemented in later checkpoints. -->
+    <div class="prairies-existing-content">
+        <div class="content-card">
 
 <h2>Prairie Habitats</h2>
 
@@ -138,6 +161,8 @@ controlling invasive species that threaten prairie ecosystems.
 
 </section>
 
+        </div>
+    </div>
 </main>
 
 <footer>
