@@ -163,3 +163,26 @@ Verified December 22, 2026. These four independent assets are separate from the 
 - [MDC Riverlands](https://mdc.mo.gov/blogs/discover-nature-notes/riverlands): spring and fall migrants stop in Missouri to rest and refuel.
 - [MDC Missouri’s Migration Sensation](https://mdc.mo.gov/magazines/xplor/2020-11/missouris-migration-sensation): Missouri wetlands support birds heading for northern breeding areas and southern wintering grounds, including species continuing to South America.
 - [MDC Sandhill Crane](https://mdc.mo.gov/discover-nature/field-guide/sandhill-crane): species identity and Missouri migratory relevance.
+
+
+## Phase 3A.6 — Native Gardening
+
+### Photograph — `images/habitats-gardening/coneflowers-and-pollinators.webp`
+
+- **Original:** [Monarch butterfly and honeybee on purple coneflower (36258847092)](https://commons.wikimedia.org/wiki/File:Monarch_butterfly_and_honeybee_on_purple_coneflower_(36258847092).jpg), Jim Hudgins / USFWS, August 5, 2017; [original USFWS Flickr upload](https://www.flickr.com/photos/49208525@N08/36258847092/) and [exact original file](https://upload.wikimedia.org/wikipedia/commons/2/29/Monarch_butterfly_and_honeybee_on_purple_coneflower_%2836258847092%29.jpg). The original photo depicts multiple blooming purple coneflowers with visiting insects. Exact geographic location and garden status are not provided in the original record; used as a representative native-plant habitat photograph, not identified as a Missouri garden or Bre's photograph.
+- **Rights:** [CC BY 2.0 Generic](https://creativecommons.org/licenses/by/2.0/), confirmed by Flickr license review May 17, 2018. Commons also identifies a U.S. federal-government official work. Website use, modifications and public repository redistribution permitted under CC BY 2.0 with attribution, license notice and indication of edits; visible credit and source link provided.
+- **Original:** 4800 × 2981, SHA-256 `bcc31821f89233e54d83e565aeeee5fa9cee5f53c765196ab5bb8a8de55935eb`. Verified Dec 22, 2026.
+- **Modifications:** Resized to 1800 × 1118; WebP quality 83 (209,438 bytes), CSS cropping and right-edge forest-green fade only. Single authentic photography asset, no artificial composite, generated photograph or mockup extraction. No birds inserted into the image.
+- **Identification and relevance:** Original identifies monarch (*Danaus plexippus*), purple coneflower (*Echinacea purpurea*) and a honeybee. MDC confirms [purple coneflower](https://mdc.mo.gov/discover-nature/field-guide/purple-coneflower) is Missouri native and a nectar source; [monarch](https://mdc.mo.gov/discover-nature/field-guide/monarch) is a native migratory butterfly (milkweeds are its larval host plants; coneflower provides nectar, not a larval host). Honeybee is not represented as native. The songbird icon is symbolic, not a species identification.
+- **Usage:** Photographic left panel in Native Gardening. A single semantic media wrapper and scoped CSS allow a later substitution using Bre’s own original garden photograph and updated alt/credit without adjusting the surrounding editorial content.
+
+### Ecological highlight icons — inline SVG in `habitats.html`
+
+- [Tabler Icons v3.34.1](https://github.com/tabler/tabler-icons/tree/v3.34.1), Paweł Kuna. [MIT license](https://github.com/tabler/tabler-icons/blob/v3.34.1/LICENSE), original notice already included in `images/habitats-seasons/TABLER-LICENSE.txt`. Exact original [seedling](https://github.com/tabler/tabler-icons/blob/v3.34.1/icons/outline/seedling.svg), [butterfly](https://github.com/tabler/tabler-icons/blob/v3.34.1/icons/outline/butterfly.svg).
+- [Lucide v0.468.0 bird](https://github.com/lucide-icons/lucide/blob/0.468.0/icons/bird.svg), Lucide Contributors; [ISC license](https://github.com/lucide-icons/lucide/blob/0.468.0/LICENSE), full upstream license notice in `images/habitats-gardening/LUCIDE-LICENSE.txt`. Both licenses permit publishing, adapting and redistributing with copyright notices retained.
+- **Modifications:** Original path geometry retained, stroke width adjusted to 1.65, olive CSS currentColor and circular border, accessibility-hidden decorative SVGs. No runtime dependencies. Verified Dec 22, 2026.
+
+### Scientific references
+
+- [MDC Native Landscaping for Birds](https://mdc.mo.gov/attracting-wildlife/attracting-birds/landscaping-birds): Missouri native plants sustain insects, food, cover and nesting habitats.
+- [MDC Purple Coneflower](https://mdc.mo.gov/discover-nature/field-guide/purple-coneflower) and [Monarch](https://mdc.mo.gov/discover-nature/field-guide/monarch) verify pictured species and ecological roles.
