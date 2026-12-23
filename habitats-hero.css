@@ -1,0 +1,143 @@
+/* Phase 3A.1 — Habitats & Seasons hero only. No shared styles are changed. */
+.habitats-page .habitats-main {
+    width: 100%;
+    min-width: 0;
+}
+
+.habitats-page .habitats-hero {
+    position: relative;
+    isolation: isolate;
+    display: grid;
+    align-items: center;
+    width: 100%;
+    min-height: clamp(17rem, 24.25vw, 28rem);
+    overflow: hidden;
+    padding: 2.5rem clamp(1.5rem, 11.25vw, 12rem) 3.1rem;
+    color: var(--ph-ivory);
+    background: var(--ph-ink);
+}
+
+.habitats-page .habitats-hero-photo,
+.habitats-page .habitats-hero::before {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+}
+
+.habitats-page .habitats-hero-photo {
+    z-index: -3;
+    display: block;
+    object-fit: cover;
+    object-position: 50% 50%;
+}
+
+.habitats-page .habitats-hero::before {
+    content: "";
+    z-index: -2;
+    background: linear-gradient(90deg, rgba(9,12,10,.75) 0%, rgba(9,12,10,.59) 42%, rgba(9,12,10,.18) 72%, rgba(9,12,10,.09) 100%),
+                linear-gradient(0deg, rgba(9,12,10,.50), transparent 45%);
+}
+
+.habitats-page .habitats-hero-outline {
+    position: absolute;
+    z-index: -1;
+    pointer-events: none;
+    top: 5%;
+    left: clamp(1.3rem, 5.5vw, 6rem);
+    height: 90%;
+    width: auto;
+    max-width: 42%;
+    object-fit: contain;
+    object-position: left center;
+}
+
+.habitats-page .habitats-hero-copy {
+    position: relative;
+    min-width: 0;
+    max-width: 66rem;
+    text-shadow: 0 1px 6px rgba(0,0,0,.73);
+}
+
+.habitats-page .habitats-hero-eyebrow {
+    margin-bottom: .4rem;
+    color: var(--ph-ivory);
+    font: 600 clamp(.72rem, 1.2vw, .92rem)/1.4 var(--ph-sans);
+    letter-spacing: .27em;
+}
+
+.habitats-page .habitats-hero h1 {
+    margin: 0 0 .36rem;
+    font: 400 clamp(2.8rem, 5.1vw, 5rem)/1.04 var(--ph-serif);
+    letter-spacing: -.035em;
+}
+
+.habitats-page .habitats-hero-subtitle {
+    font: italic 400 clamp(1.2rem, 2.25vw, 1.85rem)/1.3 var(--ph-serif);
+    color: var(--ph-ivory);
+}
+
+.habitats-page .habitats-hero-credit {
+    position: absolute;
+    right: var(--ph-gutter);
+    bottom: .55rem;
+    max-width: calc(100% - 2rem);
+    margin: 0;
+    border-radius: 2px;
+    padding: .22rem .42rem;
+    background: rgba(17,19,17,.88);
+    color: var(--ph-ivory);
+    font: 400 .7rem/1.4 var(--ph-sans);
+    text-align: right;
+}
+
+.habitats-page .habitats-hero-credit a {
+    color: inherit;
+    text-decoration: underline;
+    text-underline-offset: .17em;
+}
+
+@media (max-width: 760px) {
+    .habitats-page .habitats-hero {
+        min-height: clamp(19rem, 58vw, 24rem);
+        padding: 2.1rem var(--ph-gutter) 3.4rem;
+    }
+
+    .habitats-page .habitats-hero-photo {
+        object-position: 61% 50%;
+    }
+
+    .habitats-page .habitats-hero::before {
+        background: linear-gradient(90deg, rgba(9,12,10,.78), rgba(9,12,10,.56) 70%, rgba(9,12,10,.32)),
+                    linear-gradient(0deg, rgba(9,12,10,.48), transparent 60%);
+    }
+
+    .habitats-page .habitats-hero-outline {
+        left: var(--ph-gutter);
+        top: 5%;
+        height: 87%;
+        max-width: 84%;
+    }
+
+    .habitats-page .habitats-hero-copy {
+        margin-left: clamp(.25rem, 3.5vw, 1.4rem);
+    }
+
+    .habitats-page .habitats-hero h1 {
+        font-size: clamp(2.2rem, 8.6vw, 3.8rem);
+        max-width: 13ch;
+        line-height: 1.04;
+    }
+
+    .habitats-page .habitats-hero-subtitle {
+        max-width: 23ch;
+        font-size: clamp(1.1rem, 4.4vw, 1.45rem);
+    }
+
+    .habitats-page .habitats-hero-eyebrow { letter-spacing: .20em; }
+}
+
+@media (max-width: 360px) {
+    .habitats-page .habitats-hero h1 { font-size: 2.05rem; }
+    .habitats-page .habitats-hero-credit { font-size: .64rem; }
+}

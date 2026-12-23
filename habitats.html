@@ -11,6 +11,7 @@
     <link href="https://fonts.googleapis.com/css2?family=Saira+Condensed:wght@400;700&family=Montserrat:wght@400&display=swap" rel="stylesheet">
 
     <link rel="stylesheet" href="phase-one.css">
+    <link rel="stylesheet" href="habitats-hero.css">
     <script src="site-nav.js" defer></script>
 </head>
 
@@ -24,9 +25,21 @@
     <div id="nav-placeholder"><nav class="nav-fallback" aria-label="Primary"><a href="index.html">Home</a><a href="guide.html">Bird Guide</a><a href="habitats.html">Habitats &amp; Seasons</a><a href="about.html">About</a></nav></div>
 </header>
 
-<main id="phase-main" class="content-card">
+<main id="phase-main" class="habitats-main">
+    <section class="habitats-hero" aria-labelledby="habitats-hero-title">
+        <img class="habitats-hero-photo" src="images/habitats-hero/castlewood-meramec-panorama.webp" alt="" width="3200" height="783" fetchpriority="high">
+        <img class="habitats-hero-outline" src="images/habitats-hero/missouri-outline.svg" alt="" aria-hidden="true" width="1000" height="886">
+        <div class="habitats-hero-copy">
+            <p class="habitats-hero-eyebrow">EXPLORING MISSOURI</p>
+            <h1 id="habitats-hero-title">Habitats &amp; Seasons</h1>
+            <p class="habitats-hero-subtitle">A landscape in constant transformation</p>
+        </div>
+        <p class="habitats-hero-credit">Castlewood State Park · <a href="https://commons.wikimedia.org/wiki/File:Castlewood_SP_Panorama_20090802.jpg">Kbh3rd</a> · <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a></p>
+    </section>
 
-    <h2>Understanding Where Birds Live and When They Migrate</h2>
+    <section class="content-card" aria-labelledby="habitats-intro-heading">
+
+    <h2 id="habitats-intro-heading">Understanding Where Birds Live and When They Migrate</h2>
 
     <p>
     Missouri’s varied geography creates a wide range of habitats that support native bird populations. 
@@ -49,6 +62,7 @@
         to observe birds in their natural surroundings.
     </p>
 
+    </section>
 </main>
 
     <footer>
