@@ -211,3 +211,13 @@ Verified 2026-12-23 UTC. All three historical plates have a public-domain or CC0
 - **Conservation icons** — Tabler Icons v3.34.1 (trees, seedling, users-group), Paweł Kuna, MIT https://github.com/tabler/tabler-icons/blob/v3.34.1/LICENSE ; full existing notice retained in `images/habitats-seasons/TABLER-LICENSE.txt`. Paths unchanged; stroke weight and circular presentation set by markup/CSS. Decorative and excluded from accessibility tree.
 - **Scientific verification** — Missouri Department of Conservation field guides: https://mdc.mo.gov/discover-nature/field-guide/purple-coneflower ; https://mdc.mo.gov/discover-nature/field-guide/black-eyed-susan ; https://mdc.mo.gov/discover-nature/field-guide/eastern-bluebird ; https://mdc.mo.gov/discover-nature/field-guide/indian-grass ; https://mdc.mo.gov/discover-nature/field-guide/sideoats-grama . Conservation action and reference: https://mdc.mo.gov/wildlife/birds-7/bird-population-declines .
 - No landscape engraving added: a suitably verified Missouri-specific engraving matching the mockup was not obtained. The framing grasses provide restrained bottom decoration without substituting unrelated scenery.
+
+
+## Forests & Woodlands — Phase 1 hero
+
+- **Photograph:** `images/forests-hero/katy-trail-woodland.webp` and `katy-trail-woodland-mobile.webp`.
+- **Subject and location:** Missouri's Katy Trail, photographed on November 8, 2021; coordinates on the source record 38.707608, -91.433875. Autumn woodland with the trail on the right; authentic single photograph.
+- **Photographer:** Athoenix. [Original source and license record](https://commons.wikimedia.org/wiki/File:Katy_Trail_State_Park.jpg) (own work). [CC BY 4.0 International](https://creativecommons.org/licenses/by/4.0/); permits display, adaptation and redistribution in the public repository with credit, license and modification notice. No endorsement implied.
+- **Original:** 4032 × 3024 JPEG, 9,702,652 bytes, SHA-256 `a02c4c96e1c11f842d5a4f9ea217f5a6e5d802405f78fc9683aa84fc9bc6711e`. Verified December 23, 2026.
+- **Modifications:** Responsive WebP derivatives (2000 × 1500 at quality 78 and 1000 × 750 at quality 77); CSS viewport cropping and dark gradient overlay only. No mirroring, generated imagery, compositing or color changes. Visible linked credit in hero. Replaceable via the hero image element and corresponding credit.
+- **Candidate evaluated first:** [Mark Twain National Forest trail, NPS National Trails Office](https://npgallery.nps.gov/AssetDetail/8c99e821-7edb-4991-93c1-ffd98d6cbc63) is expressly public domain in its agency record, but the road enters on the far left. The Katy Trail image was selected instead for the intended right-hand path and photographic composition.
