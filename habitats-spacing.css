@@ -1,0 +1,188 @@
+/* Phase 3A.9 — spacing-only editorial refinement for Habitats & Seasons.
+   Loaded after the approved section styles; no changes to the hero or shared CSS. */
+.habitats-page main {
+    --habitat-section-space: clamp(3.25rem, 6.15vw, 6.5rem);
+    --habitat-content-max: 82.5rem;
+    --habitat-heading-gap: clamp(1rem, 1.55vw, 1.5rem);
+    --habitat-copy-gap: clamp(1.35rem, 2.1vw, 2rem);
+    --habitat-group-gap: clamp(1.75rem, 3.2vw, 3rem);
+    --habitat-reading-width: 49rem;
+}
+
+/* Keep the alternating full-bleed backgrounds, but let the content breathe. */
+.habitats-page :is(.habitats-intro, .habitats-explore, .habitats-seasonal, .habitats-conservation) {
+    padding-block: var(--habitat-section-space);
+    padding-inline: var(--ph-gutter);
+}
+.habitats-page .habitats-intro-heading-row {
+    margin-bottom: var(--habitat-copy-gap);
+}
+.habitats-page .habitats-intro-copy {
+    max-width: var(--habitat-reading-width);
+}
+.habitats-page .habitats-intro-copy p + p {
+    margin-top: 1.3em;
+}
+.habitats-page .habitats-intro-botanical {
+    height: 88%;
+}
+
+/* The existing two-by-two grid remains intact on desktop and stacked on mobile. */
+.habitats-page .habitats-explore-inner {
+    max-width: var(--habitat-content-max);
+}
+.habitats-page :is(.habitats-explore-heading-row, .habitats-seasonal-heading-row,
+                   .habitats-migration-heading-row, .habitats-gardening-heading-row,
+                   .habitats-conservation-heading) {
+    margin-bottom: var(--habitat-heading-gap);
+}
+.habitats-page .habitats-explore-lead {
+    max-width: 58rem;
+    margin-bottom: var(--habitat-group-gap);
+}
+.habitats-page .habitats-explore-grid {
+    gap: clamp(1.65rem, 2.5vw, 2.4rem);
+}
+.habitats-page .habitats-panel-caption {
+    row-gap: .55rem;
+}
+.habitats-page .habitats-panel-credit {
+    margin-top: .65rem;
+}
+
+/* Open up the seasonal icon row and keep the credit clear of the button. */
+.habitats-page .habitats-seasonal-inner {
+    max-width: var(--habitat-content-max);
+}
+.habitats-page .habitats-seasonal-lead {
+    margin-bottom: var(--habitat-group-gap);
+}
+.habitats-page :is(.habitats-seasonal-icon, .habitats-gardening-icon,
+                   .habitats-conservation-icon) {
+    margin-bottom: .9rem;
+}
+.habitats-page :is(.habitats-seasonal-item h3, .habitats-gardening-highlight h3,
+                   .habitats-conservation-highlight h3) {
+    margin-bottom: .6rem;
+}
+.habitats-page .habitats-seasonal-next {
+    margin-top: var(--habitat-group-gap);
+    gap: .6rem;
+}
+.habitats-page .habitats-seasonal-credit {
+    margin-top: var(--habitat-copy-gap);
+}
+
+/* Keep the cinematic composition intact. Finish the migration section with a
+   generous inset below its sources, not an inserted blank strip. */
+.habitats-page .habitats-migration {
+    padding-bottom: var(--habitat-section-space);
+}
+.habitats-page .habitats-migration-stage {
+    padding-top: var(--habitat-section-space);
+}
+.habitats-page .habitats-migration-content {
+    max-width: var(--habitat-content-max);
+    gap: clamp(1rem, 2vw, 2rem);
+}
+.habitats-page .habitats-migration-lead {
+    margin-bottom: var(--habitat-copy-gap);
+}
+.habitats-page .habitats-migration-body {
+    max-width: 38rem;
+    margin-bottom: var(--habitat-copy-gap);
+}
+.habitats-page .habitats-migration-map {
+    column-gap: clamp(.8rem, 1.2vw, 1.2rem);
+}
+.habitats-page .habitats-migration-highlights {
+    max-width: calc(var(--habitat-content-max) + 2 * var(--ph-gutter));
+    padding-top: var(--habitat-group-gap);
+}
+.habitats-page .habitats-migration-references {
+    margin-top: var(--habitat-copy-gap);
+}
+
+/* Gardening starts inside its own green background; the photographic panel
+   stays contiguous with the section and does not gain a blank top band. */
+.habitats-page .habitats-gardening-content {
+    padding-block: var(--habitat-section-space);
+}
+.habitats-page .habitats-gardening-lead {
+    margin-bottom: var(--habitat-copy-gap);
+}
+.habitats-page .habitats-gardening-body {
+    max-width: 42rem;
+    margin-inline: auto;
+    margin-bottom: var(--habitat-group-gap);
+}
+.habitats-page .habitats-gardening-next {
+    margin-top: var(--habitat-group-gap);
+    gap: .65rem;
+}
+.habitats-page .habitats-gardening-references {
+    margin-top: var(--habitat-copy-gap);
+}
+
+/* Closing copy and artwork retain their existing protected columns. */
+.habitats-page .habitats-conservation-subtitle {
+    margin-bottom: var(--habitat-copy-gap);
+}
+.habitats-page .habitats-conservation-copy {
+    max-width: 46rem;
+    margin-bottom: var(--habitat-group-gap);
+}
+.habitats-page .habitats-conservation-next {
+    margin-block: var(--habitat-group-gap) var(--habitat-copy-gap);
+}
+
+@media (min-width: 901px) {
+    .habitats-page .habitats-gardening-content {
+        padding-inline-end: max(var(--ph-gutter), calc((100vw - var(--habitat-content-max)) / 2));
+    }
+}
+@media (max-width: 900px) {
+    .habitats-page main {
+        --habitat-section-space: clamp(3rem, 6.1vw, 3.5rem);
+        --habitat-heading-gap: 1rem;
+        --habitat-copy-gap: 1.4rem;
+        --habitat-group-gap: 1.8rem;
+    }
+    .habitats-page .habitats-seasonal-grid {
+        row-gap: 2rem;
+    }
+    .habitats-page .habitats-migration-map {
+        margin-block: 1.85rem 1rem;
+    }
+    .habitats-page .habitats-migration-highlights {
+        max-width: 38rem;
+        gap: 1.45rem;
+    }
+    .habitats-page .habitats-gardening-content {
+        /* The photograph is already the visual entrance on smaller screens. */
+        padding-top: 2.25rem;
+        padding-bottom: var(--habitat-section-space);
+    }
+}
+@media (max-width: 540px) {
+    .habitats-page main {
+        --habitat-section-space: 3rem;
+        --habitat-copy-gap: 1.25rem;
+        --habitat-group-gap: 1.65rem;
+    }
+    .habitats-page .habitats-explore-grid {
+        gap: 1.55rem;
+    }
+    .habitats-page .habitats-gardening-highlight .habitats-gardening-icon {
+        margin-bottom: 0;
+    }
+    .habitats-page .habitats-gardening-highlight h3 {
+        margin-bottom: 0;
+    }
+    .habitats-page .habitats-conservation-grid {
+        gap: 1.45rem;
+    }
+    .habitats-page .habitats-conservation-highlight + .habitats-conservation-highlight::before {
+        top: -.725rem;
+    }
+}
