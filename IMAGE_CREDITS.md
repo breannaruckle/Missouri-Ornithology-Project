@@ -186,3 +186,28 @@ Verified December 22, 2026. These four independent assets are separate from the 
 
 - [MDC Native Landscaping for Birds](https://mdc.mo.gov/attracting-wildlife/attracting-birds/landscaping-birds): Missouri native plants sustain insects, food, cover and nesting habitats.
 - [MDC Purple Coneflower](https://mdc.mo.gov/discover-nature/field-guide/purple-coneflower) and [Monarch](https://mdc.mo.gov/discover-nature/field-guide/monarch) verify pictured species and ecological roles.
+
+
+## Habitats & Seasons — Every Habitat Matters (Phase 3A.7)
+
+Verified 2026-12-23 UTC. All three historical plates have a public-domain or CC0 basis for both display and public repository redistribution. They are illustrations, not photographs, and no artwork was extracted from a mockup. Visible linked credits appear below the section.
+
+- **`images/habitats-conservation/purple-coneflower.webp`** — Purple rudbeckia (*Echinacea purpurea*), Sydenham Edwards, *The Botanical Magazine*, vol. 1, plate 2 (1787; reissued 1793).
+  - Source: https://commons.wikimedia.org/wiki/File:The_Botanical_Magazine-Vol_I_Pl._2.jpg
+  - Rights: Public domain; artwork published in the eighteenth century, artist died 1819; Commons public-domain mark. https://creativecommons.org/publicdomain/mark/1.0/
+  - Modifications: Crop (30, 5, 879, 1448), isolate pigment from aged paper, lightly feather transparency, resize and WebP. Original 899×1459; output 694×1250 (178,000 bytes). Original SHA-256: `cbd91aab6280b343a7e72ad81e13944caadee5f48c17a18ea35c7bf7183cdc4f`.
+
+- **`images/habitats-conservation/black-eyed-susan.webp`** — Black-eyed Susan (*Rudbeckia hirta*), Pancrace Bessa, 1828–1835, Cleveland Museum of Art, Gift of The Print Club of Cleveland in honor of Mrs. William G. Mather, accession 1955.482.
+  - Source: https://www.clevelandart.org/art/1955.482
+  - Rights: CC0 1.0; museum record explicitly identifies share_license_status CC0. https://creativecommons.org/publicdomain/zero/1.0/ ; taxon cross-check https://commons.wikimedia.org/wiki/Category:Rudbeckia_hirta_-_botanical_illustrations
+  - Modifications: Crop (57, 62, 529, 828), remove paper, frame and detached botanical detail studies, feather edge transparency, WebP. Original 586×893; output 466×766 (62,378 bytes). Original SHA-256: `e690e4a06c03358c9b2c40de4a8f98c6d778c060834ebb9ae9055b0ca00fe144`.
+
+- **`images/habitats-conservation/eastern-bluebird.webp`** — Blue-Bird (*Sialia sialis*), Robert Havell Jr. after John James Audubon, 1831; Birds of America plate CXIII, National Gallery of Art, Gift of Mrs. Walter B. James, accession 1945.8.113.
+  - Source: https://www.nga.gov/artworks/32254-blue-bird
+  - Rights: CC0 1.0, NGA object record expressly public domain, https://www.nga.gov/artworks/free-images-and-open-access and https://creativecommons.org/publicdomain/zero/1.0/ . Species explicitly identified by Audubon plate record https://www.audubon.org/art/birds-of-america/blue-bird
+  - Modifications: Crop (266, 140, 815, 704) from official 1153×1800 reproduction https://api.nga.gov/iiif/951aeb74-fea1-447d-bc24-c59e048e0865/full/!1200,1800/0/default.jpg ; isolate the adult male in flight, remove paper background and feather edges, WebP; do not imply associated great mullein is native to Missouri. Original 1153×1800; output 495×527 (54,938 bytes). Original SHA-256: `9df0a79799578fa5d006ec593f943da8f1a6493fb643a3b0d83dd887b59ea4e0`.
+
+- **Existing Indian grass and sideoats grama SVGs** — additional decorative placement only, original bytes retained: Tracey Saxby and Dylan Taillie, Integration and Application Network, University of Maryland Center for Environmental Science, respectively. Source: https://ian.umces.edu/media-library/sorghastrum-nutans-indian-grass/ and https://ian.umces.edu/media-library/bouteloua-curtipendula-sideoats-grama/ . CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/); see prior Phase 3A.2 record. CSS scaling, rotation, muted olive filter and partial cropping; no changes to source files. Same-license treatment for the illustrations.
+- **Conservation icons** — Tabler Icons v3.34.1 (trees, seedling, users-group), Paweł Kuna, MIT https://github.com/tabler/tabler-icons/blob/v3.34.1/LICENSE ; full existing notice retained in `images/habitats-seasons/TABLER-LICENSE.txt`. Paths unchanged; stroke weight and circular presentation set by markup/CSS. Decorative and excluded from accessibility tree.
+- **Scientific verification** — Missouri Department of Conservation field guides: https://mdc.mo.gov/discover-nature/field-guide/purple-coneflower ; https://mdc.mo.gov/discover-nature/field-guide/black-eyed-susan ; https://mdc.mo.gov/discover-nature/field-guide/eastern-bluebird ; https://mdc.mo.gov/discover-nature/field-guide/indian-grass ; https://mdc.mo.gov/discover-nature/field-guide/sideoats-grama . Conservation action and reference: https://mdc.mo.gov/wildlife/birds-7/bird-population-declines .
+- No landscape engraving added: a suitably verified Missouri-specific engraving matching the mockup was not obtained. The framing grasses provide restrained bottom decoration without substituting unrelated scenery.
