@@ -1,0 +1,116 @@
+/* Forests & Woodlands — Phase 1. All changes are scoped to this page. */
+.forests-page .forests-main {
+    width: 100%;
+    min-width: 0;
+}
+.forests-page .forests-hero {
+    position: relative;
+    isolation: isolate;
+    display: flex;
+    align-items: center;
+    min-height: max(32rem, calc(100vh - var(--ph-header) - 2rem));
+    min-height: max(32rem, calc(100svh - var(--ph-header) - 2rem));
+    padding: clamp(3rem, 7vw, 7rem) var(--ph-gutter) 4.5rem;
+    color: var(--ph-ivory);
+    background: var(--ph-ink);
+    overflow: hidden;
+}
+.forests-page .forests-hero-photo,
+.forests-page .forests-hero::before {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+}
+.forests-page .forests-hero-photo {
+    z-index: -2;
+    object-fit: cover;
+    object-position: 50% 58%;
+}
+.forests-page .forests-hero::before {
+    z-index: -1;
+    content: "";
+    background: linear-gradient(90deg, rgba(10,13,10,.83) 0%, rgba(10,13,10,.66) 43%, rgba(10,13,10,.14) 77%, transparent 100%);
+    pointer-events: none;
+}
+.forests-page .forests-hero-inner {
+    width: 100%;
+    max-width: 100rem;
+    margin-inline: auto;
+}
+.forests-page .forests-breadcrumb {
+    margin-bottom: clamp(1.25rem, 2.8vw, 2.65rem);
+    color: var(--ph-ivory);
+    font: 400 clamp(.82rem, 1.2vw, 1.04rem)/1.5 var(--ph-sans);
+}
+.forests-page .forests-breadcrumb ol {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: baseline;
+    gap: .35rem .65rem;
+    list-style: none;
+}
+.forests-page .forests-breadcrumb li:last-child {
+    display: flex;
+    gap: .65rem;
+}
+body.forests-page main .forests-breadcrumb a {
+    color: var(--ph-ivory);
+    text-decoration: underline;
+    text-underline-offset: .22em;
+}
+.forests-page .forests-hero h1 {
+    margin: 0 0 clamp(1.15rem, 2.1vw, 2rem);
+    font: 400 clamp(3.5rem, 8.15vw, 8.5rem)/.96 var(--ph-serif);
+    letter-spacing: -.045em;
+}
+.forests-page .forests-hero-subtitle {
+    max-width: 43rem;
+    font: 400 clamp(1.15rem, 2.02vw, 1.84rem)/1.36 var(--ph-serif);
+    color: var(--ph-ivory);
+}
+.forests-page .forests-hero-credit {
+    position: absolute;
+    inset: auto var(--ph-gutter) .85rem auto;
+    max-width: calc(100% - 2 * var(--ph-gutter));
+    padding: .26rem .5rem;
+    background: rgba(17,19,17,.88);
+    color: var(--ph-ivory);
+    font: 400 .72rem/1.45 var(--ph-sans);
+    text-align: right;
+}
+body.forests-page main .forests-hero-credit a {
+    color: inherit;
+    text-decoration: underline;
+}
+.forests-page .forests-existing-content {
+    display: flow-root;
+    background: var(--ph-stone);
+    /* The original educational card and its content remain unchanged. */
+}
+@media (max-width: 1050px) {
+    .forests-page .forests-hero-subtitle { max-width: 36rem; }
+    .forests-page .forests-hero::before {
+        background: linear-gradient(90deg, rgba(10,13,10,.84), rgba(10,13,10,.69) 53%, rgba(10,13,10,.12) 100%);
+    }
+}
+@media (max-width: 760px) {
+    .forests-page .forests-hero {
+        align-items: flex-start;
+        min-height: max(34rem, calc(100svh - var(--ph-header) - 1.75rem));
+        padding: clamp(3rem, 12vh, 6rem) var(--ph-gutter) 4.5rem;
+    }
+    .forests-page .forests-hero-photo { object-position: 68% 60%; }
+    .forests-page .forests-hero::before {
+        background: linear-gradient(180deg, rgba(10,13,10,.83) 0%, rgba(10,13,10,.72) 47%, rgba(10,13,10,.14) 85%, rgba(10,13,10,.2) 100%);
+    }
+    .forests-page .forests-hero h1 {
+        font-size: clamp(2.95rem, 11.9vw, 5.5rem);
+        line-height: 1.0;
+    }
+    .forests-page .forests-hero-subtitle {
+        max-width: 27rem;
+        font-size: clamp(1.15rem, 4.9vw, 1.55rem);
+    }
+    .forests-page .forests-breadcrumb { font-size: .79rem; }
+}

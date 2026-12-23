@@ -4,11 +4,12 @@
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width,initial-scale=1.0">
     <link rel="icon" type="image/png" href="images/icons/icon.png">
-    <title>Forests</title>
+    <title>Forests &amp; Woodlands | Missouri Ornithology Project</title>
     <link rel="stylesheet" href="styles.css">
 
     <link href="https://fonts.googleapis.com/css2?family=Saira+Condensed:wght@400;700&family=Montserrat:wght@400&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="phase-one.css">
+    <link rel="stylesheet" href="forests-hero.css">
     <script src="site-nav.js" defer></script>
 </head>
 
@@ -20,7 +21,23 @@
     <div id="nav-placeholder"><nav class="nav-fallback" aria-label="Primary"><a href="index.html">Home</a><a href="guide.html">Bird Guide</a><a href="habitats.html">Habitats &amp; Seasons</a><a href="about.html">About</a></nav></div>
 </header>
 
-<main id="phase-main" class="content-card">
+<main id="phase-main" class="forests-main">
+    <section class="forests-hero" aria-labelledby="forests-hero-title">
+        <img class="forests-hero-photo" src="images/forests-hero/katy-trail-woodland.webp" alt="A wooded stretch of Missouri's Katy Trail in autumn, with sunlight filtering through the trees and a leaf-strewn path running into the distance." srcset="images/forests-hero/katy-trail-woodland-mobile.webp 1000w, images/forests-hero/katy-trail-woodland.webp 2000w" sizes="100vw" width="2000" height="1500" fetchpriority="high">
+        <div class="forests-hero-inner">
+            <nav class="forests-breadcrumb" aria-label="Breadcrumb">
+                <ol>
+                    <li><a href="habitats.html">Habitats &amp; Seasons</a></li>
+                    <li><span aria-hidden="true">/</span><span aria-current="page">Forests &amp; Woodlands</span></li>
+                </ol>
+            </nav>
+            <h1 id="forests-hero-title">Forests &amp;<br>Woodlands</h1>
+            <p class="forests-hero-subtitle">From the skies above to the forest floor below, discover the interconnected world of Missouri's wooded landscapes.</p>
+        </div>
+        <p class="forests-hero-credit">Katy Trail, Missouri · <a href="https://commons.wikimedia.org/wiki/File:Katy_Trail_State_Park.jpg">Athoenix</a> · <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+    </section>
+    <div class="forests-existing-content">
+        <div class="content-card">
 
 <h2>Forest Habitats</h2>
 
@@ -139,6 +156,8 @@ Today, this initiative works to restore these forests through sustainable forest
 
 </section>
 
+        </div>
+    </div>
 </main>
 
 <footer>
