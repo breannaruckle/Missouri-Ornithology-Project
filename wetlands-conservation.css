@@ -1,0 +1,96 @@
+/* Section 07: dark conservation, conceptual watershed and stewardship; scoped to wetlands page. */
+.wetlands-page .wetlands-conservation {
+ --wc-botanical:#c4ceaa; --wc-rule:#626655; --wc-champagne:#ded2b1;
+ color:var(--ph-ivory); background:var(--ph-ink); color-scheme:dark; font-family:var(--ph-sans);
+ padding:0 0 clamp(3.5rem,6.7vw,7rem);
+}
+.wetlands-page .wetlands-conservation :where(h2,h3,h4,p,figure,ul){margin:0}
+.wetlands-page .wetlands-conservation :is(section,article,div,figure){min-width:0}
+.wetlands-page .wc-inner{max-width:83rem;margin-inline:auto;width:calc(100% - 2 * var(--ph-gutter));}
+.wetlands-page .wetlands-conservation h2{
+ font:400 clamp(2.6rem,5vw,4.8rem)/1.05 var(--ph-serif);letter-spacing:-.035em;color:inherit;margin:0;
+}
+.wetlands-page .wetlands-conservation h3{
+ font:400 clamp(1.9rem,3.2vw,3.15rem)/1.16 var(--ph-serif);letter-spacing:-.025em;color:inherit;margin:0 0 .75rem;
+}
+.wetlands-page .wetlands-conservation h4{
+ font:400 clamp(1.3rem,2.15vw,2rem)/1.17 var(--ph-serif);letter-spacing:-.015em;color:inherit;margin:0 0 .55rem;
+}
+.wetlands-page .wc-intro h3{font:400 clamp(2.6rem,5vw,4.8rem)/1.05 var(--ph-serif);letter-spacing:-.035em;margin:0 0 1rem;}
+.wetlands-page .wc-kicker,.wetlands-page .wc-panorama-overlay p{
+ display:flex;align-items:center;gap:1.5rem;margin:0 0 .85rem;font:650 clamp(.7rem,1vw,.95rem)/1.45 var(--ph-sans);letter-spacing:.16em;color:var(--wc-botanical);
+}
+.wetlands-page .wc-kicker::after{content:"";height:1px;flex:1;background:var(--ph-border)}
+.wetlands-page .wc-lede{font:italic 400 clamp(1.13rem,2vw,1.65rem)/1.46 var(--ph-serif);max-width:62rem;margin:0 0 clamp(1.8rem,4vw,3.5rem);color:var(--ph-muted)}
+.wetlands-page .wc-panorama-frame{position:relative;isolation:isolate;min-height:0;background:var(--ph-ink);overflow:hidden;}
+.wetlands-page .wc-panorama-frame img{display:block;width:100%;height:auto;aspect-ratio:2.85/1;object-fit:cover;object-position:50% 58%}
+.wetlands-page .wc-panorama-frame::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(17,19,17,.83),rgba(17,19,17,.3) 52%,rgba(17,19,17,.05) 83%);z-index:0}
+.wetlands-page .wc-panorama-overlay{position:absolute;z-index:1;inset:0;display:flex;justify-content:center;flex-direction:column;align-items:flex-start;padding:var(--ph-gutter);max-width:83rem;margin:auto}
+.wetlands-page .wc-panorama-overlay h2{font-size:clamp(2.6rem,5.8vw,5.8rem);line-height:1.02;text-shadow:0 2px 12px #111311;}
+.wetlands-page .wc-panorama-overlay p{color:var(--ph-ivory)}
+.wetlands-page .wc-credit{font:400 .76rem/1.5 var(--ph-sans);margin:.48rem 0 0;overflow-wrap:anywhere;color:var(--ph-muted)}
+.wetlands-page .wc-panorama-credit{max-width:83rem;width:calc(100% - 2 * var(--ph-gutter));margin-inline:auto}
+body.wetlands-page main .wetlands-conservation a{color:var(--wc-botanical);text-decoration:underline;text-underline-offset:.18em}
+body.wetlands-page main .wetlands-conservation :is(a,summary):focus-visible{outline:3px solid var(--wc-champagne);outline-offset:4px}
+.wetlands-page .wc-intro{padding-top:clamp(3.5rem,6.7vw,7rem)}
+.wetlands-page .wc-features{margin-top:clamp(2rem,3.4vw,3rem)}
+.wetlands-page .wc-feature{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.02fr);gap:clamp(1.7rem,4.2vw,4.2rem);align-items:center;border-top:1px solid var(--ph-border);padding-block:clamp(1.85rem,3.5vw,3.8rem)}
+.wetlands-page .wc-feature:last-child{padding-bottom:0}
+.wetlands-page .wc-feature:nth-child(even) figure{grid-column:2;grid-row:1}
+.wetlands-page .wc-feature:nth-child(even) .wc-copy{grid-column:1;grid-row:1}
+.wetlands-page .wc-feature img{display:block;width:100%;height:auto;aspect-ratio:16/9;object-fit:cover;border-radius:0;box-shadow:none;}
+.wetlands-page .wc-feature:first-child img{object-position:50% 52%}
+.wetlands-page .wc-feature:last-child img{object-position:50% 51%}
+/* Feature titles reuse the forest conservation H4 sizing. */
+.wetlands-page .wc-copy p,.wetlands-page .wc-watershed-copy p:not(.wc-lede),.wetlands-page .wc-help p{font:400 clamp(.96rem,1.25vw,1.09rem)/1.72 var(--ph-sans);max-width:45rem;color:var(--ph-muted)}
+.wetlands-page .wc-copy p+p,.wetlands-page .wc-watershed-copy p+p{margin-top:.85rem}
+.wetlands-page .wc-copy .wc-learn{margin-top:1.25rem;font-size:.92rem;}
+.wetlands-page .wc-watershed,.wetlands-page .wc-stewardship{margin-top:clamp(3.6rem,7vw,7rem);border-top:1px solid var(--wc-rule);padding-top:clamp(2.6rem,5vw,4.5rem)}
+.wetlands-page .wc-watershed-layout{display:grid;grid-template-columns:minmax(0,2.15fr) minmax(0,1fr);align-items:start;gap:clamp(1.7rem,3.4vw,3.5rem)}
+.wetlands-page .wc-watershed-art{position:relative;isolation:isolate;overflow:hidden}
+.wetlands-page .wc-watershed-art svg{display:block;width:100%;height:auto}
+.wetlands-page .wc-marker{position:absolute;left:var(--x);top:var(--y);transform:translate(-50%,-50%);display:flex;align-items:center;gap:.38rem;background:rgba(244,239,228,.94);color:#111311;padding:.28rem .5rem .28rem .3rem;font:650 clamp(.65rem,1.06vw,.95rem)/1.15 var(--ph-sans);border:1px solid #48594a;white-space:nowrap;box-shadow:0 2px 5px #11131140}
+.wetlands-page .wc-marker b,.wetlands-page .wc-key-num{display:inline-grid;place-items:center;width:1.3rem;height:1.3rem;flex:none;background:#284e42;color:#fff;border-radius:50%;font-size:.73rem}
+.wetlands-page .wc-concept{display:block;margin:.65rem 0;font:italic .93rem/1.52 var(--ph-serif);color:var(--ph-muted)}
+.wetlands-page .wc-watershed-key{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:.65rem 1.1rem;list-style:none;padding:0;margin:.8rem 0;font:.88rem/1.5 var(--ph-sans);color:var(--ph-muted)}
+.wetlands-page .wc-watershed-key li{display:flex;gap:.6rem;align-items:flex-start;}
+.wetlands-page .wc-watershed-key strong{color:var(--ph-ivory);display:block;}
+.wetlands-page .wc-watershed-note{color:var(--ph-muted);font:.8rem/1.5 var(--ph-sans);display:block;border-top:1px solid var(--wc-rule);padding-top:.7rem}
+.wetlands-page .wc-watershed-copy .wc-lede{margin-bottom:1.2rem}
+.wetlands-page .wc-help-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:clamp(1rem,2.2vw,2.4rem)}
+.wetlands-page .wc-help{border-inline-start:1px solid var(--ph-border);padding-inline-start:clamp(.9rem,1.4vw,1.4rem)}
+.wetlands-page .wc-help:first-child{border-inline-start:0;padding-inline-start:0}
+.wetlands-page .wc-help-icon{display:block;width:3.8rem;height:3.8rem;padding:.65rem;color:var(--wc-botanical);border:1px solid #727d65;border-radius:50%;margin:0 0 .9rem;}
+/* Continue Exploring — canonical full-width editorial navigation rows. */
+.wetlands-page .wc-next{margin-top:clamp(3rem,6vw,6rem);padding-top:clamp(2rem,3.5vw,3rem);border-top:1px solid var(--wc-rule)}
+.wetlands-page .wc-next h3{color:var(--wc-champagne)}
+.wetlands-page .wc-next-list{border-top:1px solid var(--wc-rule);margin-top:1.25rem}
+.wetlands-page .wc-next-row{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:.8rem 1.4rem;align-items:center;padding:1.15rem .1rem;border-bottom:1px solid var(--wc-rule);color:var(--ph-ivory)}
+body.wetlands-page main .wetlands-conservation a.wc-next-row{text-decoration:none;color:var(--ph-ivory)}
+.wetlands-page .wc-next-row h4{font:400 clamp(1.45rem,2vw,1.85rem)/1.17 var(--ph-serif);letter-spacing:-.015em;margin:0 0 .25rem;color:var(--ph-ivory)}
+.wetlands-page .wc-next-row p{font:.93rem/1.5 var(--ph-sans);color:var(--ph-muted)}
+.wetlands-page .wc-next-arrow{color:var(--wc-champagne);font:400 1.8rem/1 var(--ph-serif)}
+.wetlands-page .wc-next-row:is(a):hover h4{text-decoration:underline;text-underline-offset:.15em}
+@media(max-width:680px){.wetlands-page .wc-next-row{gap:.7rem}}
+.wetlands-page .wc-resources{margin-top:clamp(2rem,4vw,3.5rem);display:grid;grid-template-columns:auto 1fr;align-items:baseline;gap:.7rem 1.7rem}
+.wetlands-page .wc-resources h3{font:400 1.4rem/1.2 var(--ph-serif);color:var(--wc-champagne);margin:0}
+.wetlands-page .wc-resources ul{display:flex;flex-wrap:wrap;list-style:none;padding:0;gap:.65rem 1.35rem;font:.88rem/1.5 var(--ph-sans)}
+.wetlands-page .wc-sources{margin-top:1.8rem;padding-top:1rem;border-top:1px solid var(--wc-rule);font:.86rem/1.6 var(--ph-sans);color:var(--ph-muted)}
+.wetlands-page .wc-sources summary{font-weight:650;cursor:pointer;color:var(--wc-champagne)}
+.wetlands-page .wc-sources p{margin-top:.9rem}
+.wetlands-page .wc-sources ul{padding-left:1.25rem;margin-top:.8rem}
+.wetlands-page .wc-sources li+li{margin-top:.5rem}
+@media(max-width:1050px){.wetlands-page .wc-watershed-layout{grid-template-columns:1fr;gap:1.7rem}.wetlands-page .wc-help-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.wetlands-page .wc-help:nth-child(3){border-inline-start:0;padding-inline-start:0}}
+@media(max-width:680px){
+ .wetlands-page .wc-feature,.wetlands-page .wc-resources{grid-template-columns:1fr}
+ .wetlands-page .wc-feature:nth-child(even) figure,.wetlands-page .wc-feature:nth-child(even) .wc-copy{grid-column:auto;grid-row:auto}
+ .wetlands-page .wc-panorama-frame img{aspect-ratio:16/9;object-position:50% 55%}
+ .wetlands-page .wc-panorama-overlay h2{font-size:clamp(2.1rem,7vw,3.2rem)}
+ .wetlands-page .wc-panorama-overlay p{font-size:.68rem;margin-bottom:.45rem}
+ .wetlands-page .wc-help-grid{grid-template-columns:1fr;gap:1.4rem}
+ .wetlands-page .wc-help:not(:first-child){border-inline-start:0;border-top:1px solid var(--ph-border);padding:1.45rem 0 0}
+ .wetlands-page .wc-marker{border:0;border-radius:50%;padding:.2rem;background:#f4efe4}
+ .wetlands-page .wc-marker span{display:none}
+ .wetlands-page .wc-marker b{width:1.35rem;height:1.35rem;font-size:.78rem}
+ .wetlands-page .wc-watershed-key{grid-template-columns:1fr}
+}

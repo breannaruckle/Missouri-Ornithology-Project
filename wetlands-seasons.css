@@ -1,0 +1,172 @@
+/* Section 06 — scoped editorial seasons and accessible ecological calendar. */
+.wetlands-page .wetland-seasons {
+    background:var(--ph-ivory); color:var(--ph-ink); color-scheme:light;
+    --season-green:#36594e; --season-line:#aab8a8;
+    padding:clamp(3.4rem,6.4vw,7rem) var(--ph-gutter);
+}
+.wetlands-page .wetland-seasons-inner { max-width:83rem; margin-inline:auto; }
+.wetlands-page .wetland-seasons-kicker {
+    display:flex; align-items:center; gap:1.5rem; margin:0 0 .7rem;
+    font:650 clamp(.69rem,1.12vw,.95rem)/1.45 var(--ph-sans);
+    color:var(--season-green); letter-spacing:.16em;
+}
+.wetlands-page .wetland-seasons-kicker::after { content:""; height:1px; background:var(--season-line); flex:1; }
+.wetlands-page .wetland-seasons h2 {
+    margin:0 0 .65rem; color:var(--ph-ink);
+    font:400 clamp(2.6rem,5vw,4.8rem)/1.05 var(--ph-serif); letter-spacing:-.035em;
+}
+.wetlands-page .wetland-seasons-subtitle {
+    margin:0 0 clamp(1.7rem,3.1vw,3rem); max-width:71rem;
+    font:italic 400 clamp(1.15rem,2vw,1.7rem)/1.42 var(--ph-serif); color:var(--ph-dark-muted);
+}
+.wetlands-page .wetland-seasons-photo-credit {
+    font:400 .74rem/1.5 var(--ph-sans); color:var(--ph-dark-muted); margin:.4rem 0 0; overflow-wrap:anywhere;
+}
+body.wetlands-page main .wetland-seasons a { color:var(--season-green); text-decoration:underline; text-underline-offset:.18em; }
+.wetlands-page .wetland-seasons :is(a,summary,[tabindex="0"]):focus-visible {
+    outline:3px solid #526b43; outline-offset:3px;
+}
+.wetlands-page .wetland-season-location-note {
+    text-align:center; font:italic 400 .92rem/1.45 var(--ph-serif);
+    margin:1rem 0 0; color:var(--ph-dark-muted);
+}
+.wetlands-page .wetland-season-features {
+    display:grid; grid-template-columns:repeat(2,minmax(0,1fr));
+    gap:clamp(2.5rem,5vw,5rem) clamp(1.6rem,3.8vw,3.7rem);
+    border-top:1px solid var(--season-line);
+    margin-top:clamp(2.3rem,4vw,4rem); padding-top:clamp(1.8rem,3.4vw,3.4rem);
+}
+.wetlands-page .wetland-season-feature { min-width:0; }
+.wetlands-page .wetland-season-feature:nth-child(n+3) {
+    border-top:1px solid var(--season-line); padding-top:clamp(1.8rem,3vw,3rem);
+}
+.wetlands-page .wetland-season-feature-eyebrow {
+    color:var(--season-green); font:650 .83rem/1.5 var(--ph-sans); letter-spacing:.14em;
+    margin:0 0 .75rem;
+}
+.wetlands-page .wetland-season-feature figure { margin:0 0 1.05rem; }
+.wetlands-page .wetland-season-feature img { display:block; width:100%; aspect-ratio:16/9; height:auto; object-fit:cover; }
+.wetlands-page .wetland-season-feature h3 {
+    margin:0 0 .65rem; font:400 clamp(1.85rem,3vw,2.85rem)/1.13 var(--ph-serif); letter-spacing:-.025em;
+}
+.wetlands-page .wetland-season-feature-description {
+    margin:0 0 1rem; font:400 1rem/1.68 var(--ph-sans); color:var(--ph-dark-muted);
+}
+.wetlands-page .wetland-season-species {
+    margin:0; font:400 .87rem/1.6 var(--ph-sans); color:var(--ph-dark-muted);
+}
+.wetlands-page .wetland-season-species strong { color:var(--season-green); }
+.wetlands-page .wetland-season-guide-note {
+    margin:1.45rem 0 0; font:400 .78rem/1.5 var(--ph-sans); color:var(--ph-dark-muted);
+}
+.wetlands-page .wetland-year {
+    margin-top:clamp(3.5rem,6vw,6.6rem); padding-top:clamp(2.4rem,4.5vw,4.5rem);
+    border-top:1px solid var(--season-line);
+}
+.wetlands-page .wetland-year-heading {
+    margin:0 0 .35rem; font:400 clamp(2.4rem,4.1vw,4rem)/1.1 var(--ph-serif); letter-spacing:-.03em;
+}
+.wetlands-page .wetland-year-subtitle {
+    font:italic 400 clamp(1.1rem,1.9vw,1.5rem)/1.4 var(--ph-serif); color:var(--ph-dark-muted);
+    margin:0 0 1.6rem;
+}
+.wetlands-page .wetland-year-scroll {
+    position:relative; width:100%; max-width:100%; overflow-x:auto; overscroll-behavior-inline:contain;
+    scrollbar-color:#839078 var(--ph-stone); padding-bottom:.5rem;
+}
+.wetlands-page .wetland-year-table {
+    width:100%; min-width:880px; table-layout:fixed; border-collapse:separate; border-spacing:clamp(.2rem,.4vw,.4rem) .65rem;
+    font:400 .85rem/1.4 var(--ph-sans); text-align:left;
+}
+.wetlands-page .wetland-year-table col:first-child { width:24%; min-width:10rem; }
+.wetlands-page .wetland-year-table th,.wetlands-page .wetland-year-table td {
+    border:0; padding:0; background:transparent;
+}
+.wetlands-page .wetland-year-table thead th:not(:first-child) {
+    text-align:center; color:var(--ph-dark-muted); font:600 clamp(.72rem,1vw,.9rem)/1.3 var(--ph-sans);
+    padding-bottom:.35rem;
+}
+.wetlands-page .wetland-year-table thead th:first-child {
+    position:sticky; left:0; z-index:2; background:var(--ph-ivory);
+}
+.wetlands-page .wetland-year-table th[scope="row"] {
+    position:sticky; left:0; z-index:1; background:var(--ph-ivory);
+    font:400 clamp(.87rem,1.25vw,1.15rem)/1.35 var(--ph-sans); color:var(--ph-ink);
+    padding-right:.5rem;
+}
+.wetlands-page .wetland-year-table td .wetland-year-cell {
+    height:clamp(2.1rem,3.3vw,3rem); display:grid; place-items:center;
+    background:#e0ddd2; border:1px solid transparent;
+    color:#5b5e53; border-radius:2px;
+}
+.wetlands-page .wetland-year-table td[data-period="typical"] .wetland-year-cell {
+    background:var(--process); color:#fff; border-color:var(--process);
+}
+.wetlands-page .wetland-year-table td[data-period="possible"] .wetland-year-cell {
+    background:var(--process-soft); color:var(--ph-ink); border-color:rgba(63,65,55,.25);
+}
+.wetlands-page .wetland-year-mark { display:block; width:.55rem; height:.55rem; border-radius:50%; }
+.wetlands-page .wetland-year-table td[data-period="typical"] .wetland-year-mark { background:#fff; }
+.wetlands-page .wetland-year-table td[data-period="possible"] .wetland-year-mark { border:1.5px solid currentColor; }
+.wetlands-page .wetland-year-table td[data-period="outside"] .wetland-year-mark {
+    width:.4rem; height:1px; background:currentColor; border-radius:0;
+}
+.wetlands-page .wetland-year-legend {
+    display:flex; flex-wrap:wrap; align-items:center; gap:.65rem 1.5rem;
+    color:var(--ph-dark-muted); font:400 .85rem/1.4 var(--ph-sans); margin:1rem 0;
+}
+.wetlands-page .wetland-year-legend-item { display:inline-flex; gap:.45rem; align-items:center; }
+.wetlands-page .wetland-year-legend-swatch { width:1.75rem; height:1.5rem; display:grid; place-items:center; border-radius:2px; background:#e0ddd2; color:#5b5e53; }
+.wetlands-page .wetland-year-legend-swatch--typical { background:#436d60; }
+.wetlands-page .wetland-year-legend-swatch--typical .wetland-year-mark { background:#fff; }
+.wetlands-page .wetland-year-legend-swatch--possible { background:#bfd1c4; color:var(--ph-ink); }
+.wetlands-page .wetland-year-legend-swatch--possible .wetland-year-mark { border:1.5px solid currentColor; }
+.wetlands-page .wetland-year-legend-swatch--outside .wetland-year-mark { width:.4rem;height:1px;background:currentColor;border-radius:0; }
+.wetlands-page .wetland-year-note {
+    margin:1rem 0 .7rem; color:var(--ph-dark-muted); font:400 .92rem/1.55 var(--ph-sans);
+}
+.wetlands-page .wetland-year-mobile-hint { display:none; margin:0 0 .4rem; color:var(--ph-dark-muted); font:.78rem/1.45 var(--ph-sans); }
+.wetlands-page .wetland-year-sources {
+    margin-top:1.4rem; padding-top:.9rem; border-top:1px solid var(--season-line);
+    color:var(--ph-dark-muted); font:400 .82rem/1.6 var(--ph-sans);
+}
+.wetlands-page .wetland-year-sources summary { color:var(--season-green); font-weight:650; cursor:pointer; }
+.wetlands-page .wetland-year-sources li { margin:.4rem 0; }
+.wetlands-page .wetland-year-sr {
+    position:absolute; width:1px; height:1px; padding:0; margin:-1px; overflow:hidden;
+    clip:rect(0,0,0,0); white-space:nowrap; border:0;
+}
+@media(max-width:920px) {
+    .wetlands-page .wetland-year-mobile-hint { display:block; }
+}
+@media(max-width:650px) {
+    .wetlands-page .wetland-season-features { grid-template-columns:1fr; }
+    .wetlands-page .wetland-season-feature:nth-child(n+2) { border-top:1px solid var(--season-line); padding-top:2rem; }
+    .wetlands-page .wetland-year-table col:first-child { width:155px; }
+}
+
+/* Wetland editorial adaptations: same forest component values, new content only. */
+.wetlands-page .wetland-seasons-header { position:relative; isolation:isolate; }
+.wetlands-page .wetland-seasons-header h2 { max-width:65rem; }
+.wetlands-page .wetland-seasons-header .wetland-seasons-subtitle { margin-bottom:1rem; max-width:65rem; }
+.wetlands-page .wetland-seasons-deck { max-width:65rem; margin:0 0 1rem; color:var(--ph-dark-muted); font:400 1rem/1.68 var(--ph-sans); }
+.wetlands-page .wetland-season-features { margin-top:clamp(1.8rem,3vw,3rem); padding-top:0; border-top:0; }
+.wetlands-page .wetland-season-feature h3 { margin-top:.8rem; }
+.wetlands-page .wetland-season-feature h3 i { display:block; color:var(--season-green); font:italic 400 clamp(1.14rem,2vw,1.65rem)/1.38 var(--ph-serif); letter-spacing:0; margin-top:.27rem; }
+.wetlands-page .wetland-season-feature figure { margin-bottom:.6rem; }
+.wetlands-page .wetland-season-feature figcaption { color:var(--ph-dark-muted); font:400 .74rem/1.5 var(--ph-sans); margin-top:.45rem; overflow-wrap:anywhere; }
+.wetlands-page .wetland-season-feature[data-season="spring"] img { object-position:50% 61%; }
+.wetlands-page .wetland-season-feature[data-season="summer"] img { object-position:50% 71%; }
+.wetlands-page .wetland-season-feature[data-season="autumn"] img { object-position:50% 53%; }
+.wetlands-page .wetland-season-feature[data-season="winter"] img { object-position:50% 58%; }
+.wetlands-page .wetland-year-table { --process:#436d60; --process-soft:#bfd1c4; }
+.wetlands-page .wetland-year-table th[scope="row"] { overflow-wrap:normal; }
+.wetlands-page .wetland-year-legend-swatch--typical { color:white; }
+.wetlands-page .wetland-year-table caption { text-align:left; font:400 .88rem/1.5 var(--ph-sans); color:var(--ph-dark-muted); padding-bottom:.4rem; }
+.wetlands-page .wetland-year-explanation { margin:1.2rem 0 0; font:400 .85rem/1.62 var(--ph-sans); color:var(--ph-dark-muted); }
+.wetlands-page .wetland-year-explanation li { margin:.45rem 0; }
+.wetlands-page .wetland-year-sources a { overflow-wrap:anywhere; }
+@media(max-width:650px) {
+ .wetlands-page .wetland-season-feature h3 { margin-top:.6rem; }
+ .wetlands-page .wetland-year-table col:first-child { width:155px; }
+}
