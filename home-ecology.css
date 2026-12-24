@@ -39,6 +39,8 @@
 .eco-photo { margin: 0; min-width: 0; }
 .eco-photo img { display: block; width: 100%; height: auto; aspect-ratio: 16 / 9; object-fit: cover; border-radius: .3rem; }
 .eco-hero-photo img { aspect-ratio: 2 / 1; }
+/* Preserve the portrait original; focus the existing 16:9 frame on the flowers. */
+.eco-garden-photo img { object-position: center 82%; }
 .eco-photo figcaption { color: var(--ph-dark-muted); font-size: .75rem; margin-top: .35rem; line-height: 1.45; overflow-wrap: anywhere; }
 .home-ecology a { color: var(--eco-olive); text-underline-offset: .22em; }
 .home-ecology a:focus-visible { outline: 2px solid var(--eco-olive); outline-offset: 4px; }
