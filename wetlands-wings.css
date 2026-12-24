@@ -1,0 +1,121 @@
+/* Wetlands & Waterways — Section 05. The forest diversity typography and
+   prairie community editorial pairings, translated to the existing light palette. */
+.wetlands-page .wetlands-wings {
+    --wings-olive:#3d5233;
+    --wings-rule:#cccec0;
+    width:100%;
+    background:var(--ph-ivory);
+    color:var(--ph-ink);
+    color-scheme:light;
+    padding:clamp(3.2rem,6vw,6.8rem) var(--ph-gutter);
+    font:400 clamp(1rem,1.22vw,1.18rem)/1.58 var(--ph-sans);
+}
+.wetlands-page .wetlands-wings-inner { max-width:83rem;margin-inline:auto; }
+.wetlands-page .wetlands-wings-header { position:relative; isolation:isolate; }
+.wetlands-page .wetlands-wings-kicker {
+    display:flex;align-items:center;gap:clamp(.8rem,1.8vw,1.75rem);
+    color:var(--wings-olive);margin:0 0 .7rem;
+    font:650 clamp(.69rem,1.12vw,.95rem)/1.45 var(--ph-sans);
+    letter-spacing:.16em;text-transform:uppercase;
+}
+.wetlands-page .wetlands-wings-kicker::after { content:"";height:1px;flex:1 1 3rem;background:var(--wings-rule); }
+body.wetlands-page main .wetlands-wings h2 {
+    margin:0 0 .6rem;font:400 clamp(2.45rem,4.75vw,4.65rem)/1.05 var(--ph-serif);
+    letter-spacing:-.035em;color:var(--ph-ink);max-width:62rem;
+}
+.wetlands-page .wetlands-wings-lead {
+    margin:0 0 .95rem;font:italic 400 clamp(1.15rem,2vw,1.8rem)/1.4 var(--ph-serif);
+    max-width:55rem;color:var(--wings-olive);
+}
+.wetlands-page .wetlands-wings-deck {
+    max-width:53rem;color:var(--ph-dark-muted);font:400 clamp(1rem,1.22vw,1.18rem)/1.58 var(--ph-sans);
+}
+.wetlands-page .wings-reed-ornament {
+    position:absolute;right:0;bottom:0;width:clamp(8rem,20vw,17rem);height:auto;
+    max-height:100%;z-index:-1;opacity:.24;pointer-events:none;
+}
+.wetlands-page .wetlands-wings-header > :not(svg) { position:relative; }
+.wetlands-page .wetlands-wings-header .wetlands-wings-kicker { max-width:calc(100% - 14rem); }
+.wetlands-page .wings-composition {
+    border-top:1px solid var(--wings-rule);
+    margin-top:clamp(2.5rem,4.6vw,4.8rem);
+    padding-top:clamp(1.7rem,3.1vw,3.15rem);
+}
+body.wetlands-page main .wetlands-wings .wings-group-title {
+    display:flex;align-items:center;gap:clamp(.8rem,1.8vw,1.75rem);
+    margin:0 0 clamp(1.3rem,2.4vw,2.4rem);color:var(--wings-olive);
+    font:650 clamp(.72rem,1.2vw,1rem)/1.4 var(--ph-sans);
+    letter-spacing:.16em;text-transform:uppercase;
+}
+.wetlands-page .wings-group-title::after { content:"";height:1px;flex:1 1 3rem;background:var(--wings-rule); }
+.wetlands-page .wings-shallows {
+    display:grid;grid-template-columns:minmax(0,1.45fr) minmax(0,.8fr);
+    gap:clamp(1.5rem,3.2vw,3.5rem);align-items:start;
+}
+.wetlands-page .wetlands-wings figure { margin:0;min-width:0; }
+.wetlands-page .wetlands-wings img { display:block;width:100%;height:auto;object-fit:cover;border-radius:0; }
+.wetlands-page .wings-heron img { aspect-ratio:3/2;object-position:center; }
+.wetlands-page .wings-egret figure { max-width:23rem; }
+.wetlands-page .wings-egret img { aspect-ratio:4/5;object-position:center; }
+.wetlands-page .wetlands-wings figcaption { margin-top:.4rem;color:var(--ph-dark-muted);font:400 .72rem/1.5 var(--ph-sans);overflow-wrap:anywhere; }
+body.wetlands-page main .wetlands-wings :is(h4,.wings-species-title) {
+    margin:.8rem 0 .15rem;color:var(--ph-ink);
+    font:400 clamp(1.85rem,3vw,3rem)/1.1 var(--ph-serif);letter-spacing:-.025em;
+}
+body.wetlands-page main .wetlands-wings .wings-heron h4 { font:400 clamp(2rem,3.35vw,3.4rem)/1.1 var(--ph-serif); }
+.wetlands-page .wings-scientific { color:var(--wings-olive);margin:0 0 .6rem;font:italic 400 clamp(1rem,1.4vw,1.25rem)/1.3 var(--ph-serif); }
+.wetlands-page .wings-alt-name { font:500 .86rem/1.5 var(--ph-sans);color:var(--ph-dark-muted);margin-bottom:.5rem; }
+.wetlands-page .wings-species-copy { color:var(--ph-dark-muted);font:400 clamp(1rem,1.22vw,1.18rem)/1.58 var(--ph-sans);max-width:50rem; }
+.wetlands-page .wings-local { margin-top:.65rem;color:var(--ph-dark-muted);font:italic 400 clamp(1rem,1.4vw,1.25rem)/1.3 var(--ph-serif); }
+.wetlands-page .wings-local strong { font:650 .82rem/1.5 var(--ph-sans);color:var(--wings-olive);text-transform:uppercase;letter-spacing:.06em; }
+body.wetlands-page main .wetlands-wings a { color:var(--wings-olive);text-decoration:underline;text-underline-offset:.2em; }
+body.wetlands-page main .wetlands-wings :is(figcaption,.wings-reference) a { color:var(--ph-dark-muted); }
+.wetlands-page .wings-guide-links { margin-top:.75rem;font:650 .88rem/1.45 var(--ph-sans); }
+.wetlands-page .wings-ducks { display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(1.6rem,4vw,4rem);align-items:start; }
+.wetlands-page .wings-ducks img { aspect-ratio:16/10;object-position:center; }
+.wetlands-page .wings-connection { margin-top:clamp(1.6rem,3vw,3rem);padding:1rem 0 0;border-top:1px solid var(--wings-rule);max-width:65rem;color:var(--wings-olive);font:italic 400 clamp(1.15rem,2vw,1.65rem)/1.45 var(--ph-serif); }
+.wetlands-page .wings-reeds {
+    display:grid;grid-template-columns:repeat(4,minmax(0,1fr));
+    gap:clamp(1rem,2.4vw,2.5rem);align-items:start;
+}
+.wetlands-page .wings-reeds img { aspect-ratio:4/3;object-position:center; }
+.wetlands-page .wings-reeds .wings-wren img { aspect-ratio:4/3;object-fit:contain;background:#e8e5d9; }
+body.wetlands-page main .wetlands-wings .wings-reeds h4 { font:400 clamp(1.45rem,2.2vw,2.1rem)/1.1 var(--ph-serif); }
+.wetlands-page .wings-reference { border-top:1px solid var(--wings-rule);padding-top:1rem;margin-top:clamp(2rem,4vw,3.5rem);color:var(--ph-dark-muted);font:400 .9rem/1.7 var(--ph-sans); }
+.wetlands-page .wings-reference summary { color:var(--wings-olive);cursor:pointer;font:650 .9rem/1.55 var(--ph-sans); }
+.wetlands-page .wings-reference p { margin:.85rem 0;max-width:86ch; }
+.wetlands-page .wings-reference ul { padding-left:1.3rem; }
+.wetlands-page .wings-reference li { margin:.35rem 0; }
+.wetlands-page .wetlands-wings :is(a,summary):focus-visible { outline:2px solid var(--wings-olive);outline-offset:4px; }
+@media(max-width:1050px) {
+    .wetlands-page .wings-reeds { grid-template-columns:repeat(2,minmax(0,1fr)); }
+    .wetlands-page .wings-reed-ornament { width:11rem;opacity:.13; }
+    .wetlands-page .wetlands-wings-header .wetlands-wings-kicker { max-width:none; }
+}
+@media(max-width:800px) {
+    .wetlands-page .wings-shallows { grid-template-columns:minmax(0,1fr);gap:2rem; }
+    .wetlands-page .wings-egret { display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1fr);gap:1.25rem;align-items:center; }
+    .wetlands-page .wings-reed-ornament { display:none; }
+}
+@media(max-width:650px) {
+    .wetlands-page .wings-ducks,.wetlands-page .wings-reeds,.wetlands-page .wings-egret { grid-template-columns:minmax(0,1fr);gap:2rem; }
+    .wetlands-page .wings-egret { gap:.35rem; }
+    .wetlands-page .wings-egret figure { max-width:none; }
+    .wetlands-page .wings-reeds .wings-wren img { aspect-ratio:1;object-fit:contain; }
+    .wetlands-page .wetlands-wings-kicker,.wetlands-page .wings-group-title { letter-spacing:.1em!important; }
+}
+/* Equal substantial square studies preserve the full marked wren photograph
+   and avoid letterboxing in the four-species editorial register. */
+.wetlands-page .wings-reeds img { aspect-ratio:1; }
+.wetlands-page .wings-reeds .wings-wren img { aspect-ratio:1;object-fit:contain;background:transparent; }
+@media(min-width:1051px) {
+    .wetlands-page .wings-reeds figcaption { min-height:3.25em; }
+    .wetlands-page .wings-ducks figcaption { min-height:3em; }
+    .wetlands-page .wetlands-wings-header .wetlands-wings-lead { max-width:min(55rem,calc(100% - 15rem)); }
+    .wetlands-page .wetlands-wings-header .wetlands-wings-deck { max-width:min(53rem,calc(100% - 15rem)); }
+}
+@media(max-width:1050px) {
+    .wetlands-page .wings-reed-ornament { display:none; }
+}
+/* The sandpiper is left of centre in the source; preserve the entire bird. */
+.wetlands-page .wings-reeds .wings-species:nth-child(2) img { object-position:left center; }
