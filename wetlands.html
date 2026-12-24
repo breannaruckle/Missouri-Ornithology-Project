@@ -4,11 +4,14 @@
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width,initial-scale=1.0">
     <link rel="icon" type="image/png" href="images/icons/icon.png">
-    <title>Wetlands</title>
+    <title>Wetlands &amp; Waterways | Missouri Ornithology Project</title>
     <link rel="stylesheet" href="styles.css">
 
     <link href="https://fonts.googleapis.com/css2?family=Saira+Condensed:wght@400;700&family=Montserrat:wght@400&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="phase-one.css">
+    <link rel="stylesheet" href="wetlands-hero.css">
+    <link rel="stylesheet" href="wetlands-intro.css">
+    <link rel="stylesheet" href="wetlands-waters.css">
     <script src="site-nav.js" defer></script>
 </head>
 
@@ -20,42 +23,140 @@
     <div id="nav-placeholder"><nav class="nav-fallback" aria-label="Primary"><a href="index.html">Home</a><a href="guide.html">Bird Guide</a><a href="habitats.html">Habitats &amp; Seasons</a><a href="about.html">About</a></nav></div>
 </header>
 
-<main id="phase-main" class="content-card">
-
-<h2>Wetland Habitats</h2>
-
-<p>
-    Missouri’s wetlands include marshes, swamps, floodplains, and shallow edges of rivers and lakes, 
-    all defined by the presence of water for at least part of the year. These habitats are found 
-    throughout the state, especially along major river systems like the Missouri and Mississippi Rivers. 
-    Wetlands are highly productive ecosystems where water, soil, and plant life interact to create ideal 
-    conditions for a wide variety of organisms. Vegetation such as cattails, sedges, and aquatic plants 
-    provides both food and shelter, making wetlands some of the most biologically rich environments in 
-    Missouri.
-</p>
-
-<p>
-    Wetlands support an incredible diversity of wildlife, particularly birds that depend on water for feeding, 
-    nesting, and migration. Ducks, herons, egrets, and other waterfowl are commonly found in these 
-    habitats, along with shorebirds that forage along muddy edges. Many species rely on wetlands as 
-    critical stopover points during spring and fall migration, where they can rest and refuel. In 
-    addition to birds, wetlands are home to amphibians, fish, reptiles, and countless insects, all of 
-    which contribute to a complex and interconnected food web that supports life both in and around the water.
-</p>
-
-<p>
-    The importance of Missouri’s wetlands extends far beyond the wildlife they support. Wetlands act as natural 
-    filters, improving water quality by trapping pollutants and sediment before they reach larger bodies 
-    of water. They also play a key role in flood control by absorbing excess water during heavy rains 
-    and slowly releasing it over time. Despite their value, many wetlands have been lost due to 
-    development and land use changes, making conservation efforts essential. Protecting and restoring 
-    wetlands helps preserve biodiversity, maintain clean water systems, and ensure these vital 
-    ecosystems continue to benefit both wildlife and human communities.
-</p>
+<main id="phase-main" class="wetlands-main">
+    <!-- Section 01: Wetlands & Waterways immersive habitat hero. -->
+    <section class="wetlands-hero" aria-labelledby="wetlands-hero-title">
+        <picture>
+            <source media="(max-width: 760px)" srcset="images/wetlands-hero/mingo-wetland-mobile.webp">
+            <img class="wetlands-hero-photo" src="images/wetlands-hero/mingo-wetland.webp" width="2000" height="1500" alt="A wetland at Mingo National Wildlife Refuge, Missouri, with floating leaves, pale flowers, open water, and trees rising behind them." fetchpriority="high" decoding="async">
+        </picture>
+        <div class="wetlands-hero-inner">
+            <nav class="wetlands-breadcrumb" aria-label="Breadcrumb">
+                <ol>
+                    <li><a href="habitats.html">Habitats &amp; Seasons</a></li>
+                    <li><span aria-hidden="true">/</span><span aria-current="page">Wetlands &amp; Waterways</span></li>
+                </ol>
+            </nav>
+            <h1 id="wetlands-hero-title">Wetlands &amp;<br>Waterways</h1>
+            <p class="wetlands-hero-subtitle">Where water meets land, discover the diverse habitats that sustain Missouri's birds and shape the life around them.</p>
+        </div>
+        <p class="wetlands-hero-credit">Mingo National Wildlife Refuge, Missouri · <a href="https://www.fws.gov/media/wetland-mingo-national-wildlife-refuge">USFWS</a> · <a href="https://creativecommons.org/publicdomain/mark/1.0/">Public domain</a></p>
+    </section>
+    <!-- Section 02: Where Land and Water Meet. -->
+    <section class="wetlands-intro" aria-labelledby="wetlands-intro-title">
+        <div class="wetlands-intro-inner">
+            <header class="wetlands-intro-heading">
+                <p class="wetlands-intro-eyebrow">Understanding the habitat</p>
+                <h2 id="wetlands-intro-title">Where Land and Water Meet</h2>
+                <p class="wetlands-intro-lead">Shaped by the rise and fall of water, Missouri's wetlands sustain interconnected communities of plants, insects, fish and birds.</p>
+            </header>
+            <figure class="wetlands-intro-figure">
+                <img src="images/wetlands-intro/marsh-sunrise.webp" width="1400" height="1050" loading="lazy" decoding="async" alt="Golden-orange sunrise reflected in shallow marsh water, with stems and silhouetted trees on the horizon in Missouri.">
+                <figcaption>Missouri marsh at sunrise · <a href="https://www.fws.gov/media/marsh-sunrise">Doug Helmers / USFWS</a> · <a href="https://creativecommons.org/publicdomain/mark/1.0/">Public domain</a> · cropped for display</figcaption>
+            </figure>
+            <div class="wetlands-intro-columns">
+                <article>
+                    <h3>What Makes a Wetland?</h3>
+                    <p>Wetlands form where surface water or groundwater saturates the soil long enough to favor water-adapted vegetation. Some are flooded year-round; others may look dry during part of the year.</p>
+                </article>
+                <article>
+                    <h3>An Ecosystem Shaped by Water</h3>
+                    <p>The depth, timing and duration of flooding influence which plants and animals can thrive. Rivers and streams connect many wetlands to their surrounding watersheds, carrying nutrients and organic matter. These connected waterways are not necessarily wetlands themselves.</p>
+                </article>
+                <article>
+                    <h3>Why These Habitats Matter</h3>
+                    <p>Wetlands can slow floodwaters and improve water quality by trapping sediment and some pollutants. Their plants and aquatic life provide birds with food, shelter and places to breed or rest during migration.</p>
+                </article>
+            </div>
+            <div class="wetlands-loss">
+                <header class="wetlands-loss-heading">
+                    <p class="wetlands-intro-eyebrow">A landscape transformed</p>
+                    <h3>Missouri’s Wetland Loss</h3>
+                    <p>Drainage, agricultural conversion and changes to river floodplains have greatly reduced Missouri's wetland habitat. Protecting remaining wetlands and restoring degraded habitats helps recover ecological functions.</p>
+                </header>
+                <div class="wetlands-loss-layout">
+                    <div class="wetlands-loss-acreage">
+                        <p class="wetlands-loss-number">4.8 million acres</p>
+                        <p>Estimated original wetland extent</p>
+                    </div>
+                    <figure class="wetlands-loss-chart" aria-labelledby="wetlands-loss-chart-caption">
+                        <div class="wetlands-loss-bars" aria-hidden="true">
+                            <div class="wetlands-loss-label"><span>Historical wetland extent</span><strong>100%</strong></div>
+                            <div class="wetlands-loss-track"><span class="wetlands-loss-full"></span></div>
+                            <div class="wetlands-loss-label"><span>Estimated extent remaining</span><strong>13–15%</strong></div>
+                            <div class="wetlands-loss-track"><span class="wetlands-loss-solid"></span><span class="wetlands-loss-pattern"></span></div>
+                        </div>
+                        <figcaption id="wetlands-loss-chart-caption">Historical extent = 100%; an estimated 13–15% remains. Solid fill represents 13%; diagonal hatching extends to 15%. Source: <a href="https://mdc.mo.gov/sites/default/files/2024-03/CCS.pdf#page=280">Missouri Comprehensive Conservation Strategy, p. 279</a>.</figcaption>
+                    </figure>
+                    <div class="wetlands-loss-birds">
+                        <p class="wetlands-loss-number">110 bird species</p>
+                        <p>According to MDC, 110 bird species that regularly nest in or migrate through Missouri rely on wetlands during part of their lives.</p>
+                    </div>
+                </div>
+            </div>
+            <details class="wetlands-intro-references">
+                <summary>Scientific references and geographic context</summary>
+                <p>The statewide acreage and bird-dependence figures are estimates reported in MDC’s conservation strategy (printed page 279; also reported in its 2015 State Wildlife Action Plan), not a new statewide census. The comparison uses the historical extent as its baseline and does not claim an exact remaining acreage. The strategy discusses bottomland forests and wet prairies separately in its habitat chapters; wetlands and adjoining rivers, streams and lakes are ecologically connected but are not interchangeable habitat categories.</p>
+                <ul>
+                    <li><a href="https://mdc.mo.gov/discover-nature/habitats/wetlands">Missouri Department of Conservation — Wetlands</a>: definitions, natural communities and geographic distribution.</li>
+                    <li><a href="https://mdc.mo.gov/your-property/improve-your-property/habitat-management/wetland-management">Missouri Department of Conservation — Wetland Management</a>: hydrology, water quality, flood storage and restoration.</li>
+                    <li><a href="https://mdc.mo.gov/sites/default/files/2024-03/CCS.pdf#page=280">Missouri Comprehensive Conservation Strategy, p. 279</a>: historical acreage, remaining extent, bird dependence and watershed connections.</li>
+                </ul>
+            </details>
+        </div>
+    </section>
+    <!-- Section 03: Missouri's Waters. -->
+    <section class="wetlands-waters" aria-labelledby="wetlands-waters-title">
+    <div class="wetlands-waters-inner">
+        <header><p class="wetlands-waters-eyebrow">A diversity of aquatic habitats</p>
+        <h2 id="wetlands-waters-title">Missouri’s Waters</h2>
+        <p class="wetlands-waters-lead">From shallow marshes to wooded swamps and flowing rivers, Missouri’s waters create a mosaic of habitats for birds.</p></header>
+        <div class="wetlands-waters-features"><article class="wetlands-waters-feature">
+ <figure class="wetlands-waters-landscape"><img src="images/wetlands-waters/mingo-marsh.webp" width="1000" height="664" loading="lazy" decoding="async" alt="Great Blue Heron standing in shallow water in a marsh with snow-dusted vegetation."><figcaption>Mingo NWR, Missouri · Great Blue Heron in marsh · <a href="https://www.fws.gov/media/great-blue-heron-marsh">Alyssa Lu / USFWS</a> · <a href="https://creativecommons.org/publicdomain/mark/1.0/">Public domain</a> · converted/cropped for display</figcaption></figure>
+ <div class="wetlands-waters-copy">
+ <p class="wetlands-waters-overline">01 / SHALLOW WATER</p><h3>Marshes &amp; Seasonal Wetlands</h3>
+ <p>Shallow water and emergent vegetation provide concealment, while seasonal drawdown may reveal food-rich mudflats.</p>
+ <dl class="wetlands-waters-vegetation"><dt>Representative vegetation</dt><dd>Cattails · Bulrushes · Sedges</dd></dl>
+ <figure class="wetlands-waters-bird"><img src="images/wetlands-waters/sora.webp" width="600" height="431" loading="lazy" decoding="async" alt="Sora with a yellow bill amid marsh stems."><div><p class="waters-representative">Representative species:</p><h4>Sora · Least Bittern</h4><p>Sora slips between marsh stems; Least Bittern stalks small prey among emergent plants.</p></div><figcaption>Sora pictured · location not confirmed · <a href="https://www.fws.gov/media/sora-wetlands">Tom Koerner / USFWS</a> · <a href="https://creativecommons.org/publicdomain/mark/1.0/">Public domain</a></figcaption></figure>
+ </div></article><article class="wetlands-waters-feature">
+ <figure class="wetlands-waters-landscape"><img src="images/wetlands-waters/mingo-cypress.webp" width="1280" height="960" loading="lazy" decoding="async" alt="Bald cypress trunks with flared bases in a wooded wetland."><figcaption>Mingo NWR, Missouri · <a href="https://commons.wikimedia.org/wiki/File:Bald_Cypress_Trees_(20743193769).jpg">USFWS Midwest</a> · <a href="https://creativecommons.org/licenses/by/2.0/">CC BY 2.0</a> · resized/cropped for display</figcaption></figure>
+ <div class="wetlands-waters-copy">
+ <p class="wetlands-waters-overline">02 / WOODED WETLANDS</p><h3>Forested &amp; Shrub Swamps</h3>
+ <p>In ground subject to periodic or sustained saturation, trees and shrubs create protected water edges, nesting sites and hunting cover.</p>
+ <dl class="wetlands-waters-vegetation"><dt>Representative vegetation</dt><dd>Bald cypress · Buttonbush</dd></dl>
+ <figure class="wetlands-waters-bird"><img src="images/wetlands-waters/hooded-merganser.webp" width="720" height="480" loading="lazy" decoding="async" alt="Male Hooded Merganser floating on blue water."><div><p class="waters-representative">Representative species:</p><h4>Hooded Merganser · Green Heron</h4><p>Hooded Merganser nests in cavities near water; Green Heron hunts at wooded water edges.</p></div><figcaption>Hooded Merganser pictured · location unspecified · <a href="https://www.fws.gov/media/hooded-merganser-1">Dave Menke / USFWS</a> · <a href="https://creativecommons.org/publicdomain/mark/1.0/">Public domain</a></figcaption></figure>
+ </div></article><article class="wetlands-waters-feature">
+ <figure class="wetlands-waters-landscape"><img src="images/wetlands-waters/current-river.webp" width="1000" height="665" loading="lazy" decoding="async" alt="Current River sweeping between forested banks viewed from above."><figcaption>Current River, Missouri · <a href="https://commons.wikimedia.org/wiki/File:Current_River,_Missouri.jpg">Michael Gäbler</a> · <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a> · converted/cropped for display</figcaption></figure>
+ <div class="wetlands-waters-copy">
+ <p class="wetlands-waters-overline">03 / FLOWING WATER</p><h3>Rivers &amp; Streams</h3>
+ <p>Flowing water shapes banks, sandbars and gravel bars. Vegetation along channels connects the food webs of land and water.</p>
+ <dl class="wetlands-waters-vegetation"><dt>Representative vegetation</dt><dd>Willows · Sycamore</dd></dl>
+ <figure class="wetlands-waters-bird"><img src="images/wetlands-waters/belted-kingfisher.webp" width="600" height="422" loading="lazy" decoding="async" alt="Female Belted Kingfisher perched among bare branches, showing a rusty breast band."><div><p class="waters-representative">Representative species:</p><h4>Belted Kingfisher · Spotted Sandpiper</h4><p>Belted Kingfisher dives for fish; Spotted Sandpiper searches exposed banks for prey.</p></div><figcaption>Belted Kingfisher pictured · location not confirmed · <a href="https://www.fws.gov/media/belted-kingfisher-4">Jake Bonello</a> · <a href="https://creativecommons.org/publicdomain/mark/1.0/">Public domain</a></figcaption></figure>
+ </div></article><article class="wetlands-waters-feature">
+ <figure class="wetlands-waters-landscape"><img src="images/wetlands-waters/cuivre-lake.webp" width="1000" height="667" loading="lazy" decoding="async" alt="Lake with rippled open water and a forested shoreline under blue sky."><figcaption>Cuivre River State Park, Missouri · <a href="https://commons.wikimedia.org/wiki/File:Gfp-missouri-cuivre-river-state-park-lake-landscape.jpg">Yinan Chen</a> · <a href="https://web.archive.org/web/20230926203737/https://creativecommons.org/licenses/publicdomain/">Public-domain dedication</a> · converted/cropped for display</figcaption></figure>
+ <div class="wetlands-waters-copy">
+ <p class="wetlands-waters-overline">04 / OPEN WATER</p><h3>Lakes, Ponds &amp; Reservoirs</h3>
+ <p>Standing water offers open-water feeding areas and vegetated shorelines. Constructed reservoirs can provide habitat but are distinct from natural wetlands.</p>
+ <dl class="wetlands-waters-vegetation"><dt>Representative vegetation</dt><dd>Submerged aquatic plants · Shoreline vegetation</dd></dl>
+ <figure class="wetlands-waters-bird"><img src="images/wetlands-waters/pied-billed-grebe.webp" width="720" height="480" loading="lazy" decoding="async" alt="Pied-billed Grebe swimming on rippled water with reflected gold light."><div><p class="waters-representative">Representative species:</p><h4>Pied-billed Grebe · American Coot</h4><p>Pied-billed Grebe dives for prey; American Coot eats aquatic vegetation and small animals.</p></div><figcaption>Pied-billed Grebe pictured · Bandon Marsh NWR, Oregon · <a href="https://www.fws.gov/media/pied-billed-grebe-4">Peter Pearsall / USFWS</a> · <a href="https://creativecommons.org/publicdomain/mark/1.0/">Public domain</a></figcaption></figure>
+ </div></article></div>
+        <p class="wetlands-waters-context">These are representative habitat groups, not an exhaustive classification. Open water is not necessarily wetland habitat. Missouri also has groundwater-fed fens and seeps. <a href="forests.html">Bottomland forests</a> and <a href="prairies.html">Wet prairies</a> overlap with wetlands and are explored on the other habitat pages.</p>
+        <div class="wetlands-waters-destinations"><p class="wetlands-waters-eyebrow">Experience the wetlands</p>
+        <h3>Missouri’s Living Waters</h3><div class="wetlands-waters-cards"><article class="wetlands-waters-card"><figure class=""><img src="images/wetlands-waters/loess-bluffs.webp" width="1000" height="487" loading="lazy" decoding="async" alt="Large flock of mostly Snow Geese gathered in the refuge wetlands."><figcaption>Loess Bluffs NWR, Missouri · <a href="https://www.fws.gov/media/geese-loess-bluffs-national-wildlife-refuge">Bill O’Brian / USFWS</a> · <a href="https://creativecommons.org/publicdomain/mark/1.0/">Public domain</a> · resized/cropped for display</figcaption></figure><div class="waters-destination-copy"><h4>Loess Bluffs NWR</h4><p class="waters-location">Northwest Missouri</p><p>Managed wetlands give migrating waterfowl, including Snow Geese, places to feed and rest.</p><a href="https://www.fws.gov/locations/loess-bluffs-national-wildlife-refuge" aria-label="Official site information: Loess Bluffs National Wildlife Refuge">Official site information <span aria-hidden="true">→</span></a></div></article><article class="wetlands-waters-card"><figure class=""><img src="images/wetlands-waters/swan-scenic.webp" width="1000" height="667" loading="lazy" decoding="async" alt="Quiet water bordered by autumn-colored trees at Swan Lake refuge."><figcaption>Swan Lake NWR, Missouri · <a href="https://www.fws.gov/media/swan-lake-scenic-1">Steve Hillebrand / USFWS</a> · <a href="https://creativecommons.org/publicdomain/mark/1.0/">Public domain</a> · resized/cropped for display</figcaption></figure><div class="waters-destination-copy"><h4>Swan Lake NWR</h4><p class="waters-location">North-central Missouri</p><p>Wetland management supports migratory waterfowl and shorebirds.</p><a href="https://www.fws.gov/locations/swan-lake-national-wildlife-refuge" aria-label="Official site information: Swan Lake National Wildlife Refuge">Official site information <span aria-hidden="true">→</span></a></div></article><article class="wetlands-waters-card"><figure class=""><img class="waters-aerial" src="images/wetlands-waters/jameson-aerial.webp" width="1134" height="1440" loading="lazy" decoding="async" alt="Aerial view of the winding muddy Missouri River and forested floodplain."><figcaption>Jameson Island, Missouri · <a href="https://www.fws.gov/media/aerial-jameson-island-big-muddy">Steve Hillebrand / USFWS</a> · <a href="https://creativecommons.org/publicdomain/mark/1.0/">Public domain</a> · resized/cropped for display</figcaption></figure><div class="waters-destination-copy"><h4>Big Muddy NFWR</h4><p class="waters-location">Missouri River floodplain</p><p>Restoration of floodplain habitats and side channels connects land and flowing water.</p><a href="https://www.fws.gov/locations/big-muddy-national-fish-and-wildlife-refuge" aria-label="Official site information: Big Muddy National Fish and Wildlife Refuge">Official site information <span aria-hidden="true">→</span></a></div></article></div></div>
+        <details class="wetlands-waters-references"><summary>Scientific references and photographic context</summary>
+        <p>Representative species are not exclusive to these habitats. The marsh photograph shows a Great Blue Heron in a wetland at Mingo NWR; it illustrates the habitat rather than adding a species profile. Current River and Cuivre River State Park illustrate connected aquatic habitats, not necessarily wetlands. The representative bird images illustrate the species, not necessarily Missouri occurrences; the Sora and Belted Kingfisher source records associate them with refuges in Wyoming and the Pacific Northwest, but their exact capture locations are not confirmed. The Hooded Merganser's capture site is not supplied. The grebe was photographed in Oregon.</p>
+        <ul><li><a href="https://mdc.mo.gov/discover-nature/habitats/wetlands">MDC — Wetlands</a></li><li><a href="https://mdc.mo.gov/discover-nature/habitats/rivers-streams">MDC — Rivers and Streams</a></li><li><a href="https://mdc.mo.gov/discover-nature/habitats/stream-edges">MDC — Stream Edges</a></li><li><a href="https://mdc.mo.gov/discover-nature/habitats/built-environments/lakes-ponds-reservoirs">MDC — Lakes, Ponds, and Reservoirs</a></li></ul>
+        <p><strong>MDC species profiles:</strong> <a href="https://mdc.mo.gov/discover-nature/field-guide/sora">Sora</a> · <a href="https://mdc.mo.gov/discover-nature/field-guide/least-bittern">Least Bittern</a> · <a href="https://mdc.mo.gov/discover-nature/field-guide/hooded-merganser">Hooded Merganser</a> · <a href="https://mdc.mo.gov/discover-nature/field-guide/green-heron">Green Heron</a> · <a href="https://mdc.mo.gov/discover-nature/field-guide/belted-kingfisher">Belted Kingfisher</a> · <a href="https://mdc.mo.gov/discover-nature/field-guide/spotted-sandpiper">Spotted Sandpiper</a> · <a href="https://mdc.mo.gov/discover-nature/field-guide/pied-billed-grebe">Pied-billed Grebe</a> · <a href="https://mdc.mo.gov/discover-nature/field-guide/american-coot">American Coot</a>.</p>
+        <p>Destination descriptions are based on the three linked USFWS refuge pages. Image licenses and sources appear with each photograph; all derivative details are recorded in IMAGE_CREDITS.md.</p>
+        </details>
+    </div></section>
+    <!-- Preserve remaining legacy content until later approved checkpoints. -->
+    <div class="wetlands-existing-content">
+        <div class="content-card">
 
 <section class="content-card sources-box">
 
-<h3>Wetland Conservation Efforts in Missouri</h3>
+<h2>Wetland Conservation Efforts in Missouri</h2>
 
 <p>
     Wetlands in Missouri have experienced significant loss due to agriculture, development, and changes 
@@ -135,6 +236,8 @@ Conservation efforts in this area focus on water level management, habitat resto
 
 </section>
 
+        </div>
+    </div>
 </main>
 
 <footer>
