@@ -44,15 +44,9 @@
     margin-inline: auto;
 }
 .prairies-page .prairies-breadcrumb {
-    display: inline-block;
-    max-width: 100%;
     margin-bottom: clamp(1.25rem, 2.8vw, 2.65rem);
-    padding-bottom: .8rem;
-    border-bottom: 2px solid var(--prairie-gold);
     color: var(--ph-ivory);
-    font: 650 clamp(.75rem, 1.14vw, 1rem)/1.5 var(--ph-sans);
-    text-transform: uppercase;
-    letter-spacing: .13em;
+    font: 400 clamp(.82rem, 1.2vw, 1.04rem)/1.5 var(--ph-sans);
 }
 .prairies-page .prairies-breadcrumb ol {
     display: flex;
@@ -76,8 +70,8 @@ body.prairies-page main .prairies-breadcrumb a {
     letter-spacing: -.045em;
 }
 .prairies-page .prairies-hero-subtitle {
-    max-width: min(43rem, 47vw);
-    font: italic 400 clamp(1.15rem, 2.02vw, 1.84rem)/1.36 var(--ph-serif);
+    max-width: 43rem;
+    font: 400 clamp(1.15rem, 2.02vw, 1.84rem)/1.36 var(--ph-serif);
     color: var(--ph-ivory);
 }
 .prairies-page .prairies-hero-credit {
@@ -98,13 +92,8 @@ body.prairies-page main .prairies-hero-credit a {
     outline: 2px solid var(--ph-ivory);
     outline-offset: 4px;
 }
-.prairies-page .prairies-existing-content {
-    display: flow-root;
-    background: var(--ph-stone);
-    /* Preserve the original educational card until its designated sections are rebuilt. */
-}
 @media (max-width: 1050px) {
-    .prairies-page .prairies-hero-subtitle { max-width: min(36rem, 62vw); }
+    .prairies-page .prairies-hero-subtitle { max-width: 36rem; }
     .prairies-page .prairies-hero::before {
         background: linear-gradient(90deg, rgba(10,13,10,.86), rgba(10,13,10,.73) 64%, rgba(10,13,10,.12) 100%);
     }
@@ -112,8 +101,8 @@ body.prairies-page main .prairies-hero-credit a {
 @media (max-width: 760px) {
     .prairies-page .prairies-hero {
         align-items: flex-start;
-        min-height: max(36rem, calc(100svh - var(--ph-header) - 1.75rem));
-        padding: clamp(3rem, 12vh, 6rem) var(--ph-gutter) 5rem;
+        min-height: max(34rem, calc(100svh - var(--ph-header) - 1.75rem));
+        padding: clamp(3rem, 12vh, 6rem) var(--ph-gutter) 4.5rem;
     }
     .prairies-page .prairies-hero-photo { object-position: 55% 61%; }
     .prairies-page .prairies-hero::before {
@@ -127,5 +116,5 @@ body.prairies-page main .prairies-hero-credit a {
         max-width: 27rem;
         font-size: clamp(1.15rem, 4.9vw, 1.55rem);
     }
-    .prairies-page .prairies-breadcrumb { font-size: .76rem; letter-spacing: .08em; }
+    .prairies-page .prairies-breadcrumb { font-size: .79rem; }
 }

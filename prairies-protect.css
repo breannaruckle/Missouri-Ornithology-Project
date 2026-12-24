@@ -1,0 +1,45 @@
+/* Prairies & Grasslands — Section 05: compact conservation editorial feature. */
+body.prairies-page main .prairie-protect { background:var(--ph-stone); color:var(--ph-ink); color-scheme:light; padding:clamp(3.3rem,5vw,5.75rem) var(--ph-gutter); --pp-olive:#384b2e; --pp-rule:#a5a784; }
+.prairies-page .pp-inner { max-width:83rem; margin-inline:auto; }
+.prairies-page .prairie-protect h2,.prairies-page .prairie-protect h3,.prairies-page .prairie-protect h4 { font-family:var(--ph-serif); font-weight:400; line-height:1.14; color:var(--pp-olive); margin:0 0 .6rem; }
+.prairies-page .prairie-protect h2 { font-size:clamp(2.45rem,4.8vw,4.35rem); letter-spacing:-.025em; text-align:center; }
+.prairies-page .prairie-protect h3 { font-size:clamp(1.8rem,3.05vw,2.9rem); }
+.prairies-page .prairie-protect h4 { font-size:clamp(1.35rem,1.95vw,1.85rem); }
+.prairies-page .prairie-protect p { color:var(--ph-dark-muted); font:400 clamp(.98rem,1.16vw,1.1rem)/1.61 var(--ph-sans); margin:0 0 .8rem; }
+.prairies-page .prairie-protect .pp-kicker { color:var(--pp-olive); font:700 .78rem/1.5 var(--ph-sans); letter-spacing:.13em; text-transform:uppercase; text-align:center; margin:0 0 .8rem; }
+.prairies-page .prairie-protect .pp-lead { font:italic 400 clamp(1.12rem,1.8vw,1.45rem)/1.45 var(--ph-serif); max-width:64rem; margin:0 auto 1.7rem; text-align:center; }
+.prairies-page .pp-challenges-heading { text-align:center; margin-bottom:1.25rem!important; font-size:clamp(1.5rem,2.1vw,2rem)!important; }
+.prairies-page .pp-grid { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:clamp(1rem,2.1vw,2.2rem); align-items:start; }
+.prairies-page .pp-grid article { min-width:0; }
+.prairies-page .prairie-protect figure { margin:0; min-width:0; }
+.prairies-page .pp-grid figure img { display:block; width:100%; height:auto; aspect-ratio:16/10; object-fit:cover; }
+.prairies-page .pp-grid figure { margin-bottom:.8rem; }
+.prairies-page .pp-grid .pp-bird-image { aspect-ratio:4/3; object-fit:cover; }
+.prairies-page .pp-grid .pp-sandpiper { object-position:center 33%; }
+.prairies-page .pp-grid .pp-bobolink { object-position:center 43%; }
+.prairies-page .prairie-protect .pp-credit { color:var(--ph-dark-muted); font:400 .72rem/1.48 var(--ph-sans); margin:.4rem 0 0; overflow-wrap:anywhere; }
+body.prairies-page main .prairie-protect a { color:var(--pp-olive); text-decoration:underline; text-underline-offset:.18em; }
+body.prairies-page main .prairie-protect :is(a,summary):focus-visible { outline:2px solid #465a32; outline-offset:4px; }
+.prairies-page .pp-part { margin-top:clamp(2.5rem,4.4vw,4.2rem); padding-top:clamp(2.25rem,3.5vw,3.5rem); border-top:1px solid var(--pp-rule); }
+.prairies-page .pp-mosaic h3 { text-align:center; }
+.prairies-page .pp-mosaic-text { max-width:66rem; margin:0 auto 1.5rem!important; text-align:center; }
+.prairies-page .pp-vegetation { margin:0 0 clamp(1.4rem,2.3vw,2.25rem)!important; }
+.prairies-page .pp-vegetation img { display:block; width:100%; height:auto; }
+.prairies-page .pp-zone-labels { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:clamp(.4rem,1.3vw,1.1rem); text-align:center; }
+.prairies-page .pp-zone-labels span { color:var(--pp-olive); font:600 clamp(.77rem,1.3vw,1.15rem)/1.25 var(--ph-serif); border-top:1px solid #7e8a58; padding-top:.55rem; }
+.prairies-page .prairie-protect .pp-mosaic-note { color:var(--ph-dark-muted); font:italic .91rem/1.48 var(--ph-serif); text-align:center; margin:.5rem 0 0; }
+.prairies-page .pp-spotlight { display:grid; grid-template-columns:minmax(0,.95fr) minmax(0,1.05fr); align-items:center; gap:clamp(1.5rem,3vw,3rem); }
+.prairies-page .pp-spotlight h3 { margin-bottom:.8rem; font-size:clamp(2rem,3.3vw,3.25rem); }
+.prairies-page .pp-spotlight img { width:100%; height:auto; display:block; }
+.prairies-page .prairie-protect .pp-status { color:var(--pp-olive); font:700 1rem/1.4 var(--ph-serif); margin:.7rem 0 .8rem; }
+.prairies-page .pp-sources { border-block:1px solid var(--pp-rule); padding:1rem 0; margin-top:clamp(1.7rem,3vw,3rem); color:var(--ph-dark-muted); font:400 .9rem/1.65 var(--ph-sans); }
+.prairies-page .pp-sources summary { color:var(--pp-olive); cursor:pointer; font-weight:650; }
+.prairies-page .pp-sources ul { padding-left:1.3rem; margin:1rem 0; }
+@media(max-width:850px) { .prairies-page .pp-grid { gap:1rem; } .prairies-page .pp-spotlight { grid-template-columns:minmax(0,1fr); } }
+@media(max-width:650px) {
+ .prairies-page .pp-grid { grid-template-columns:minmax(0,1fr); gap:1.65rem; }
+ .prairies-page .pp-zone-labels { align-items:stretch; gap:.4rem; }
+ .prairies-page .pp-zone-labels span { font-size:clamp(.72rem,2.75vw,.92rem); }
+ .prairies-page .pp-grid figure img { aspect-ratio:16/10; }
+ .prairies-page .pp-grid .pp-bird-image { aspect-ratio:4/3; }
+}
