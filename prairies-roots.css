@@ -1,0 +1,78 @@
+/* Section 04 — Beneath the Prairie. Scoped to the prairie landing page. */
+body.prairies-page main .prairie-roots { --pr-olive:#3e502b; --pr-rule:#aaa78d; color:var(--ph-ink); background:var(--ph-stone); color-scheme:light; padding:clamp(3.7rem,6.5vw,7rem) var(--ph-gutter); }
+.prairies-page .pr-inner { max-width:83rem; margin-inline:auto; }
+.prairies-page .prairie-roots h2,.prairies-page .prairie-roots h3,.prairies-page .prairie-roots h4 { color:#30452a; font-family:var(--ph-serif); font-weight:400; line-height:1.09; margin:0 0 .7rem; }
+.prairies-page .prairie-roots h2 { font-size:clamp(2.55rem,5.2vw,4.9rem); letter-spacing:-.035em; }
+.prairies-page .prairie-roots h3 { font-size:clamp(1.8rem,3.1vw,3rem); }
+.prairies-page .prairie-roots h4 { font-size:clamp(1.15rem,1.65vw,1.55rem); }
+.prairies-page .prairie-roots p { color:var(--ph-dark-muted); font:400 clamp(.98rem,1.12vw,1.1rem)/1.65 var(--ph-sans); margin:0 0 .9rem; }
+.prairies-page .prairie-roots .pr-kicker { color:var(--pr-olive); font:700 .79rem/1.45 var(--ph-sans); letter-spacing:.13em; text-transform:uppercase; display:flex; align-items:center; gap:1rem; margin:0 0 .8rem; }
+.prairies-page .pr-kicker::after { content:""; flex:1; background:var(--pr-rule); height:1px; }
+.prairies-page .prairie-roots .pr-lead { font:italic 400 clamp(1.16rem,2vw,1.65rem)/1.42 var(--ph-serif); max-width:66rem; margin:0 0 clamp(1.5rem,3vw,3rem); }
+.prairies-page .pr-exhibit { display:grid; grid-template-columns:minmax(0,1.5fr) minmax(0,1fr); align-items:start; gap:clamp(1.6rem,3.2vw,3.4rem); }
+.prairies-page .prairie-roots figure { margin:0; min-width:0; }
+.prairies-page .pr-art { position:relative; isolation:isolate; overflow:hidden; }
+.prairies-page .pr-art>img { display:block; width:100%; height:auto; }
+.prairies-page .pr-region { position:absolute; left:0; right:0; top:50%; height:50%; border-block:2px solid rgba(255,246,215,.88); background:rgba(248,237,205,.06); pointer-events:none; }
+.prairies-page .pr-art[data-pr-active="above"] .pr-region { top:0; height:21%; }
+.prairies-page .pr-art[data-pr-active="among"] .pr-region { top:21%; height:22%; }
+.prairies-page .pr-art[data-pr-active="ground"] .pr-region { top:43%; height:7%; }
+.prairies-page .pr-hotspots { position:absolute; inset:0; pointer-events:none; }
+.prairies-page .pr-hotspot-button,.prairies-page .pr-control-button { font:600 .85rem/1.25 var(--ph-sans); cursor:pointer; color:#293b24; border:1px solid #898d69; background:#f7f2e4; display:flex; align-items:center; gap:.55rem; padding:.5rem .75rem; text-align:left; min-height:44px; border-radius:3px; }
+.prairies-page .pr-hotspot-button { pointer-events:auto; position:absolute; left:clamp(.4rem,1.2vw,1rem); transform:translateY(-50%); box-shadow:0 1px 3px #1b231a30; }
+.prairies-page .pr-hotspot-button[data-pr-zone="above"] { top:8%; }
+.prairies-page .pr-hotspot-button[data-pr-zone="among"] { top:29%; }
+.prairies-page .pr-hotspot-button[data-pr-zone="ground"] { top:47%; }
+.prairies-page .pr-hotspot-button[data-pr-zone="surface"] { top:73%; }
+.prairies-page .pr-num { display:grid; place-items:center; width:1.8rem; height:1.8rem; flex:none; border-radius:50%; background:var(--pr-olive); color:#fffdf3; font:700 .75rem/1 var(--ph-sans); }
+.prairies-page .prairie-roots button[aria-pressed="true"] { background:var(--pr-olive); border-color:var(--pr-olive); color:#fffdf3; }
+.prairies-page .prairie-roots button[aria-pressed="true"] .pr-num { background:#fffdf3; color:var(--pr-olive); }
+.prairies-page .prairie-roots button:hover:not([aria-pressed="true"]) { background:#e0ddc5; }
+.prairies-page .prairie-roots :is(button,a,summary):focus-visible { outline:3px solid #4b582b; outline-offset:3px; }
+.prairies-page .pr-art button:focus-visible { outline:3px solid #fffdf3; outline-offset:2px; }
+.prairies-page .prairie-roots .pr-instruction { font:700 .78rem/1.4 var(--ph-sans); text-transform:uppercase; letter-spacing:.10em; color:var(--pr-olive); margin-bottom:.65rem; }
+.prairies-page .pr-controls { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:.55rem; margin-bottom:1.8rem; }
+.prairies-page .pr-panels { display:grid; grid-template-columns:minmax(0,1fr); border-top:1px solid var(--pr-rule); padding-top:1.4rem; }
+.prairies-page .pr-panel { grid-area:1/1; min-width:0; align-self:start; }
+.prairies-page .pr-panel[hidden] { display:block!important; visibility:hidden; pointer-events:none; }
+.prairies-page .pr-panel-kicker::after { display:none; }
+.prairies-page .pr-birds { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:1rem; margin-top:1.35rem; }
+.prairies-page .pr-bird img { display:block; width:100%; height:auto; aspect-ratio:3/2; object-fit:cover; }
+.prairies-page .pr-bird h4 { margin:.6rem 0 .25rem; }
+.prairies-page .prairie-roots .pr-credit { font:400 .73rem/1.55 var(--ph-sans); color:var(--ph-dark-muted); overflow-wrap:anywhere; margin:.45rem 0 .4rem; }
+body.prairies-page main .prairie-roots a { color:#3e502b; text-decoration:underline; text-underline-offset:.16em; }
+.prairies-page .pr-soil-grid { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:1rem; margin-top:1.6rem; }
+.prairies-page .pr-soil-grid article+article { border-left:1px solid var(--pr-rule); padding-left:1rem; }
+.prairies-page .pr-soil-grid svg { color:#67763e; width:clamp(2.6rem,4.5vw,4rem); height:auto; margin-bottom:.65rem; }
+.prairies-page .pr-soil-grid p { font-size:.91rem; line-height:1.55; }
+.prairies-page .prairie-roots .pr-note { font:italic .93rem/1.55 var(--ph-serif); color:var(--ph-dark-muted); margin:1.15rem 0 0; }
+.prairies-page .pr-botanical { border-top:1px solid var(--pr-rule); margin-top:clamp(3rem,5.5vw,5.4rem); padding-top:clamp(2.8rem,4.5vw,4.6rem); }
+.prairies-page .pr-botanical h3 { display:flex; align-items:center; justify-content:center; gap:1.1rem; text-align:center; font-size:clamp(2.15rem,4vw,3.75rem); }
+.prairies-page .pr-botanical h3::before,.prairies-page .pr-botanical h3::after { content:""; height:1px; background:var(--pr-rule); flex:1; max-width:11rem; }
+.prairies-page .pr-botanical .pr-lead { text-align:center; max-width:60rem; margin-inline:auto; }
+.prairies-page .pr-plant-grid { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:clamp(1.3rem,3vw,3.2rem); }
+.prairies-page .pr-plant-grid article { min-width:0; position:relative; }
+.prairies-page .pr-plant-grid article+article::before { content:""; position:absolute; top:0; bottom:0; left:calc(clamp(1.3rem,3vw,3.2rem) / -2); width:1px; background:var(--pr-rule); }
+.prairies-page .pr-plant-grid img { display:block; width:100%; height:auto; aspect-ratio:2/3; object-fit:contain; mix-blend-mode:multiply; }
+.prairies-page .pr-plant-grid h4 { margin:1.1rem 0 .3rem; font-size:clamp(1.35rem,2vw,1.8rem); }
+.prairies-page .prairie-roots .pr-latin { font:italic 1rem/1.4 var(--ph-serif); margin:0 0 .7rem; }
+.prairies-page .pr-center { text-align:center; }
+.prairies-page .prairie-roots .pr-motto { font:italic 400 clamp(1.2rem,2.05vw,1.7rem)/1.45 var(--ph-serif); color:#30452a; text-align:center; border-block:1px solid var(--pr-rule); padding:1.25rem 0; margin:clamp(2rem,3vw,3rem) 0; }
+.prairies-page .pr-sources { border-top:1px solid var(--pr-rule); padding-top:1rem; font:.9rem/1.6 var(--ph-sans); color:var(--ph-dark-muted); }
+.prairies-page .pr-sources summary { color:var(--pr-olive); font-weight:650; cursor:pointer; }
+.prairies-page .pr-sources ul { padding-left:1.3rem; margin:1rem 0; }
+.prairies-page .pr-sr { position:absolute!important; width:1px!important; height:1px!important; overflow:hidden; clip-path:inset(50%); white-space:nowrap; }
+@media(max-width:1000px) { .prairies-page .pr-exhibit { grid-template-columns:minmax(0,1fr); } .prairies-page .pr-cutaway { max-width:48rem; width:100%; margin-inline:auto; } }
+@media(max-width:650px) {
+ .prairies-page .pr-hotspot-button { font-size:.73rem; padding:.3rem .4rem; gap:.35rem; }
+ .prairies-page .pr-hotspot-button .pr-num { width:1.4rem; height:1.4rem; font-size:.65rem; }
+ .prairies-page .pr-soil-grid { grid-template-columns:minmax(0,1fr); gap:.8rem; }
+ .prairies-page .pr-soil-grid article { display:grid; grid-template-columns:2.8rem minmax(0,1fr); column-gap:.8rem; align-items:start; }
+ .prairies-page .pr-soil-grid article+article { border-left:0; padding-left:0; border-top:1px solid var(--pr-rule); padding-top:.8rem; }
+ .prairies-page .pr-soil-grid svg { grid-row:span 2; width:2.6rem; }
+ .prairies-page .pr-soil-grid p { grid-column:2; }
+ .prairies-page .pr-plant-grid { grid-template-columns:minmax(0,1fr); gap:2rem; }
+ .prairies-page .pr-plant-grid article+article::before { display:none; }
+ .prairies-page .pr-plant-grid article+article { border-left:0; padding-left:0; border-top:1px solid var(--pr-rule); padding-top:1.6rem; }
+ .prairies-page .pr-plant-grid figure { max-width:22rem; margin-inline:auto; }
+}
