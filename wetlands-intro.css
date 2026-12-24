@@ -1,0 +1,95 @@
+/* Wetlands & Waterways — Section 02 editorial introduction. */
+.wetlands-page .wetlands-intro {
+    --wetlands-olive: #3d5233;
+    --wetlands-rule: #cccec0;
+    background: var(--ph-ivory);
+    color: var(--ph-ink);
+    padding: clamp(2.5rem, 4.5vw, 4.25rem) var(--ph-gutter);
+    font: 400 1rem/1.5 var(--ph-sans);
+}
+.wetlands-page .wetlands-intro-inner { max-width: 88rem; margin-inline: auto; }
+.wetlands-page .wetlands-intro-heading,
+.wetlands-page .wetlands-loss-heading { text-align: center; }
+.wetlands-page .wetlands-intro-eyebrow {
+    font: 700 clamp(.69rem, 1.1vw, .87rem)/1.4 var(--ph-sans);
+    letter-spacing: .15em; text-transform: uppercase;
+    color: var(--wetlands-olive);
+    margin-bottom: .7rem;
+}
+.wetlands-page .wetlands-intro h2,
+.wetlands-page .wetlands-intro h3 {
+    color: var(--ph-ink);
+    font-family: var(--ph-serif); font-weight: 400; line-height: 1.1;
+    text-transform: none; letter-spacing: normal;
+}
+.wetlands-page .wetlands-intro h2 { font-size: clamp(2.2rem, 4.15vw, 3.75rem); margin: 0 0 .7rem; }
+.wetlands-page .wetlands-intro-lead {
+    color: var(--ph-dark-muted);
+    font: 400 clamp(1.02rem, 1.4vw, 1.2rem)/1.45 var(--ph-serif);
+    max-width: 46rem; margin-inline: auto;
+}
+.wetlands-page .wetlands-intro-figure { margin: clamp(1.2rem, 2vw, 1.9rem) 0 1.65rem; }
+.wetlands-page .wetlands-intro-figure img {
+    display: block; width: 100%; height: clamp(12rem, 24vw, 23rem);
+    object-fit: cover; object-position: 50% 51%; border-radius: 0;
+}
+.wetlands-page .wetlands-intro figcaption { color: var(--ph-dark-muted); font-size: .78rem; line-height: 1.5; margin-top: .45rem; }
+body.wetlands-page main .wetlands-intro a { color: var(--wetlands-olive); text-decoration: underline; text-underline-offset: .16em; }
+.wetlands-page .wetlands-intro-columns { display: grid; grid-template-columns: repeat(3,minmax(0,1fr)); gap: clamp(1.4rem,3vw,2.6rem); }
+.wetlands-page .wetlands-intro-columns h3 { font-size: clamp(1.4rem,2vw,1.72rem); margin-bottom: .75rem; }
+.wetlands-page .wetlands-intro-columns p,
+.wetlands-page .wetlands-loss p,
+.wetlands-page .wetlands-intro-references { color: var(--ph-dark-muted); }
+.wetlands-page .wetlands-loss {
+    border-top: 1px solid var(--wetlands-rule);
+    margin-top: clamp(2.1rem, 3.4vw, 3.2rem);
+    padding-top: clamp(1.5rem, 2.3vw, 2rem);
+}
+.wetlands-page .wetlands-loss-heading .wetlands-intro-eyebrow { color: var(--wetlands-olive); }
+.wetlands-page .wetlands-loss-heading h3 { font-size: clamp(1.9rem,3.3vw,2.8rem); margin-bottom: .6rem; }
+.wetlands-page .wetlands-loss-heading > p:last-child { max-width: 60rem; margin-inline: auto; }
+.wetlands-page .wetlands-loss-layout {
+    display: grid; grid-template-columns: minmax(0, .8fr) minmax(0, 1.2fr);
+    grid-template-areas: "acreage chart" "birds chart";
+    gap: 1.5rem clamp(2rem,5vw,6rem); margin-top: 1.45rem; align-items: start;
+}
+.wetlands-page .wetlands-loss-acreage { grid-area: acreage; }
+.wetlands-page .wetlands-loss-birds { grid-area: birds; }
+.wetlands-page .wetlands-loss-chart { grid-area: chart; align-self: center; margin: 0; min-width: 0; }
+.wetlands-page .wetlands-loss .wetlands-loss-number {
+    font: 400 clamp(1.9rem, 3vw, 2.6rem)/1.13 var(--ph-serif);
+    color: var(--ph-ink); margin: 0 0 .35rem;
+}
+.wetlands-page .wetlands-loss-birds p:last-child { font-size: .93rem; max-width: 34rem; }
+.wetlands-page .wetlands-loss-label {
+    display: flex; justify-content: space-between; gap: .65rem;
+    font-size: .9rem; font-weight: 650; color: var(--ph-dark-muted);
+    margin-bottom: .45rem;
+}
+.wetlands-page .wetlands-loss-label strong { color: var(--wetlands-olive); white-space: nowrap; }
+.wetlands-page .wetlands-loss-track { display: flex; background: #dcddd3; height: 1.5rem; }
+.wetlands-page .wetlands-loss-track + .wetlands-loss-label { margin-top: 1rem; }
+.wetlands-page .wetlands-loss-track span { height: 100%; display: block; }
+.wetlands-page .wetlands-loss-full { width: 100%; background: var(--wetlands-olive); }
+.wetlands-page .wetlands-loss-solid { width: 13%; background: var(--wetlands-olive); }
+.wetlands-page .wetlands-loss-pattern { width: 2%; background: repeating-linear-gradient(135deg,var(--wetlands-olive) 0 1px,#d5ddc8 1px 4px); }
+.wetlands-page .wetlands-intro-references { border-top: 1px solid var(--wetlands-rule); margin-top: 2.1rem; padding-top: .9rem; font-size: .88rem; }
+.wetlands-page .wetlands-intro-references summary { color: var(--wetlands-olive); font-weight: 700; cursor: pointer; }
+.wetlands-page .wetlands-intro-references p { max-width: 74ch; margin-top: 1rem; }
+.wetlands-page .wetlands-intro-references ul { padding-left: 1.2rem; max-width: 85ch; margin-top: .65rem; }
+.wetlands-page .wetlands-intro-references li { margin-bottom: .4rem; }
+.wetlands-page .wetlands-intro :is(a,summary):focus-visible { outline: 2px solid var(--wetlands-olive); outline-offset: 4px; }
+@media (max-width: 760px) {
+    .wetlands-page .wetlands-intro { padding: 2rem clamp(1rem,5.1vw,1.5rem); font-size: .93rem; }
+    .wetlands-page .wetlands-intro-lead { font-family: var(--ph-sans); font-size: .95rem; max-width: 33ch; }
+    .wetlands-page .wetlands-intro-figure { margin-top: .65rem; margin-bottom: 1.1rem; }
+    .wetlands-page .wetlands-intro-figure img { height: auto; aspect-ratio: 1.9; object-position: center 50%; }
+    .wetlands-page .wetlands-intro-columns { grid-template-columns: 1fr; gap: 1.45rem; }
+    .wetlands-page .wetlands-intro-columns h3 { font-size: 1.45rem; margin-bottom: .5rem; }
+    .wetlands-page .wetlands-loss-heading > p:last-child { text-align: left; }
+    .wetlands-page .wetlands-loss-layout { grid-template-columns: 1fr; grid-template-areas: "acreage" "chart" "birds"; gap: 1.2rem; }
+    .wetlands-page .wetlands-loss-birds { border-top: 1px solid var(--wetlands-rule); padding-top: 1rem; }
+    .wetlands-page .wetlands-intro figcaption { font-size: .7rem; }
+    .wetlands-page .wetlands-intro-references { margin-top: 1.75rem; }
+}
+.wetlands-page .wetlands-intro h2 { text-wrap: balance; }
