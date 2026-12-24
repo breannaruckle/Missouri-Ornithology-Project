@@ -1,0 +1,162 @@
+/* About opening only. The existing story panel keeps its original styles. */
+.about-page .about-main { width: 100%; min-width: 0; }
+.about-page .about-opening {
+    --about-opening-olive: var(--ph-border);
+    background: var(--ph-ivory);
+    color: var(--ph-ink);
+    color-scheme: light;
+    position: relative;
+    isolation: isolate;
+    overflow: hidden;
+    padding: clamp(3.5rem, 6vw, 6.4rem) var(--ph-gutter) clamp(3.5rem, 6vw, 6rem);
+}
+.about-page .about-opening-inner {
+    max-width: 83rem;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: minmax(0, 1.26fr) minmax(0, .94fr);
+    column-gap: clamp(2.2rem, 5vw, 5rem);
+    align-items: center;
+    position: relative;
+    z-index: 1;
+}
+.about-page .about-opening-eyebrow {
+    font: 600 .75rem/1.4 var(--ph-sans);
+    letter-spacing: .16em;
+    text-transform: uppercase;
+    color: var(--about-opening-olive);
+    margin-bottom: 1.4rem;
+    display: flex;
+    align-items: center;
+    gap: .9rem;
+}
+.about-page .about-opening-eyebrow::before {
+    content: "";
+    width: 2.2rem;
+    border-top: 1px solid var(--about-opening-olive);
+}
+.about-page .about-opening h1 {
+    font: italic 400 clamp(2.75rem, 4.45vw, 4.8rem)/1.07 var(--ph-serif);
+    letter-spacing: -.035em;
+    margin: 0 0 clamp(1.75rem,3vw,2.75rem);
+    color: var(--ph-ink);
+}
+.about-page .about-opening h1 span { display: block; }
+.about-page .about-opening-profile {
+    border-inline-start: 2px solid var(--about-opening-olive);
+    padding-inline-start: 1.15rem;
+    max-width: 33rem;
+}
+.about-page .about-opening-name {
+    font: 400 clamp(1.75rem,2.5vw,2.4rem)/1.15 var(--ph-serif);
+    margin: 0 0 .55rem;
+}
+.about-page .about-opening-role {
+    font: italic 400 clamp(1.03rem,1.35vw,1.22rem)/1.55 var(--ph-serif);
+    color: var(--ph-dark-muted);
+}
+.about-page .about-opening-origin {
+    border-block-start: 1px solid color-mix(in srgb, var(--ph-border) 38%, transparent);
+    margin-block-start: clamp(1.8rem,3.1vw,2.8rem);
+    padding-block-start: clamp(1.7rem,2.7vw,2.5rem);
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 10.6rem);
+    align-items: center;
+    gap: clamp(1rem,2.2vw,2rem);
+}
+.about-page .about-opening-origin h2 {
+    font: 400 clamp(1.65rem,2.32vw,2.15rem)/1.15 var(--ph-serif);
+    color: var(--ph-ink);
+    margin: 0 0 .85rem;
+}
+.about-page .about-opening-origin p {
+    font: 400 clamp(1rem,1.18vw,1.1rem)/1.75 var(--ph-sans);
+    color: var(--ph-dark-muted);
+}
+.about-page .about-opening-jay {
+    width: 100%;
+    max-width: 10.6rem;
+    margin: 0;
+    align-self: center;
+}
+.about-page .about-opening-jay img {
+    display: block;
+    width: 100%;
+    height: auto;
+    mix-blend-mode: multiply;
+}
+.about-page .about-opening-portrait {
+    margin: 0;
+    position: relative;
+    min-width: 0;
+    max-width: 36rem;
+    justify-self: center;
+    width: 100%;
+}
+.about-page .about-opening-portrait-frame {
+    background: var(--ph-stone);
+    border: 1px solid color-mix(in srgb, var(--ph-border) 45%, transparent);
+    padding: clamp(.5rem,1vw,.85rem);
+    transform: rotate(1.35deg);
+    position: relative;
+}
+.about-page .about-opening-portrait-frame::before {
+    content: "";
+    position: absolute;
+    inset: -.55rem .5rem .5rem -.55rem;
+    border: 1px solid color-mix(in srgb, var(--ph-border) 30%, transparent);
+    z-index: -1;
+    transform: rotate(-2.4deg);
+}
+.about-page .about-opening-portrait img {
+    display: block;
+    width: 100%;
+    height: auto;
+}
+.about-page .about-opening figcaption {
+    font: 400 .72rem/1.55 var(--ph-sans);
+    color: var(--ph-dark-muted);
+    margin-top: .65rem;
+}
+.about-page .about-opening-portrait figcaption { margin-top: 1.35rem; text-align: right; }
+.about-page .about-opening figcaption a { color: var(--ph-dark-muted); text-decoration: underline; }
+.about-page .about-opening a:focus-visible { outline: 2px solid var(--ph-border); outline-offset: 3px; }
+.about-page .about-opening-botanical {
+    position: absolute;
+    right: -2rem;
+    bottom: -1rem;
+    width: clamp(10rem,20vw,20rem);
+    color: var(--about-opening-olive);
+    opacity: .15;
+    pointer-events: none;
+    z-index: 0;
+}
+@media (max-width: 1000px) {
+    .about-page .about-opening-origin { grid-template-columns: minmax(0,1fr) minmax(0,7rem); gap: 1rem; }
+}
+@media (max-width: 900px) {
+    .about-page .about-opening { padding-block: 2.6rem 3.3rem; }
+    .about-page .about-opening-inner { display: grid; grid-template-columns: minmax(0,1fr); gap: 2.3rem; }
+    .about-page .about-opening h1 { font-size: clamp(2.35rem,8.8vw,3.6rem); }
+    .about-page .about-opening-profile { margin-bottom: .15rem; }
+    /* Let the portrait introduce Bre before the origin story on smaller screens. */
+    .about-page .about-opening-intro { grid-row: 1; }
+    .about-page .about-opening-portrait { grid-row: 2; max-width: 30rem; }
+    .about-page .about-opening-origin { grid-row: 3; margin-block-start: 0; padding-block-start: 1.8rem; grid-template-columns: minmax(0,1fr); }
+    .about-page .about-opening-portrait-frame { transform: none; }
+    .about-page .about-opening-portrait-frame::before { transform: none; inset: -.3rem .3rem .3rem -.3rem; }
+    .about-page .about-opening-portrait figcaption { margin-top: .7rem; }
+    .about-page .about-opening-jay { display: grid; grid-template-columns: minmax(0,7.5rem) minmax(0,1fr); align-items: center; gap: .9rem; max-width: 21rem; }
+    .about-page .about-opening-jay figcaption { margin: 0; }
+    .about-page .about-opening-botanical { opacity: .08; }
+}
+@media (max-width: 380px) {
+    .about-page .about-opening-origin { grid-template-columns: minmax(0,1fr); }
+    .about-page .about-opening-jay { grid-template-columns: minmax(0,6.5rem) minmax(0,1fr); }
+}
+@media (min-width: 901px) {
+    .about-page .about-opening-inner { grid-template-areas: "intro portrait" "origin portrait"; grid-template-rows: auto auto; align-items: center; }
+    .about-page .about-opening-intro { grid-area: intro; align-self: end; min-width: 0; }
+    .about-page .about-opening-origin { grid-area: origin; align-self: start; min-width: 0; }
+    .about-page .about-opening-portrait { grid-area: portrait; }
+}
