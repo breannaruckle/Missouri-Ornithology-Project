@@ -140,3 +140,36 @@
  .raptors-page .raptors-anatomy-species {min-height:0;}
  .raptors-page .raptors-anatomy-slot {aspect-ratio:3/2;}
 }
+
+/* Section 02 sensory studies — full, uncropped supplied anatomy plates. */
+.raptors-page .raptors-anatomy-art {margin:0;min-width:0;}
+.raptors-page .raptors-anatomy-art img {display:block;width:100%;height:auto;aspect-ratio:4/3;object-fit:contain;}
+.raptors-page .raptors-anatomy-art figcaption {font:italic 400 .8rem/1.5 var(--ph-sans);color:var(--ph-dark-muted);margin:.55rem 0 0;text-align:center;}
+.raptors-page .raptors-anatomy-art figcaption a {color:inherit;text-decoration:underline;text-underline-offset:.16em;}
+.raptors-page .raptors-anatomy-review-note {text-align:center;color:var(--ph-dark-muted);font:italic 400 .83rem/1.55 var(--ph-sans);margin:1.5rem auto 0;}
+
+@media(min-width:1001px) {
+ .raptors-page .raptors-anatomy-species {min-height:2.6rem;}
+}
+@media(min-width:761px) and (max-width:1000px) {
+ .raptors-page .raptors-anatomy-grid {grid-template-columns:1fr;max-width:40rem;margin-inline:auto;gap:1.3rem;}
+ .raptors-page .raptors-anatomy-study {padding:0;}
+ .raptors-page .raptors-anatomy-study+.raptors-anatomy-study {border-left:0;border-top:1px solid #a08b6185;padding-top:1.3rem;}
+ .raptors-page .raptors-anatomy-species {min-height:0;}
+}
+
+/* Section 02 — licensed temporary portrait; maintain the approved photo panel footprint. */
+.raptors-page .raptors-owl-portrait {position:relative;min-height:clamp(24rem,39vw,35rem);}
+.raptors-page .raptors-owl-photo-frame {position:absolute;inset:0 0 3.2rem;display:flex;justify-content:center;align-items:center;overflow:hidden;}
+.raptors-page .raptors-owl-photo-frame img {display:block;width:100%;height:auto;aspect-ratio:9/10;max-height:100%;object-fit:cover;object-position:55% 40%;}
+.raptors-page .raptors-owl-portrait figcaption {position:absolute;inset:auto 0 0;text-align:center;padding:.35rem .3rem;color:var(--ph-muted);font:400 .72rem/1.5 var(--ph-sans);}
+.raptors-page .raptors-owl-portrait figcaption a {color:var(--ph-ivory);text-decoration:underline;text-underline-offset:.17em;}
+@media(max-width:760px) {
+ .raptors-page .raptors-owl-portrait {min-height:clamp(15rem,65vw,25rem);}
+ .raptors-page .raptors-owl-photo-frame img {height:100%;aspect-ratio:auto;object-position:55% 28%;}
+}
+
+@media(min-width:761px) and (max-width:1160px) {
+ .raptors-page .raptors-owl-portrait {container-type:inline-size;}
+ .raptors-page .raptors-owl-portrait figcaption {bottom:max(0px,calc((100% - 3.2rem - 111.111cqw) / 2));}
+}
