@@ -53,24 +53,13 @@
     font: 400 .74rem/1.5 var(--ph-sans);
     text-align: left;
 }
-.about-page .about-feeder-narrative,
-.about-page .about-feeder-reflection {
+.about-page .about-feeder-narrative {
     font: 400 clamp(1rem,1.18vw,1.1rem)/1.75 var(--ph-sans);
     color: var(--ph-ivory);
     overflow-wrap: break-word;
 }
 .about-page .about-feeder-narrative p + p { margin-block-start: 1.1em; }
-.about-page .about-feeder-reflection {
-    max-width: 68rem;
-    margin: clamp(2rem,3.6vw,3rem) auto 0;
-}
-.about-page .about-feeder-divider {
-    display: block;
-    width: min(100%,54rem);
-    border-top: 1px solid var(--about-feeder-rule);
-    margin: 0 auto clamp(1.5rem,2.5vw,2rem);
-}
-.about-page .about-feeder-reflection p { max-width: 65rem; margin-inline: auto; }
+
 @media (max-width: 1000px) {
     .about-page .about-feeder-spread {
         grid-template-columns: minmax(0,1fr);
@@ -80,12 +69,12 @@
     }
     .about-page .about-feeder-photo { max-width: 30rem; width: 100%; margin-inline: auto; }
     .about-page .about-feeder-photo--summer { max-width: 26rem; }
-    .about-page .about-feeder-reflection { max-width: 38rem; }
+
 }
 @media (max-width: 760px) {
     .about-page .about-feeder-editorial { padding-block: 2.8rem 3.5rem; }
     .about-page .about-feeder-heading { font-size: clamp(2.3rem,9vw,3.5rem); }
     .about-page .about-feeder-kicker { letter-spacing: .12em; }
     .about-page .about-feeder-spread { gap: 1.8rem; }
-    .about-page .about-feeder-reflection { margin-top: 2rem; }
+
 }
