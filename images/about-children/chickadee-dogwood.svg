@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 460 172" fill="none">
+  <title>Chickadee perched on flowering dogwood</title>
+  <desc>Original monochrome decorative line illustration, showing a chickadee with cap, bib, white cheeks, short bill and a dogwood branch with four-bracted flowers and emerging leaves.</desc>
+  <defs>
+    <pattern id="etch" width="3.8" height="4" patternUnits="userSpaceOnUse" patternTransform="rotate(37)">
+      <path d="M0 0 V4" stroke="#111311" stroke-width=".7" opacity=".72"/>
+    </pattern>
+    <g id="leaf" stroke="#111311" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M0 0C5 -12 19 -19 40 -18C31 -5 15 5 0 0Z" fill="#eee8dc" stroke-width=".95"/>
+      <path d="M1 0Q21 -9 37 -17M8 -4Q15 -12 18 -15M15 -7Q23 -13 28 -16M12 -4Q22 -1 28 -6M22 -10Q29 -9 33 -13" stroke-width=".65"/>
+    </g>
+    <g id="dogwood" stroke="#111311" stroke-linecap="round" stroke-linejoin="round">
+      <!-- Four notched bracts surrounding the small clustered true flowers. -->
+      <path d="M0 -4C-12 -13 -15 -28 -8 -32Q-3 -35 0 -28Q5 -35 10 -29C16 -21 11 -9 4 -3Z" fill="#eee8dc" stroke-width="1"/>
+      <path d="M4 -2C15 -13 29 -15 32 -8Q35 -3 28 0Q35 5 29 10C21 16 9 11 3 4Z" fill="#eee8dc" stroke-width="1"/>
+      <path d="M3 4C13 16 13 29 5 32Q0 35 -3 28Q-8 34 -13 27C-17 18 -9 8 -3 3Z" fill="#eee8dc" stroke-width="1"/>
+      <path d="M-4 4C-16 13 -29 13 -32 5Q-35 0 -28 -3Q-34 -9 -27 -13C-17 -17 -8 -10 -3 -4Z" fill="#eee8dc" stroke-width="1"/>
+      <path d="M0 -8Q-4 -20 0 -28M8 0Q20 -5 28 0M0 8Q4 20 -3 28M-8 0Q-21 -4 -28 -3" stroke-width=".64"/>
+      <circle r="6.5" fill="#eee8dc" stroke-width=".8"/>
+      <g fill="#111311" stroke="none"><circle cx="-2.5" cy="-3" r="1.2"/><circle cx="1" cy="-3.8" r="1"/><circle cx="3.5" cy="-.5" r="1.1"/><circle cx="0" cy=".2" r="1.2"/><circle cx="-4" cy="1" r="1"/><circle cx="1.5" cy="4" r="1.1"/><circle cx="-2" cy="3.8" r=".8"/></g>
+    </g>
+  </defs>
+  <!-- Thin woody branch, floral bracts and newly emerging leaves. -->
+  <g stroke="#111311" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M21 139C91 121 148 125 210 131C281 137 336 117 438 91" stroke-width="2.2"/>
+    <path d="M23 142C91 124 148 128 210 134C280 140 342 120 438 94" stroke-width=".95"/>
+    <path d="M104 126Q101 99 83 79M131 126Q129 103 140 78M157 129Q149 144 125 149M337 116Q352 90 365 67M371 107Q387 83 406 64M396 101Q409 111 435 109" stroke-width="1.2"/>
+    <path d="M38 136Q51 117 74 113M82 128Q70 143 50 147M385 103Q389 87 405 83" stroke-width=".85"/>
+    <use href="#leaf" transform="translate(79 115) rotate(192) scale(.78)"/>
+    <use href="#leaf" transform="translate(54 146) rotate(167) scale(.7)"/>
+    <use href="#leaf" transform="translate(102 111) rotate(225) scale(.56)"/>
+    <use href="#leaf" transform="translate(141 113) rotate(-37) scale(.52)"/>
+    <use href="#leaf" transform="translate(127 149) rotate(175) scale(.62)"/>
+    <use href="#leaf" transform="translate(347 109) rotate(-65) scale(.68)"/>
+    <use href="#leaf" transform="translate(389 97) rotate(-20) scale(.68)"/>
+    <use href="#leaf" transform="translate(409 109) rotate(18) scale(.7)"/>
+    <use href="#dogwood" transform="translate(79 74) rotate(-14) scale(.83)"/>
+    <use href="#dogwood" transform="translate(366 63) rotate(13) scale(.86)"/>
+    <path d="M134 99Q143 82 134 74Q126 86 134 99ZM402 78Q414 64 405 55Q397 66 402 78Z" fill="#eee8dc" stroke-width=".85"/>
+  </g>
+  <!-- Chickadee, drawn in profile with an unmistakable cap, bib, cheek, short pointed bill,
+       rounded body, and tapered tail. Cream areas are paper, not a photographic background. -->
+  <g stroke="#111311" stroke-linecap="round" stroke-linejoin="round">
+    <!-- tail, behind the body -->
+    <path d="M204 92Q183 109 148 152Q147 156 153 154L215 116Q222 103 218 96Z" fill="#eee8dc" stroke-width="1.35"/>
+    <path d="M204 98L154 151M209 102L162 147M213 107L177 139" stroke-width=".9"/>
+    <path d="M200 100L168 139L212 116Z" fill="url(#etch)" stroke="none"/>
+    <!-- feet and grip -->
+    <path d="M242 111Q241 119 244 129Q248 134 254 129M244 129Q252 126 255 131M254 114Q255 120 260 130Q265 133 268 128M260 130Q267 127 270 131" stroke-width="1.3"/>
+    <!-- silhouette -->
+    <path d="M198 91C210 73 221 64 238 56C239 35 258 21 280 25C300 28 310 43 309 55L322 60L310 65C307 82 298 94 285 103C278 115 262 123 244 121C224 120 207 106 198 91Z" fill="#eee8dc" stroke-width="1.55"/>
+    <!-- cap -->
+    <path d="M238 56C239 35 258 21 280 25C300 28 310 43 309 55L297 54Q288 48 280 51Q260 59 242 62Z" fill="#111311" stroke-width=".9"/>
+    <path d="M244 51Q258 31 280 30M250 47Q263 34 283 34M270 28Q284 28 294 38" stroke="#eee8dc" stroke-width=".65" opacity=".5"/>
+    <!-- eye, bill and throat -->
+    <circle cx="294" cy="49.2" r="3.2" fill="#111311" stroke="#eee8dc" stroke-width=".65"/>
+    <circle cx="295" cy="48.3" r=".8" fill="#eee8dc" stroke="none"/>
+    <path d="M309 55L322 60L310 65L307 60Z" fill="#111311" stroke-width=".7"/>
+    <path d="M310 60L320 60" stroke="#eee8dc" stroke-width=".6"/>
+    <path d="M303 67Q291 72 280 67Q272 72 266 82Q284 88 299 79Q302 75 303 67Z" fill="#111311" stroke-width=".8"/>
+    <!-- back and wing -->
+    <path d="M200 91Q213 73 238 58Q250 57 263 70Q268 84 253 97L206 115L198 110Q213 101 222 90Z" fill="url(#etch)" stroke-width="1.15"/>
+    <path d="M208 94Q231 75 247 72Q257 74 257 81Q251 93 237 100L205 113Q219 103 230 94Q220 99 208 103" fill="#eee8dc" stroke-width="1"/>
+    <path d="M206 108Q230 95 246 87M216 104Q237 98 252 89M227 99Q240 96 249 90M216 92Q230 81 245 77M222 88Q237 81 248 80M224 94Q241 85 252 84" stroke-width=".8"/>
+    <path d="M230 109Q245 113 260 109M234 114Q247 118 260 113M267 105Q279 102 285 96M269 111Q281 106 287 100M287 92Q291 87 292 84" stroke-width=".7"/>
+    <path d="M248 62Q262 57 275 59M244 65Q254 62 261 64" stroke-width=".65"/>
+    <!-- flank feather texture -->
+    <path d="M239 116l5 2m3-1 4 2m10-5 4 1m5-5 4-1m3-7 4-2m3-8 3-2" stroke-width=".75"/>
+  </g>
+</svg>

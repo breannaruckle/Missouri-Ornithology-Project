@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 140" fill="none" stroke="#111311" stroke-linecap="round" stroke-linejoin="round">
+<title>Coneflowers and a bee — original decorative linework</title>
+<desc>A restrained monochrome botanical motif of three coneflowers and a bee; an original conceptual ornament, not an identification plate.</desc>
+<defs>
+ <g id="cone" stroke-width="1.15">
+  <path d="M0 5C-14 -2 -16 -20 -6 -26Q0 -32 10 -24C20 -15 16 -3 0 5Z" fill="#eee8dc"/>
+  <path d="M-14 -10Q0 -18 14 -9M-14 -5Q0 -13 14 -4M-12 0Q0 -7 12 0M-9 -16Q2 -23 10 -16M-5 -23Q1 -26 6 -22" stroke-width=".75"/>
+  <path d="M-11 -14l3 5m2-9 3 6m3-7 3 7m3-5 3 6m-17 6 2 4m5-6 2 5m5-4 2 4" stroke-width=".7"/>
+  <path d="M-13 -2C-29 -7 -49 1 -49 9C-38 14 -22 8 -9 3Z" fill="#eee8dc"/>
+  <path d="M-10 2C-25 8 -36 22 -35 30C-22 30 -12 17 -5 5Z" fill="#eee8dc"/>
+  <path d="M-5 3C-17 14 -20 29 -16 35C-5 33 0 16 1 6Z" fill="#eee8dc"/>
+  <path d="M1 5C-3 19 3 34 9 36C16 27 10 15 6 4Z" fill="#eee8dc"/>
+  <path d="M7 3C14 18 25 27 32 26C34 17 19 7 11 0Z" fill="#eee8dc"/>
+  <path d="M12 -2C26 -5 46 2 48 10C37 14 20 8 9 3Z" fill="#eee8dc"/>
+  <path d="M-13 1L-43 8M-9 5L-31 25M-5 8L-13 29M4 8L9 30M11 5L27 22M14 1L43 9" stroke-width=".65"/>
+ </g>
+ <g id="leaf" stroke-width="1">
+  <path d="M0 0C15 -19 39 -23 50 -21C39 -6 19 7 0 0Z" fill="#eee8dc"/>
+  <path d="M1 0L47 -20M10 -4L20 -15M17 -7L29 -18M22 -10L31 -6M32 -14L39 -12" stroke-width=".62"/>
+ </g>
+</defs>
+<g stroke-width="1.2">
+ <path d="M75 131Q75 97 72 64M175 131Q166 79 177 29M260 132Q270 97 272 70M122 132Q119 118 105 94M220 132Q232 112 226 99"/>
+ <use href="#cone" transform="translate(72 63) rotate(-9) scale(.76)"/>
+ <use href="#cone" transform="translate(177 29) rotate(8) scale(.96)"/>
+ <use href="#cone" transform="translate(272 69) rotate(12) scale(.72)"/>
+ <use href="#leaf" transform="translate(78 111) rotate(183) scale(.72)"/>
+ <use href="#leaf" transform="translate(79 119) rotate(-10) scale(.73)"/>
+ <use href="#leaf" transform="translate(169 103) rotate(184) scale(.94)"/>
+ <use href="#leaf" transform="translate(167 118) rotate(-5) scale(.88)"/>
+ <use href="#leaf" transform="translate(264 119) rotate(180) scale(.66)"/>
+ <use href="#leaf" transform="translate(269 101) rotate(-13) scale(.65)"/>
+ <use href="#leaf" transform="translate(115 121) rotate(227) scale(.53)"/>
+ <use href="#leaf" transform="translate(229 122) rotate(-42) scale(.55)"/>
+</g>
+<!-- Generalized bee: six legs, two antennae, paired wings and segmented abdomen. -->
+<g transform="translate(344 52) rotate(22)" stroke-width="1.1">
+ <ellipse cx="4" cy="1" rx="10" ry="9" fill="#111311"/>
+ <ellipse cx="17" cy="3" rx="15" ry="10" fill="#eee8dc"/>
+ <path d="M10 -5Q17 3 10 11M18 -6Q25 4 18 12M25 -4Q31 4 25 10" stroke-width="3.1"/>
+ <ellipse cx="-8" cy="0" rx="6.5" ry="5.6" fill="#111311"/>
+ <path d="M-12 -3Q-20 -12 -24 -8M-10 -5Q-13 -14 -17 -15M-3 4L-12 14L-17 14M4 7L0 18L-6 21M10 7L11 18L18 21M-2 5L-9 9M6 6L5 14M11 6L18 12" fill="none"/>
+ <path d="M2 -5C3 -27 25 -33 35 -27C31 -10 16 -6 4 -3Z" fill="#eee8dc"/>
+ <path d="M5 -6C11 -22 30 -22 38 -18C30 -9 19 -6 5 -3Z" fill="#eee8dc"/>
+ <path d="M5 -5Q18 -22 32 -27M7 -5Q22 -15 35 -18M14 -15L20 -12M20 -20L25 -17" stroke-width=".65"/>
+</g>
+</svg>
