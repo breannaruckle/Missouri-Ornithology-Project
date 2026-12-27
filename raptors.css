@@ -1,0 +1,142 @@
+/* Birds of Prey chapter opening — uses the Songbirds editorial and navigation tokens. */
+.raptors-page .raptors-main { width:100%; min-width:0; }
+.raptors-page .raptors-hero {
+ --raptor-height:clamp(28rem,38vw,34rem);
+ position:relative; isolation:isolate; overflow:hidden;
+ display:flex; align-items:center; min-height:var(--raptor-height);
+ padding:clamp(2.5rem,4.6vw,4.75rem) var(--ph-gutter);
+ background:var(--ph-ink); color:var(--ph-ivory);
+}
+.raptors-page .raptors-hero-inner { width:100%; max-width:83rem; margin-inline:auto; }
+/* Woodland photo: let the original negative space extend into the text area. */
+.raptors-page .raptors-hero-photo {
+ position:absolute; inset:0 0 0 auto; width:min(80%,1280px); margin:0;
+}
+.raptors-page .raptors-hero-woodland {
+ position:absolute; inset:0; z-index:-1;
+ mask-image:linear-gradient(90deg,transparent 0%,rgba(0,0,0,.08) 13%,rgba(0,0,0,.40) 28%,rgba(0,0,0,.88) 42%,#000 49%);
+}
+.raptors-page .raptors-hero-woodland img {
+ display:block;width:100%;height:100%;object-fit:cover;object-position:75% 74%;
+}
+.raptors-page .raptors-breadcrumb { margin:0 0 1.05rem; color:var(--ph-ivory); font:600 .72rem/1.5 var(--ph-sans); text-transform:uppercase; letter-spacing:.18em; }
+.raptors-page .raptors-breadcrumb ol { display:flex; flex-wrap:wrap; align-items:baseline; gap:.3rem .65rem; list-style:none; }
+.raptors-page .raptors-breadcrumb li:last-child { display:flex; gap:.65rem; }
+.raptors-page .raptors-breadcrumb a { color:var(--ph-ivory); text-decoration:underline; text-underline-offset:.24em; }
+.raptors-page .raptors-hero h1 { margin:0; font:400 clamp(3.5rem,7.1vw,7.1rem)/.98 var(--ph-serif); letter-spacing:-.045em; color:var(--ph-ivory); }
+.raptors-page .raptors-hero-subtitle { margin:.4rem 0 1.15rem; font:italic 400 clamp(1.65rem,3.5vw,3.1rem)/1.12 var(--ph-serif); color:var(--ph-ivory); max-width:52%; }
+.raptors-page .raptors-hero-deck { width:min(43ch,47%); font:400 clamp(1rem,1.28vw,1.15rem)/1.65 var(--ph-sans); color:var(--ph-ivory); }
+.raptors-page .raptors-hero-photo figcaption { position:absolute; bottom:.7rem; right:var(--ph-gutter); max-width:calc(100% - 2rem); padding:.3rem .55rem; background:var(--ph-ink); color:var(--ph-muted); font:400 .72rem/1.5 var(--ph-sans); z-index:1; }
+.raptors-page footer { width:100%; padding:2rem var(--ph-gutter); text-align:center; background:var(--ph-ink); color:var(--ph-muted); border-top:1px solid var(--ph-border); }
+.raptors-page main a:focus-visible { outline:2px solid currentColor; outline-offset:4px; }
+@media(min-width:761px) and (max-width:965px) {
+ .raptors-page .raptors-breadcrumb {max-width:43%;}
+ .raptors-page .raptors-hero-subtitle {max-width:43%;}
+}
+@media(max-width:760px) {
+ /* On mobile use a full-width photographic panel and preserve the subject. */
+ .raptors-page .raptors-hero { display:block; min-height:0; padding:0 0 4.3rem; }
+ .raptors-page .raptors-hero-photo { position:relative; inset:auto; width:100%; }
+ .raptors-page .raptors-hero-woodland { position:relative; inset:auto; z-index:auto; height:clamp(15rem,80vw,26rem); overflow:hidden; mask-image:linear-gradient(180deg,#000 82%,rgba(0,0,0,.92) 89%,transparent 100%); }
+ .raptors-page .raptors-hero-woodland img { position:absolute; right:0; top:-20%; width:125%; height:125%; object-fit:cover; object-position:76% 66%; }
+ .raptors-page .raptors-hero-photo figcaption { position:static; width:auto; max-width:none; text-align:right; padding:.3rem var(--ph-gutter); }
+ .raptors-page .raptors-hero-inner { padding:1.15rem var(--ph-gutter) 0; }
+ .raptors-page .raptors-hero h1 { font-size:clamp(3.15rem,12vw,4.65rem); }
+ .raptors-page .raptors-hero-subtitle { max-width:none; }
+ .raptors-page .raptors-hero-deck { width:auto; max-width:43ch; }
+ .raptors-page .raptors-breadcrumb { font-size:.68rem; letter-spacing:.12em; }
+}
+
+/* Section 01 — Understanding Raptors. Matches the Songbirds editorial scale. */
+.raptors-page .raptors-understanding {
+ --raptors-woodland:#4e5149;
+ --raptors-gold:#a08b61;
+ background:var(--ph-stone);color:var(--ph-ink);color-scheme:light;
+ padding:clamp(3rem,5.5vw,5.25rem) var(--ph-gutter);
+}
+.raptors-page .raptors-understanding-inner {max-width:83rem;margin-inline:auto;}
+.raptors-page .raptors-understanding-spread {display:grid;grid-template-columns:minmax(0,.94fr) minmax(0,1.06fr);align-items:center;gap:clamp(2.25rem,4.5vw,4.5rem);}
+.raptors-page .raptors-understanding-copy {min-width:0;}
+.raptors-page .raptors-understanding-kicker {display:flex;align-items:center;gap:1rem;margin:0 0 1.1rem;font:600 .73rem/1.5 var(--ph-sans);text-transform:uppercase;letter-spacing:.15em;color:var(--raptors-woodland);}
+.raptors-page .raptors-understanding-kicker::after {content:"";flex:1;border-top:1px solid var(--raptors-gold);opacity:.65;}
+.raptors-page .raptors-understanding h2 {margin:0 0 1.2rem;color:var(--ph-ink);font:400 clamp(2.3rem,4.25vw,3.85rem)/1.08 var(--ph-serif);letter-spacing:-.032em;}
+.raptors-page .raptors-understanding-copy p:not(.raptors-understanding-kicker) {max-width:54ch;font:400 clamp(1rem,1.18vw,1.1rem)/1.75 var(--ph-sans);color:var(--ph-ink);}
+.raptors-page .raptors-understanding-copy .raptors-understanding-intro {margin-bottom:1.45rem;}
+.raptors-page .raptors-understanding-copy h3 {font:400 clamp(1.32rem,2vw,1.7rem)/1.25 var(--ph-serif);color:var(--raptors-woodland);margin:1.3rem 0 .45rem;}
+.raptors-page .raptors-diversity-plate {margin:0;min-width:0;}
+.raptors-page .raptors-diversity-plate img {display:block;width:100%;height:auto;aspect-ratio:3/2;object-fit:contain;}
+.raptors-page .raptors-diversity-plate figcaption {max-width:58ch;margin:.9rem auto 0;text-align:center;color:var(--raptors-woodland);font:italic 400 .83rem/1.55 var(--ph-sans);}
+.raptors-page .raptors-diversity-plate figcaption a {color:inherit;text-decoration:underline;text-underline-offset:.18em;}
+.raptors-page .raptors-understanding-highlights {display:grid;grid-template-columns:repeat(3,minmax(0,1fr));border-top:1px solid var(--raptors-gold);margin-top:clamp(2.7rem,4.5vw,4.2rem);padding-top:clamp(1.7rem,3vw,2.65rem);}
+.raptors-page .raptors-understanding-highlights article {text-align:center;min-width:0;padding:.2rem clamp(1rem,2.5vw,2.2rem);}
+.raptors-page .raptors-understanding-highlights article+article {border-left:1px solid #a08b6166;}
+.raptors-page .raptors-understanding-highlights h3 {font:400 clamp(1.35rem,2.2vw,1.95rem)/1.2 var(--ph-serif);color:var(--raptors-woodland);margin:0 0 .65rem;}
+.raptors-page .raptors-understanding-highlights p {max-width:37ch;margin-inline:auto;font:400 clamp(.96rem,1.1vw,1.06rem)/1.65 var(--ph-sans);color:var(--ph-ink);}
+@media(max-width:900px) {
+ .raptors-page .raptors-understanding-spread {grid-template-columns:minmax(0,1fr);max-width:43rem;margin-inline:auto;}
+ .raptors-page .raptors-understanding-copy p:not(.raptors-understanding-kicker) {max-width:none;}
+ .raptors-page .raptors-understanding-highlights article {padding-inline:1rem;}
+}
+@media(max-width:560px) {
+ .raptors-page .raptors-understanding {padding-block:2.8rem 3.2rem;}
+ .raptors-page .raptors-understanding-kicker {letter-spacing:.1em;font-size:.67rem;}
+ .raptors-page .raptors-understanding-highlights {grid-template-columns:1fr;padding-top:0;margin-top:2.6rem;}
+ .raptors-page .raptors-understanding-highlights article {text-align:left;padding:1.35rem 0;}
+ .raptors-page .raptors-understanding-highlights article+article {border-left:0;border-top:1px solid #a08b6166;}
+ .raptors-page .raptors-understanding-highlights p {max-width:none;margin:0;}
+}
+
+/* Section 02 — Extraordinary Senses. Dark editorial spread and a shared parchment plate. */
+.raptors-page .raptors-senses {
+ background:var(--ph-ink); color:var(--ph-ivory);
+ padding:clamp(3rem,6.2vw,5.8rem) var(--ph-gutter) clamp(3rem,5.2vw,5rem);
+}
+.raptors-page .raptors-senses-inner {max-width:83rem;margin-inline:auto;min-width:0;}
+.raptors-page .raptors-senses-spread {display:grid;grid-template-columns:minmax(0,.88fr) minmax(0,1.12fr);grid-template-areas:"portrait heading" "portrait rows";gap:clamp(1.5rem,2.5vw,2.25rem) clamp(2rem,4vw,3.75rem);align-items:start;}
+.raptors-page .raptors-senses-heading {grid-area:heading;background:none;padding:0;width:auto;min-width:0;}
+.raptors-page .raptors-senses-kicker {display:flex;gap:.85rem;align-items:center;font:600 .73rem/1.5 var(--ph-sans);color:var(--ph-accent);letter-spacing:.15em;text-transform:uppercase;margin:0 0 .9rem;}
+.raptors-page .raptors-senses-kicker::after {content:"";flex:1;border-top:1px solid var(--ph-accent);opacity:.55;}
+.raptors-page .raptors-senses h2 {font:400 clamp(2.5rem,5.1vw,4.9rem)/1.02 var(--ph-serif);margin:0;color:var(--ph-ivory);letter-spacing:-.036em;}
+.raptors-page .raptors-senses-subtitle {font:italic 400 clamp(1.35rem,2.35vw,2.25rem)/1.25 var(--ph-serif);color:var(--ph-accent);margin:.65rem 0 0;}
+.raptors-page .raptors-owl-portrait {grid-area:portrait;margin:0;min-width:0;align-self:stretch;display:flex;}
+.raptors-page .raptors-portrait-slot {display:grid;place-items:center;min-height:clamp(24rem,39vw,35rem);width:100%;padding:1rem;border:1px solid #ded2b13c;background:radial-gradient(ellipse at 50% 42%,#ded2b10f,transparent 70%);color:var(--ph-accent);}
+.raptors-page .raptors-portrait-slot>div,.raptors-page .raptors-anatomy-slot>div {display:flex;flex-direction:column;align-items:center;text-align:center;gap:.5rem;}
+.raptors-page .raptors-portrait-slot svg {width:3.5rem;opacity:.7;margin-bottom:.5rem;}
+.raptors-page .raptors-portrait-slot span {font:400 1.55rem/1.25 var(--ph-serif);}
+.raptors-page .raptors-portrait-slot small,.raptors-page .raptors-anatomy-slot small {font:italic 400 .85rem/1.45 var(--ph-sans);opacity:.85;}
+.raptors-page .raptors-senses-rows {grid-area:rows;min-width:0;}
+.raptors-page .raptors-sense-row {display:grid;grid-template-columns:3.55rem minmax(0,1fr) minmax(0,1.02fr);align-items:center;gap:clamp(.75rem,1.6vw,1.4rem);padding:1.2rem 0;}
+.raptors-page .raptors-sense-row:first-child {padding-top:0;}
+.raptors-page .raptors-sense-row+.raptors-sense-row {border-top:1px solid #ded2b14d;}
+.raptors-page .raptors-sense-icon {display:grid;place-items:center;width:3.55rem;aspect-ratio:1;border:1px solid var(--ph-accent);border-radius:50%;color:var(--ph-accent);}
+.raptors-page .raptors-sense-icon svg {width:2.1rem;height:2.1rem;}
+.raptors-page .raptors-sense-label {color:var(--ph-accent);font:600 .7rem/1.5 var(--ph-sans);text-transform:uppercase;letter-spacing:.13em;margin:0 0 .3rem;}
+.raptors-page .raptors-sense-head h3 {font:400 clamp(1.4rem,2.1vw,1.95rem)/1.12 var(--ph-serif);color:var(--ph-ivory);margin:0;}
+.raptors-page .raptors-sense-description {color:var(--ph-ivory);font:400 clamp(.95rem,1.12vw,1.06rem)/1.65 var(--ph-sans);border-left:1px solid #ded2b14d;padding-left:clamp(.75rem,1.6vw,1.4rem);}
+.raptors-page .raptors-sensory-anatomy {margin-top:clamp(2.8rem,5vw,4.5rem);background:var(--ph-stone);color:var(--ph-ink);color-scheme:light;border:1px solid #a08b61;outline:1px solid #a08b6170;outline-offset:-6px;padding:clamp(1.6rem,3.5vw,3rem);}
+.raptors-page .raptors-anatomy-heading {font:600 clamp(.79rem,1.5vw,1.08rem)/1.5 var(--ph-sans);text-transform:uppercase;letter-spacing:.15em;color:var(--ph-dark-muted);display:flex;align-items:center;justify-content:center;gap:clamp(.65rem,2vw,1.5rem);text-align:center;margin:0 0 1.7rem;}
+.raptors-page .raptors-anatomy-heading::before,.raptors-page .raptors-anatomy-heading::after {content:"";flex:1;border-top:1px solid #a08b61;opacity:.8;}
+.raptors-page .raptors-anatomy-grid {display:grid;grid-template-columns:repeat(3,minmax(0,1fr));}
+.raptors-page .raptors-anatomy-study {display:flex;flex-direction:column;min-width:0;padding-inline:clamp(1rem,2vw,1.75rem);}
+.raptors-page .raptors-anatomy-study+.raptors-anatomy-study {border-left:1px solid #a08b6185;}
+.raptors-page .raptors-anatomy-study h4 {font:400 clamp(1.45rem,2.4vw,2.05rem)/1.15 var(--ph-serif);color:var(--ph-ink);margin:0 0 .5rem;}
+.raptors-page .raptors-anatomy-species {font:600 .78rem/1.45 var(--ph-sans);color:var(--ph-dark-muted);margin:0 0 1rem;min-height:2.25rem;}
+.raptors-page .raptors-anatomy-species i {display:block;font:italic 400 1rem/1.35 var(--ph-serif);}
+.raptors-page .raptors-anatomy-slot {display:grid;place-items:center;aspect-ratio:4/3;width:100%;background:#f4efe4a0;border:1px solid #a08b6169;color:var(--ph-dark-muted);padding:.7rem;}
+.raptors-page .raptors-anatomy-slot svg {width:2.75rem;opacity:.6;}
+.raptors-page .raptors-anatomy-slot span {font:400 1.1rem/1.25 var(--ph-serif);}
+.raptors-page .raptors-anatomy-focus {font:400 .98rem/1.65 var(--ph-sans);margin-top:1rem;color:var(--ph-ink);}
+@media(max-width:1160px) {
+ .raptors-page .raptors-sense-row {grid-template-columns:3.1rem minmax(0,1fr);gap:.6rem 1rem;}
+ .raptors-page .raptors-sense-icon {width:3.1rem;}
+ .raptors-page .raptors-sense-description {grid-column:2;border-left:0;padding-left:0;}
+}
+@media(max-width:760px) {
+ .raptors-page .raptors-senses-spread {grid-template-columns:minmax(0,1fr);grid-template-areas:"heading" "portrait" "rows";gap:1.5rem;}
+ .raptors-page .raptors-portrait-slot {min-height:clamp(15rem,65vw,25rem);}
+ .raptors-page .raptors-anatomy-grid {grid-template-columns:1fr;gap:1.3rem;}
+ .raptors-page .raptors-anatomy-study {padding:0;}
+ .raptors-page .raptors-anatomy-study+.raptors-anatomy-study {border-left:0;border-top:1px solid #a08b6185;padding-top:1.3rem;}
+ .raptors-page .raptors-anatomy-species {min-height:0;}
+ .raptors-page .raptors-anatomy-slot {aspect-ratio:3/2;}
+}
