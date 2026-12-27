@@ -308,3 +308,17 @@ body:not(.home-page) :is(main, .sources-box, .modal-content, footer) :is(a, butt
     outline: 2px solid var(--ph-accent);
     outline-offset: 2px;
 }
+
+/* Unpublished Bird Guide chapters are informational, never dead links. */
+.phase-nav #bird-guide-links { min-width:min(17rem,calc(100vw - 2rem)); }
+.phase-nav #bird-guide-links .phase-chapter-pending {
+    display:flex; flex-direction:column; justify-content:center; gap:.13rem;
+    min-height:44px; padding:.45rem .75rem; color:var(--ph-muted);
+    font-size:.91rem; line-height:1.35;
+}
+.phase-nav #bird-guide-links .phase-chapter-pending small {
+    color:var(--ph-muted); font-size:.68rem; line-height:1.25;
+}
+@media(max-width:760px) {
+    .phase-nav #bird-guide-links { min-width:0; }
+}
