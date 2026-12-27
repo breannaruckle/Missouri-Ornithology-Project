@@ -1,0 +1,39 @@
+/* Homepage hero: approved localized illustration fade and responsive artwork framing. */
+.home-hero .hero-media { left:0; }
+.home-hero .hero-media img { object-position: 88% center; }
+.home-hero .hero-scrim {
+ background:
+ linear-gradient(90deg, rgba(17,19,17,.99) 0%, rgba(17,19,17,.97) 29%, rgba(17,19,17,.92) 40%, rgba(17,19,17,.78) 50%, rgba(17,19,17,.26) 62%, transparent 76%),
+ linear-gradient(0deg, rgba(17,19,17,.9) 0%, rgba(17,19,17,.32) 12%, transparent 27%, transparent 87%, rgba(17,19,17,.23) 100%);
+}
+@media (max-width: 760px) {
+ .home-hero .hero-media { inset:var(--ph-header) 0 auto; height:clamp(225px,72vw,380px); }
+ .home-hero .hero-media img { object-position:86% center; }
+ .home-hero .hero-scrim {
+   background: linear-gradient(180deg, rgba(17,19,17,.08) 0, transparent calc(var(--ph-header) + 85px), rgba(17,19,17,.09) calc(var(--ph-header) + 120px), rgba(17,19,17,.83) calc(var(--ph-header) + 215px), var(--ph-ink) calc(var(--ph-header) + 285px));
+ }
+}
+/* Keep the crest below the existing navigation without moving the content. */
+@media (min-width:761px) {
+ .home-hero .hero-media { top:var(--ph-header); }
+ .home-hero .hero-media img { object-position:88% top; }
+}
+@media (min-width:1700px) {
+ .home-hero .hero-media img { object-fit:contain; object-position:right top; }
+}
+@media (min-width:761px) and (max-width:1000px) {
+ .home-hero .hero-media { inset:var(--ph-header) 0 auto; height:min(65vw,500px); }
+ .home-hero .hero-media img { object-position:right top; }
+ .home-hero .hero-scrim {
+  background:
+  linear-gradient(90deg, rgba(17,19,17,.99) 0%, rgba(17,19,17,.96) 27%, rgba(17,19,17,.89) 39%, rgba(17,19,17,.72) 49%, rgba(17,19,17,.22) 65%, transparent 82%),
+  linear-gradient(180deg, transparent 0, transparent calc(var(--ph-header) + 250px), rgba(17,19,17,.55) calc(var(--ph-header) + 365px), var(--ph-ink) calc(var(--ph-header) + 500px));
+ }
+}
+@media (min-width:1700px) {
+ .home-hero .hero-scrim {
+  background:
+  linear-gradient(90deg, var(--ph-ink) 0%, var(--ph-ink) 26%, rgba(17,19,17,.97) 29%, rgba(17,19,17,.92) 40%, rgba(17,19,17,.78) 50%, rgba(17,19,17,.26) 62%, transparent 76%),
+  linear-gradient(0deg, rgba(17,19,17,.9) 0%, rgba(17,19,17,.32) 12%, transparent 27%, transparent 87%, rgba(17,19,17,.23) 100%);
+ }
+}
