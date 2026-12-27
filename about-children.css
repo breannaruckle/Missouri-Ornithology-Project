@@ -1,0 +1,57 @@
+/* About Phase 03 — compact, typography-led, and entirely page scoped. */
+.about-page .about-children-section {
+    background: var(--ph-stone);
+    color: var(--ph-ink);
+    color-scheme: light;
+    padding: clamp(2.8rem,4.25vw,4rem) var(--ph-gutter) clamp(3rem,4.5vw,4.5rem);
+    text-align: center;
+}
+.about-page .about-children-inner {
+    max-width: 83rem;
+    margin-inline: auto;
+}
+.about-page .about-children-ornament {
+    display: block;
+    width: min(100%, 22rem);
+    height: auto;
+    margin: 0 auto clamp(1.25rem,2vw,1.8rem);
+    opacity: .88;
+}
+.about-page .about-children-heading {
+    font: 400 clamp(2.35rem,4.35vw,3.85rem)/1.09 var(--ph-serif);
+    color: var(--ph-ink);
+    letter-spacing: -.035em;
+    margin: 0 auto;
+    max-width: 45ch;
+    text-wrap: balance;
+}
+.about-page .about-children-rule {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: .8rem;
+    width: min(100%, 28rem);
+    margin: clamp(1.25rem,2.1vw,1.8rem) auto clamp(1.6rem,2.9vw,2.35rem);
+    color: var(--ph-border);
+}
+.about-page .about-children-rule::before,
+.about-page .about-children-rule::after {
+    content: "";
+    border-top: 1px solid currentColor;
+    flex: 1;
+    opacity: .65;
+}
+.about-page .about-children-rule svg { width: 2rem; height: 1.25rem; flex: none; }
+.about-page .about-children-prose {
+    max-width: 48rem;
+    margin-inline: auto;
+    font: 400 clamp(1rem,1.18vw,1.1rem)/1.75 var(--ph-sans);
+    color: var(--ph-ink);
+}
+.about-page .about-children-prose p + p { margin-block-start: 1.3em; }
+@media (max-width: 760px) {
+    .about-page .about-children-section { padding-block: 2.65rem 3.25rem; }
+    .about-page .about-children-ornament { width: min(88%, 18rem); }
+    .about-page .about-children-heading { font-size: clamp(2.1rem,8.9vw,3.5rem); max-width: 22ch; }
+    .about-page .about-children-prose { text-align: left; }
+}

@@ -1,0 +1,177 @@
+/* About Phase 06 — original narrative, conceptual illustration, accessible status. */
+.about-page .about-tech-section {
+    background: var(--ph-ink);
+    color: var(--ph-ivory);
+    color-scheme: dark;
+    padding: clamp(3.5rem,5.5vw,5.25rem) var(--ph-gutter) clamp(3.5rem,5.5vw,5.25rem);
+}
+.about-page .about-tech-inner {
+    max-width: 83rem;
+    margin-inline: auto;
+}
+.about-page .about-tech-main {
+    display: grid;
+    grid-template-columns: minmax(0,1.04fr) minmax(0,.96fr);
+    align-items: start;
+    gap: clamp(2.5rem,5.4vw,5rem);
+}
+.about-page .about-tech-copy { min-width: 0; }
+.about-page .about-tech-heading {
+    font: 400 clamp(2.55rem,4.5vw,4.5rem)/1.07 var(--ph-serif);
+    letter-spacing: -.035em;
+    color: var(--ph-ivory);
+    margin: 0;
+}
+.about-page .about-tech-heading em { display: block; font-weight: inherit; }
+.about-page .about-tech-rule {
+    display: flex;
+    align-items: center;
+    gap: .85rem;
+    color: var(--ph-muted);
+    margin: clamp(1.5rem,2.5vw,2.1rem) 0 clamp(1.5rem,2.6vw,2.2rem);
+}
+.about-page .about-tech-rule::before, .about-page .about-tech-rule::after {
+    content: "";
+    border-top: 1px solid currentColor;
+    opacity: .55;
+    flex: 1;
+}
+.about-page .about-tech-rule svg { width: 2.1rem; height: 1.2rem; flex: none; }
+.about-page .about-tech-prose {
+    font: 400 clamp(1rem,1.18vw,1.1rem)/1.75 var(--ph-sans);
+    color: var(--ph-ivory);
+}
+.about-page .about-tech-prose p + p,
+.about-page .about-tech-prose ul + p { margin-block-start: 1.15em; }
+.about-page .about-tech-prose .about-tech-work {
+    list-style: none;
+    display: grid;
+    grid-template-columns: minmax(0,1fr);
+    gap: .45rem;
+    padding: 0 0 0 .3rem;
+    margin: .85rem 0 1.35rem;
+}
+.about-page .about-tech-work li {
+    position: relative;
+    padding-inline-start: 1.05rem;
+    color: var(--ph-muted);
+}
+.about-page .about-tech-work li::before {
+    content: "";
+    position: absolute;
+    left: 0;
+    top: .78em;
+    width: .36rem;
+    border-top: 1px solid var(--ph-accent);
+}
+.about-page .about-tech-side { min-width: 0; padding-block-start: clamp(0rem,3.8vw,3rem); }
+.about-page .about-tech-vision {
+    margin: 0;
+    text-align: center;
+}
+.about-page .about-tech-art {
+    display: block;
+    width: 100%;
+    height: auto;
+    margin: 0 auto;
+}
+.about-page .about-tech-branches {
+    display: block;
+    width: 100%;
+    height: auto;
+    margin: .3rem auto -.5rem;
+    max-height: 5rem;
+    color: var(--ph-muted);
+}
+.about-page .about-tech-nodes {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    display: grid;
+    grid-template-columns: repeat(3,minmax(0,1fr));
+    gap: 1rem;
+    align-items: start;
+}
+.about-page .about-tech-node {
+    min-width: 0;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: .55rem;
+}
+.about-page .about-tech-node > svg {
+    width: clamp(3.1rem,6.4vw,5.8rem);
+    height: clamp(3.1rem,6.4vw,5.8rem);
+    color: var(--ph-accent);
+}
+.about-page .about-tech-node-name {
+    font: italic 400 clamp(1.12rem,1.6vw,1.5rem)/1.2 var(--ph-serif);
+    color: var(--ph-ivory);
+}
+.about-page .about-tech-node-status {
+    color: var(--ph-muted);
+    font: 400 .78rem/1.4 var(--ph-sans);
+}
+.about-page .about-tech-vision figcaption {
+    font: italic 400 1.14rem/1.5 var(--ph-serif);
+    color: var(--ph-ivory);
+    margin-top: 1.6rem;
+}
+.about-page .about-tech-vision figcaption span {
+    display: block;
+    font: 400 .79rem/1.5 var(--ph-sans);
+    margin-top: .3rem;
+    color: var(--ph-muted);
+}
+.about-page .about-tech-status {
+    margin-top: clamp(2rem,3.4vw,3rem);
+    border-top: 1px solid var(--ph-border);
+}
+.about-page .about-tech-status-heading {
+    font: 400 clamp(1.4rem,1.9vw,1.85rem)/1.2 var(--ph-serif);
+    color: var(--ph-ivory);
+    margin: 1.65rem 0 .35rem;
+}
+.about-page .about-tech-status dl { margin: 0; }
+.about-page .about-tech-status dl > div {
+    padding: 1rem 0;
+    border-bottom: 1px solid var(--ph-border);
+}
+.about-page .about-tech-status dt {
+    font: 600 .83rem/1.4 var(--ph-sans);
+    color: var(--ph-accent);
+    margin: 0 0 .38rem;
+}
+.about-page .about-tech-status dd {
+    margin: 0;
+    font: 400 clamp(.95rem,1.13vw,1.05rem)/1.65 var(--ph-sans);
+    color: var(--ph-muted);
+}
+.about-page .about-tech-disciplines {
+    display: grid;
+    grid-template-columns: repeat(3,minmax(0,1fr));
+    list-style: none;
+    border-top: 1px solid var(--ph-border);
+    margin: clamp(2.5rem,5vw,4.3rem) 0 0;
+    padding: clamp(1.6rem,3.2vw,2.6rem) 0 0;
+    text-align: center;
+}
+.about-page .about-tech-disciplines li { display: flex; flex-direction: column; align-items: center; gap: .85rem; padding: .45rem 1rem; }
+.about-page .about-tech-disciplines li + li { border-inline-start: 1px solid var(--ph-border); }
+.about-page .about-tech-disciplines svg { width: 3rem; height: 3rem; color: var(--ph-accent); }
+.about-page .about-tech-disciplines span { font: italic 400 clamp(1.25rem,2vw,1.85rem)/1.25 var(--ph-serif); color: var(--ph-ivory); }
+@media (max-width: 1000px) {
+    .about-page .about-tech-main { grid-template-columns: minmax(0,1fr); max-width: 43rem; margin-inline: auto; }
+    .about-page .about-tech-side { padding-block-start: 0; }
+    .about-page .about-tech-art { max-width: 34rem; }
+}
+@media (max-width: 560px) {
+    .about-page .about-tech-section { padding-block: 2.8rem 3.25rem; }
+    .about-page .about-tech-heading { font-size: clamp(2.35rem,8.9vw,3.4rem); }
+    .about-page .about-tech-nodes { gap: .55rem; }
+    .about-page .about-tech-node-name { font-size: 1.12rem; }
+    .about-page .about-tech-node-status { font-size: .73rem; }
+    .about-page .about-tech-disciplines { grid-template-columns: minmax(0,1fr); max-width: 25rem; margin-inline: auto; }
+    .about-page .about-tech-disciplines li { padding: 1rem .5rem; }
+    .about-page .about-tech-disciplines li + li { border-inline-start: none; border-top: 1px solid var(--ph-border); }
+}
