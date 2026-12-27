@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 260" width="800" height="260" fill="none" stroke="#ded2b1" stroke-linecap="round" stroke-linejoin="round">
+<defs>
+ <pattern id="hatch" width="4" height="4" patternTransform="rotate(40)" patternUnits="userSpaceOnUse"><path d="M0 0V4" stroke="#ded2b1" stroke-width=".65" opacity=".65"/></pattern>
+ <pattern id="hatch2" width="5" height="5" patternTransform="rotate(-40)" patternUnits="userSpaceOnUse"><path d="M0 0V5" stroke="#ded2b1" stroke-width=".85" opacity=".8"/></pattern>
+ <g id="leaf">
+   <path d="M0 0Q-25-8-33-39Q-1-39 14-17Q18-8 0 0Z" fill="#111311" stroke-width="1.2"/>
+   <path d="M0 0L-33-39M-8-9L-26-13M-16-19L-31-25M-8-9L4-16M-15-18L-7-25M-25-29L-21-33" stroke-width=".8"/>
+   <path d="M0 0Q-25-8-33-39Q-1-39 14-17Q18-8 0 0Z" fill="url(#hatch)" stroke="none" opacity=".48"/>
+ </g>
+ <g id="dogwood" stroke-width="1.1">
+  <path d="M0-5Q-22-16-17-31Q-12-43-2-37Q3-43 9-35Q20-22 5-5M5 0Q17-24 32-19Q45-13 39-3Q44 5 34 12Q22 20 5 5M0 5Q19 23 11 34Q3 45-4 36Q-16 42-20 28Q-24 15-5 5M-5 0Q-19 18-33 10Q-44 3-36-5Q-42-15-31-20Q-18-26-5-5" fill="#111311"/>
+  <path d="M0-8L-2-34M7 0L35-7M1 8L-4 32M-8-1L-31-7M-5-15L-12-29M2-14L8-27M14-5L29-14M14 4L29 6M1 14L7 28M-8 12L-16 23M-15 5L-28 5M-14-6L-27-14" stroke-width=".75"/>
+  <circle r="7" fill="#111311"/><circle cx="-2" cy="-2" r="1.5"/><circle cx="2" cy="2" r="1.5"/><circle cx="3" cy="-3" r="1.1"/><circle cx="-3" cy="3" r="1.1"/>
+ </g>
+</defs>
+<!-- Dogwood branches extend out from the central perch. -->
+<g stroke-width="1.7">
+ <path d="M385 224Q252 164 95 181Q54 183 22 197M155 184Q112 141 67 139M233 184Q197 128 163 102M285 195Q256 148 268 113M422 217Q538 179 671 161Q731 152 779 179M545 185Q566 127 614 110M668 161Q708 121 751 118M492 197Q498 155 480 134"/>
+ <use href="#leaf" transform="translate(66 139) rotate(-20)"/><use href="#leaf" transform="translate(105 161) rotate(50)"/><use href="#leaf" transform="translate(102 179) rotate(-42)"/><use href="#leaf" transform="translate(145 182) rotate(-102)"/><use href="#leaf" transform="translate(176 121) rotate(12)"/><use href="#leaf" transform="translate(198 145) rotate(62)"/><use href="#leaf" transform="translate(239 179) rotate(-96)"/><use href="#leaf" transform="translate(266 139) rotate(18)"/><use href="#leaf" transform="translate(480 134) rotate(-5)"/><use href="#leaf" transform="translate(510 180) rotate(-75)"/><use href="#leaf" transform="translate(563 144) rotate(-5)"/><use href="#leaf" transform="translate(599 121) rotate(49)"/><use href="#leaf" transform="translate(638 166) rotate(-99)"/><use href="#leaf" transform="translate(705 139) rotate(24)"/><use href="#leaf" transform="translate(750 118) rotate(55)"/><use href="#leaf" transform="translate(730 164) rotate(155)"/>
+ <use href="#dogwood" transform="translate(166 105) rotate(-14) scale(.83)"/><use href="#dogwood" transform="translate(615 110) rotate(24) scale(.88)"/>
+</g>
+<!-- Eastern Bluebird: rounded thrush profile, slim bill, shaded blue upperparts, contrasting breast and pale belly. -->
+<g transform="translate(274 4)" stroke-width="1.5">
+ <path d="M63 156L14 226Q10 237 18 235L38 224L88 172Z" fill="#111311"/>
+ <path d="M63 156L14 226Q10 237 18 235L38 224L88 172Z" fill="url(#hatch2)" stroke="none"/>
+ <path d="M23 226L75 165M32 225L81 171" stroke-width=".9"/>
+ <path d="M61 157Q58 129 79 98Q99 70 126 59Q136 30 158 20Q177 10 196 21Q219 34 220 58L218 71Q225 93 218 121Q208 165 172 182Q138 196 107 181Q80 181 61 157Z" fill="#111311"/>
+ <path d="M61 157Q58 129 79 98Q99 70 126 59Q136 30 158 20Q177 10 196 21Q219 34 220 58L214 66Q192 71 178 88Q157 108 145 132Q112 172 80 173Z" fill="url(#hatch2)" stroke="none"/>
+ <path d="M216 69Q189 77 178 96Q167 132 142 155Q158 167 181 160Q202 145 212 123Q222 95 216 69Z" fill="url(#hatch)" stroke="none"/>
+ <path d="M204 140Q189 163 173 175Q146 186 119 176" stroke-width=".8" stroke-dasharray="1.5 3"/>
+ <path d="M219 57Q236 56 250 63Q236 64 218 70Z" fill="#111311"/>
+ <path d="M219 62L244 63" stroke-width=".8"/>
+ <circle cx="202" cy="49" r="5.5" fill="#111311"/><circle cx="203.5" cy="47.5" r="1.3" fill="#ded2b1" stroke="none"/>
+ <path d="M194 39Q201 35 210 42M214 57Q210 64 203 67" stroke-width=".8"/>
+ <path d="M70 139Q93 91 132 83Q155 83 164 102Q161 128 134 151Q111 172 79 179Q69 166 70 139Z" fill="#111311"/>
+ <path d="M70 139Q93 91 132 83Q155 83 164 102Q161 128 134 151Q111 172 79 179Q69 166 70 139Z" fill="url(#hatch2)" stroke="none"/>
+ <path d="M77 142Q107 105 151 94M73 153Q103 116 157 104M77 164Q108 130 151 117M86 173Q116 143 142 136M100 162Q119 151 136 143" stroke-width="1.1"/>
+ <path d="M95 111Q100 120 109 120M107 104Q112 113 120 113M120 96Q125 106 133 104M96 127Q102 137 110 135M109 119Q115 128 124 125M123 112Q129 120 136 116" stroke-width=".9"/>
+ <path d="M143 184L139 199L148 203M148 203L157 197M148 204L135 203M178 181L178 195L190 199M190 199L199 193M190 199L178 203" stroke-width="2"/>
+</g>
+<g stroke-width="1.6">
+ <path d="M374 251V209Q400 193 428 200L464 208V252M374 209Q405 218 464 208M380 215V247M388 218L391 251M402 218L399 250M414 219V251M426 219L429 252M442 218V248M455 214L451 251" fill="#111311"/>
+ <path d="M374 209Q405 194 464 208Q434 219 402 216Q385 216 374 209ZM382 209Q410 203 452 210" fill="url(#hatch)" stroke-width="1.2"/>
+ <path d="M52 251H746" opacity=".26" stroke-width=".8"/>
+</g>
+</svg>

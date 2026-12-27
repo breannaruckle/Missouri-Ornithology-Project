@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 -12 900 162" width="900" height="162" fill="none" stroke="#ded2b1" stroke-linecap="round" stroke-linejoin="round">
+<defs>
+<pattern id="fine" width="4" height="4" patternTransform="rotate(42)" patternUnits="userSpaceOnUse"><path d="M0 0V4" stroke="#ded2b1" stroke-width=".65" opacity=".6"/></pattern>
+<g id="grass" stroke-width="1.05">
+<path d="M0 132Q-25 69-65 50Q-29 81 0 132M0 132Q-3 55 20 18Q10 65 0 132M0 132Q33 76 63 65Q25 99 0 132M0 132Q-31 107-60 101Q-38 111 0 132M0 132Q9 77-18 34Q-21 72 0 132M0 132Q33 111 53 111Q30 122 0 132"/>
+<path d="M0 132Q10 74 46 40M42 44l-6-18m9 12 15-10m-22 22-14-8m18 2 17-4" stroke-width=".9"/>
+</g>
+<g id="cone" stroke-width="1.05">
+<path d="M0 133Q-7 70 2 30M-3 83Q-38 49-53 48Q-50 74-3 89M-3 102Q19 65 47 64Q41 91-3 107M-3 86L-45 54M-2 104L40 70"/>
+<path d="M-19 23Q-14-5 3-8Q20-7 24 22Q10 30-19 23Z" fill="url(#fine)"/>
+<path d="M-16 20Q-40 23-55 49Q-36 43-9 25M-10 24Q-31 41-29 57Q-17 47-3 27M-3 25Q-9 48 2 62Q9 49 5 27M8 26Q19 52 31 53Q29 37 16 25M17 23Q45 32 54 48Q38 45 20 24"/>
+<path d="M-13 17L15 0M-15 11L9-5M-6 22L20 10M2 24L22 17" stroke-width=".8"/>
+</g>
+</defs>
+<g opacity=".9">
+<use href="#grass" transform="translate(85 4) scale(.95)"/><use href="#grass" transform="translate(125 39) scale(.7)"/><use href="#cone" transform="translate(195 3) scale(1)"/><use href="#cone" transform="translate(250 46) scale(.67)"/><use href="#grass" transform="translate(291 12) scale(.9)"/><use href="#grass" transform="translate(344 55) scale(.6)"/>
+<use href="#grass" transform="translate(428 40) scale(.7)"/><use href="#grass" transform="translate(499 0) scale(1.02)"/><use href="#grass" transform="translate(561 17) scale(.87)"/><use href="#cone" transform="translate(639 25) scale(.82)"/><use href="#grass" transform="translate(715 10) scale(.95)"/><use href="#grass" transform="translate(775 33) scale(.78)"/><use href="#grass" transform="translate(835 61) scale(.55)"/>
+<path d="M20 137Q130 134 250 138T500 137T880 137M314 137Q329 119 354 128Q373 94 420 103Q443 108 459 135M370 128Q394 115 412 124M387 111l14 12m15-14 11 18M27 141H148m23 2h92m56-1h119m63 1h148m35-2h141" stroke-width="1.05"/>
+</g>
+</svg>
