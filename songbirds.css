@@ -515,3 +515,30 @@
 /* Section 01 — supplied ornithological plate; preserve the entire parchment border and labels. */
 .songbirds-page .songbirds-diversity-plate {display:block;width:100%;height:auto;aspect-ratio:3/2;object-fit:contain;}
 .songbirds-page .songbirds-plate figcaption a {color:inherit;text-decoration:underline;text-underline-offset:.17em;}
+
+/* Section 02 — feather the actual square syrinx artwork, not its 4:3 board.
+   The asymmetric top/right fades protect the trachea and Bronchi label.
+   Unsupported mask-compositing browsers retain the original unmasked artwork. */
+@supports ((mask-image: linear-gradient(black, transparent)) and (mask-composite: intersect)) or ((-webkit-mask-image: linear-gradient(black, transparent)) and (-webkit-mask-composite: source-in)) {
+ .songbirds-page .songbirds-anatomy-artwork img {
+  --syrinx-mask-x:linear-gradient(90deg, transparent 0%, rgba(0,0,0,.35) 2.5%, rgba(0,0,0,.82) 5.5%, #000 9%, #000 94%, rgba(0,0,0,.8) 96%, rgba(0,0,0,.35) 98%, transparent 100%);
+  --syrinx-mask-y:linear-gradient(180deg, transparent 0%, rgba(0,0,0,.72) 2%, #000 5.5%, #000 90%, rgba(0,0,0,.82) 94%, rgba(0,0,0,.35) 97.5%, transparent 100%);
+  -webkit-mask-image:var(--syrinx-mask-x),var(--syrinx-mask-y);
+  -webkit-mask-size:75% 100%;
+  -webkit-mask-position:center;
+  -webkit-mask-repeat:no-repeat;
+  -webkit-mask-composite:source-in;
+  mask-image:var(--syrinx-mask-x),var(--syrinx-mask-y);
+  mask-size:75% 100%;
+  mask-position:center;
+  mask-repeat:no-repeat;
+  mask-mode:alpha;
+  mask-composite:intersect;
+ }
+ @media(max-width:760px) {
+  .songbirds-page .songbirds-anatomy-artwork img {
+   -webkit-mask-size:100% 100%;
+   mask-size:100% 100%;
+  }
+ }
+}
