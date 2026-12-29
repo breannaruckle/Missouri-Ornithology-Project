@@ -542,3 +542,7 @@
   }
  }
 }
+
+/* Songbirds educational expansion 01–03: natural paragraph rhythm; no global typography changes. */
+.songbirds-page .songbirds-science-copy .songbirds-science-body + .songbirds-science-body {margin-top:1.05em;}
+.songbirds-page .songbirds-adaptations .songbirds-study-copy p + p {margin-top:1.05em;}
