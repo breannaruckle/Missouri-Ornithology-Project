@@ -498,3 +498,29 @@
  .raptors-page .raptors-conservation-success-spread {grid-template-columns:minmax(0,1fr);gap:1.3rem;}
  .raptors-page .raptors-conservation-kicker {font-size:.67rem;letter-spacing:.1em;}
 }
+
+/* Raptors educational expansion 04–07: normal paragraph rhythm without typography or palette changes. */
+.raptors-page .raptors-hunt-topics p + p,
+.raptors-page .raptors-habitats-topics p + p {margin-top:1.05em;}
+@media (min-width:901px) {
+ .raptors-page .raptors-habitats-spread {grid-template-columns:minmax(0,0.9fr) minmax(0,1.1fr);align-items:center;}
+ .raptors-page .raptors-habitats-photo img {aspect-ratio:2/3;object-fit:contain;}
+ .raptors-page .raptors-habitats-topics p {max-width:74ch;}
+}
+.raptors-page .raptors-explore-closing p {color:var(--ph-muted);}
+
+/* Section 05: two existing licensed Missouri landscapes, with separate credit captions. */
+.raptors-page .raptors-habitats-photo-stack {display:grid;grid-template-columns:minmax(0,1fr);gap:clamp(1.2rem,2.4vw,2.15rem);min-width:0;}
+@media (min-width:1101px) {
+ .raptors-page .raptors-habitats-prairie img {aspect-ratio:5/7;object-fit:contain;}
+}
+@media (min-width:601px) and (max-width:1100px) {
+ .raptors-page .raptors-habitats-spread {grid-template-columns:minmax(0,1fr);max-width:43rem;margin-inline:auto;gap:1.9rem;}
+ .raptors-page .raptors-habitats-topics p {max-width:none;}
+ .raptors-page .raptors-habitats-photo-stack {grid-template-columns:repeat(2,minmax(0,1fr));align-items:start;}
+ .raptors-page .raptors-habitats-photo-stack img {aspect-ratio:2/3;object-fit:cover;object-position:center;}
+ .raptors-page .raptors-habitats-prairie img {object-position:50% 65%;}
+}
+@media (max-width:600px) {
+ .raptors-page .raptors-habitats-prairie img {object-position:50% 65%;}
+}
