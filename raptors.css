@@ -389,3 +389,72 @@
  .raptors-page .raptors-habitats-topics h3 {font-size:1.7rem;}
  .raptors-page .raptors-habitats-topics p {font-size:1rem;}
 }
+
+/* Section 07 — Explore Missouri's Raptors. Same gallery structure as Songbirds, cream palette from the approved mockup. Open natural-history collection. */
+.raptors-page .raptors-explore-section {--raptors-gallery-accent:#4e5149;--raptors-gallery-border:#a08b61;background:var(--ph-stone);color:var(--ph-ink);color-scheme:light;padding:clamp(3rem,6.2vw,5.8rem) 0 clamp(3rem,5.2vw,5rem);}
+.raptors-page .raptors-explore-inner {max-width:calc(83rem + var(--ph-gutter)*2);padding-inline:var(--ph-gutter);margin-inline:auto;width:100%;min-width:0;}
+.raptors-page .raptors-explore-heading {position:relative;isolation:isolate;text-align:center;background:none;padding-inline:clamp(0rem,8vw,7rem);margin:0 auto clamp(2rem,4vw,3.5rem);}
+.raptors-page .raptors-explore-kicker {display:flex;align-items:center;justify-content:center;gap:clamp(.5rem,1.7vw,1.3rem);font:600 .75rem/1.5 var(--ph-sans);color:var(--raptors-gallery-accent);letter-spacing:.15em;text-transform:uppercase;margin:0 auto .8rem;max-width:46rem;}
+.raptors-page .raptors-explore-kicker::before,.raptors-page .raptors-explore-kicker::after {content:"";flex:1;border-top:1px solid var(--raptors-gallery-accent);opacity:.7;}
+.raptors-page .raptors-explore-heading h2 {font:400 clamp(2.6rem,5.4vw,4.8rem)/1.05 var(--ph-serif);letter-spacing:-.035em;color:var(--ph-ink);margin:0;}
+.raptors-page .raptors-explore-subtitle {font:italic 400 clamp(1.22rem,2.25vw,2rem)/1.35 var(--ph-serif);color:var(--raptors-gallery-accent);margin:.85rem auto 0;max-width:55ch;}
+.raptors-page .raptors-explore-ornament,.raptors-page .raptors-explore-closing-art {position:absolute;top:0;width:clamp(4.5rem,9vw,8rem);color:var(--raptors-gallery-accent);opacity:.55;z-index:-1;pointer-events:none;}
+.raptors-page .raptors-explore-ornament svg,.raptors-page .raptors-explore-closing-art svg {width:100%;height:auto;display:block;}
+.raptors-page .raptors-explore-ornament-left {left:0;}
+.raptors-page .raptors-explore-ornament-right {right:0;}
+.raptors-page .raptors-explore-grid {display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(1.8rem,3.2vw,3.35rem) clamp(1rem,2.6vw,2.3rem);padding:0;margin:0 auto;max-width:72rem;list-style:none;align-items:start;}
+.raptors-page .raptors-explore-species,.raptors-page .raptors-explore-entry {min-width:0;margin:0;text-align:center;}
+.raptors-page .raptors-explore-entry img {display:block;width:100%;height:auto;aspect-ratio:1;object-fit:contain;border:1px solid var(--raptors-gallery-border);border-radius:.65rem;}
+.raptors-page .raptors-explore-entry figcaption {margin-top:.95rem;}
+.raptors-page .raptors-explore-entry h3 {color:var(--ph-ink);font:400 clamp(1.38rem,2.2vw,2rem)/1.15 var(--ph-serif);letter-spacing:-.016em;margin:0 0 .38rem;}
+.raptors-page .raptors-explore-scientific {display:flex;align-items:center;justify-content:center;gap:.65rem;font:italic 400 clamp(.98rem,1.45vw,1.2rem)/1.4 var(--ph-serif);color:var(--raptors-gallery-accent);margin:0;}
+.raptors-page .raptors-explore-scientific::before,.raptors-page .raptors-explore-scientific::after {content:"";flex:1;max-width:3rem;min-width:.5rem;border-top:1px solid var(--raptors-gallery-accent);opacity:.75;}
+.raptors-page .raptors-explore-scientific i {min-width:0;overflow-wrap:normal;}
+/* When the Guide supports actual species routes, the figure can be wrapped in .raptors-explore-profile.
+   Only genuine anchors get hover/focus styles, so unavailable destinations do not imply interactivity. */
+.raptors-page a.raptors-explore-profile {display:block;color:var(--ph-ink);text-decoration:none;border-radius:.65rem;}
+.raptors-page a.raptors-explore-profile:hover h3 {text-decoration:underline;text-underline-offset:.2em;}
+.raptors-page a.raptors-explore-profile:focus-visible {outline:2px solid var(--raptors-gallery-accent);outline-offset:5px;}
+.raptors-page .raptors-explore-art-note {font:italic 400 .83rem/1.55 var(--ph-sans);text-align:center;color:var(--ph-dark-muted);max-width:80ch;margin:1.8rem auto 0;}
+.raptors-page .raptors-explore-closing {position:relative;isolation:isolate;text-align:center;border-top:1px solid var(--raptors-gallery-border);margin:clamp(1.75rem,3.2vw,3rem) auto 0;max-width:78rem;padding:clamp(1.6rem,3.2vw,2.8rem) clamp(0rem,8vw,8rem) 0;}
+.raptors-page .raptors-explore-closing-art {top:clamp(1.5rem,3vw,2.6rem);opacity:.42;}
+.raptors-page .raptors-explore-closing p {font:400 clamp(1.02rem,1.23vw,1.15rem)/1.75 var(--ph-sans);color:var(--ph-ink);max-width:76ch;margin:0 auto 1.5rem;}
+.raptors-page .raptors-explore-closing .raptors-explore-cta {display:inline-flex;align-items:center;justify-content:center;gap:.65rem;min-height:48px;padding:.8rem 1.2rem;background:var(--ph-ink);color:var(--ph-ivory);border:1px solid var(--ph-ink);border-radius:2px;text-decoration:none;font:600 .8rem/1.4 var(--ph-sans);letter-spacing:.045em;text-transform:uppercase;}
+.raptors-page .raptors-explore-closing .raptors-explore-cta:hover {background:var(--raptors-gallery-accent);color:var(--ph-ivory);}
+.raptors-page .raptors-explore-closing .raptors-explore-cta:focus-visible {outline:2px solid var(--ph-ink);outline-offset:4px;}
+@media(max-width:950px){
+ .raptors-page .raptors-explore-heading,.raptors-page .raptors-explore-closing {padding-inline:1rem;}
+ .raptors-page .raptors-explore-ornament,.raptors-page .raptors-explore-closing-art {width:4.5rem;opacity:.24;}
+ .raptors-page .raptors-explore-grid {grid-template-columns:repeat(2,minmax(0,1fr));max-width:45rem;}
+}
+@media(max-width:520px){
+ .raptors-page .raptors-explore-heading,.raptors-page .raptors-explore-closing {padding-inline:0;}
+ .raptors-page .raptors-explore-ornament,.raptors-page .raptors-explore-closing-art {display:none;}
+ .raptors-page .raptors-explore-kicker {font-size:.68rem;letter-spacing:.1em;}
+ .raptors-page .raptors-explore-grid {grid-template-columns:minmax(0,1fr);max-width:24rem;gap:2rem;}
+ .raptors-page .raptors-explore-entry h3 {font-size:1.7rem;}
+ .raptors-page .raptors-explore-scientific {font-size:1.05rem;}
+}
+
+
+.raptors-page .raptors-explore-intro {max-width:76ch;margin:1.45rem auto 0;font:400 clamp(1.02rem,1.23vw,1.15rem)/1.75 var(--ph-sans);color:var(--ph-ink);}
+.raptors-page .raptors-explore-intro p {margin:0 0 .8rem;}
+.raptors-page .raptors-explore-intro p:last-child {margin-bottom:0;}
+.raptors-page .raptors-explore-placeholder {display:grid;place-items:center;width:100%;aspect-ratio:1;box-sizing:border-box;border:1px solid var(--raptors-gallery-border);border-radius:.65rem;background:#a08b6110;color:var(--ph-dark-muted);padding:1rem;}
+.raptors-page .raptors-explore-placeholder span {font:italic 400 1rem/1.5 var(--ph-serif);}
+.raptors-page .raptors-explore-description {font:400 clamp(.97rem,1.13vw,1.06rem)/1.7 var(--ph-sans);color:var(--ph-ink);margin:.75rem 0 0;text-align:center;}
+
+/* Section 07B — preserve complete framed artwork, including embedded titles. */
+.raptors-page .raptors-explore-entry img {border:0;border-radius:.35rem;background:transparent;}
+
+/* Section 07 color refinement — match Songbirds dark editorial gallery. */
+.raptors-page .raptors-explore-section {
+ --raptors-gallery-accent:var(--ph-accent);
+ --raptors-gallery-border:var(--ph-accent);
+ background:var(--ph-ink);color:var(--ph-ivory);color-scheme:dark;
+}
+.raptors-page .raptors-explore-heading h2,.raptors-page .raptors-explore-entry h3,.raptors-page .raptors-explore-description,.raptors-page .raptors-explore-intro {color:var(--ph-ivory);}
+.raptors-page .raptors-explore-art-note {color:var(--ph-muted);}
+.raptors-page .raptors-explore-closing .raptors-explore-cta {background:var(--ph-accent);color:var(--ph-ink);border-color:var(--ph-accent);}
+.raptors-page .raptors-explore-closing .raptors-explore-cta:hover {background:var(--ph-ivory);color:var(--ph-ink);}
+.raptors-page .raptors-explore-closing .raptors-explore-cta:focus-visible,.raptors-page a.raptors-explore-profile:focus-visible {outline-color:var(--ph-ivory);}

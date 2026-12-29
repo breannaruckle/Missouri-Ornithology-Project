@@ -692,3 +692,15 @@ The four previously documented placeholders are now replaced. No generated photo
 ### Birds of Prey — Missouri's Raptors (December 29, 2026)
 
 - `images/raptors/current-river-clubhouse-bluff.webp` — Current River from Clubhouse Bluff, Ozark National Scenic Riverways, Missouri. National Park Service (individual photographer not identified). Original source: https://npgallery.nps.gov/AssetDetail/f6872cf1-155d-4519-3e6c-21f15b0f8f72; rights metadata explicitly states public domain, full granting rights. Original JPEG (2336×3504, 4,925,291 bytes, SHA-256 133c4d6fc557c92444f0627563555c5766289863dc9efabd6706bd40586420f3); public-facing WebP 1440×2160, quality 87, 724,846 bytes. Original proportions and natural colors retained; responsive CSS cover crop only. No EXIF copied.
+
+### Birds of Prey — Explore Missouri's Raptors (December 29, 2026)
+
+- Six AI-assisted conceptual natural-history illustrations supplied by Bre in a standalone plate, `Vintage North American Bird Field Guide.png` (1536×1024, 4,354,391 bytes, SHA-256 92936140553d1903265ca4f99408f228ee6218d948bb9330ac4a0903bd199e18). Original retained separately. Cropped only into six independent framed panels (all panel borders, original bird illustrations and embedded labels preserved); WebP q94, no stretching, recoloring or changes to anatomy. Scientific verification pending; not authoritative species-identification plates. Crop coordinates below are left/top/right/bottom, with exclusive right/bottom.
+  - `images/raptors/bald-eagle-gallery.webp` — Bald Eagle; crop (8, 8, 512, 497); 504×489, 143,566 bytes.
+  - `images/raptors/red-tailed-hawk-gallery.webp` — Red-tailed Hawk; crop (518, 8, 1026, 497); 508×489, 140,038 bytes.
+  - `images/raptors/american-kestrel-gallery.webp` — American Kestrel; crop (1030, 8, 1528, 497); 498×489, 132,842 bytes.
+  - `images/raptors/great-horned-owl-gallery.webp` — Great Horned Owl; crop (8, 502, 512, 998); 504×496, 149,212 bytes.
+  - `images/raptors/osprey-gallery.webp` — Osprey; crop (518, 502, 1026, 998); 508×496, 139,250 bytes.
+  - `images/raptors/turkey-vulture-gallery.webp` — Turkey Vulture; crop (1030, 502, 1528, 998); 498×496, 136,682 bytes.
+
+- No imagery extracted from the layout mockup. Accessible species names and descriptions remain HTML.
