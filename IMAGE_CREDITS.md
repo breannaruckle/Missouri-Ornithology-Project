@@ -704,3 +704,7 @@ The four previously documented placeholders are now replaced. No generated photo
   - `images/raptors/turkey-vulture-gallery.webp` — Turkey Vulture; crop (1030, 502, 1528, 998); 498×496, 136,682 bytes.
 
 - No imagery extracted from the layout mockup. Accessible species names and descriptions remain HTML.
+
+
+### Raptors Section 06 — conservation
+- `images/raptors/bald-eagle-austin-curlyymedia.webp`: Adult Bald Eagle (*Haliaeetus leucocephalus*) perched among bare woodland branches. Photographer: Austin Wright / Curlyy Media, [photography storefront](https://curlyymedia.pixieset.com/storefront/). Supplied directly by Bre on December 29 as `DSC01317-2.jpg` (1152×2048, 642,418 bytes, SHA-256 e8be87b693466203fabf0c5829638c363c91a8dee6fbf8262c5b8b336286beae). Copyright retained by photographer; Bre approved publication of this supplied photograph in the project website and public GitHub repository on December 29, 2026, following visual review. Not an open-license or public-domain claim. No capture location or date asserted. Proportional WebP optimization (1080×1920, q91, 410,114 bytes), no crop, no recoloring, no generative alteration; complete original watermark retained, EXIF stripped. Contributor photograph approved by Bre for this editorial feature.
