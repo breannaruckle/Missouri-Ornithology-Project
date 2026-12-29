@@ -498,3 +498,13 @@
  .raptors-page .raptors-conservation-success-spread {grid-template-columns:minmax(0,1fr);gap:1.3rem;}
  .raptors-page .raptors-conservation-kicker {font-size:.67rem;letter-spacing:.1em;}
 }
+
+/* Raptors educational expansion 04–07: normal paragraph rhythm without typography or palette changes. */
+.raptors-page .raptors-hunt-topics p + p,
+.raptors-page .raptors-habitats-topics p + p {margin-top:1.05em;}
+@media (min-width:901px) {
+ .raptors-page .raptors-habitats-spread {grid-template-columns:minmax(0,0.9fr) minmax(0,1.1fr);align-items:center;}
+ .raptors-page .raptors-habitats-photo img {aspect-ratio:2/3;object-fit:contain;}
+ .raptors-page .raptors-habitats-topics p {max-width:74ch;}
+}
+.raptors-page .raptors-explore-closing p {color:var(--ph-muted);}
