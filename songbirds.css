@@ -546,3 +546,17 @@
 /* Songbirds educational expansion 01–03: natural paragraph rhythm; no global typography changes. */
 .songbirds-page .songbirds-science-copy .songbirds-science-body + .songbirds-science-body {margin-top:1.05em;}
 .songbirds-page .songbirds-adaptations .songbirds-study-copy p + p {margin-top:1.05em;}
+
+/* Songbirds educational expansion 04–07: preserve type and artwork, accommodate longer copy. */
+.songbirds-page .songbirds-ecology-grid p + p,
+.songbirds-page .songbirds-migration-education p + p,
+.songbirds-page .songbirds-conservation-copy p + p {margin-top:1.05em;}
+@media (min-width:1101px) {
+ .songbirds-page .songbirds-migration-spread {grid-template-columns:minmax(0,1fr) minmax(0,1.5fr);}
+ .songbirds-page .songbirds-season-arch h3 {min-height:4.4em;}
+}
+.songbirds-page .songbirds-migration-education p {max-width:74ch;}
+@media (min-width:601px) and (max-width:1100px) { .songbirds-page .songbirds-season-arch h3 {min-height:2.2em;} }
+@media (max-width:600px) {
+ .songbirds-page .songbirds-season-arch h3 {min-height:0;}
+}
