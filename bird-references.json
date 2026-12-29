@@ -982,6 +982,90 @@
           "Missouri occurrence",
           "Missouri season and abundance"
         ]
+      },
+      {
+        "organization": "U.S. Fish and Wildlife Service",
+        "title": "Whooping Crane species account",
+        "url": "https://www.fws.gov/species/whooping-crane-grus-americana",
+        "supports": [
+          "Ecology and conservation"
+        ]
+      },
+      {
+        "organization": "U.S. Fish and Wildlife Service",
+        "title": "Whooping Crane species account",
+        "url": "https://www.fws.gov/press-release/2026-12/whooping-crane-draft-revised-recovery-plan-available",
+        "supports": [
+          "Ecology and conservation"
+        ]
+      },
+      {
+        "organization": "U.S. Fish and Wildlife Service",
+        "title": "Whooping Crane species account",
+        "url": "https://www.fws.gov/species-publication-action/endangered-and-threatened-wildlife-and-plants-establishment-3",
+        "supports": [
+          "Ecology and conservation"
+        ]
+      },
+      {
+        "organization": "Cornell Lab of Ornithology",
+        "title": "Whooping Crane identification",
+        "url": "https://www.allaboutbirds.org/guide/Whooping_Crane/id",
+        "supports": [
+          "Identification"
+        ]
+      },
+      {
+        "organization": "Cornell Lab of Ornithology",
+        "title": "Whooping Crane life history",
+        "url": "https://www.allaboutbirds.org/guide/whooping_crane/lifehistory",
+        "supports": [
+          "Habitat",
+          "Diet",
+          "Behavior",
+          "Nesting and development"
+        ]
+      },
+      {
+        "organization": "Cornell Lab of Ornithology",
+        "title": "Whooping Crane sounds",
+        "url": "https://www.allaboutbirds.org/guide/Whooping_Crane/sounds",
+        "supports": [
+          "Voice and vocalizations"
+        ]
+      },
+      {
+        "organization": "Missouri Department of Conservation",
+        "title": "Whooping Crane species reference",
+        "url": "https://mdc.mo.gov/magazines/conservationist/2012-01/news-events",
+        "supports": [
+          "Species ecology and conservation context"
+        ]
+      },
+      {
+        "organization": "Missouri Bird Records Committee",
+        "title": "Missouri annotated bird checklist",
+        "url": "https://mobirds.org/Birds/MOChecklist.aspx",
+        "supports": [
+          "Missouri occurrence",
+          "Missouri season and abundance"
+        ]
+      },
+      {
+        "organization": "BirdLife International",
+        "title": "Whooping Crane conservation assessment",
+        "url": "https://datazone.birdlife.org/species/factsheet/whooping-crane-grus-americana",
+        "supports": [
+          "Global conservation assessment"
+        ]
+      },
+      {
+        "organization": "International Crane Foundation",
+        "title": "Whooping Crane species reference",
+        "url": "https://savingcranes.org/wp-content/uploads/2024/11/crane_conservation_strategy_web_2019.pdf",
+        "supports": [
+          "Species ecology and conservation context"
+        ]
       }
     ]
   },
@@ -1583,6 +1667,59 @@
           "Missouri occurrence",
           "Missouri season and abundance"
         ]
+      },
+      {
+        "organization": "Cornell Lab of Ornithology",
+        "title": "Clay-colored Sparrow identification",
+        "url": "https://www.allaboutbirds.org/guide/clay-colored_sparrow/id",
+        "supports": [
+          "Identification"
+        ]
+      },
+      {
+        "organization": "Cornell Lab of Ornithology",
+        "title": "Clay-colored Sparrow life history",
+        "url": "https://www.allaboutbirds.org/guide/Clay-colored_Sparrow/lifehistory",
+        "supports": [
+          "Habitat",
+          "Diet",
+          "Behavior",
+          "Nesting and development"
+        ]
+      },
+      {
+        "organization": "Cornell Lab of Ornithology",
+        "title": "Clay-colored Sparrow sounds",
+        "url": "https://www.allaboutbirds.org/guide/Clay-colored_Sparrow/sounds",
+        "supports": [
+          "Voice and vocalizations"
+        ]
+      },
+      {
+        "organization": "Cornell Lab of Ornithology",
+        "title": "Clay-colored Sparrow species account",
+        "url": "https://www.allaboutbirds.org/guide/Clay-colored_Sparrow/overview",
+        "supports": [
+          "Identification",
+          "Ecology and behavior"
+        ]
+      },
+      {
+        "organization": "Missouri Bird Records Committee",
+        "title": "Missouri annotated bird checklist",
+        "url": "https://mobirds.org/Birds/MOChecklist.aspx",
+        "supports": [
+          "Missouri occurrence",
+          "Missouri season and abundance"
+        ]
+      },
+      {
+        "organization": "National Audubon Society",
+        "title": "Clay-colored Sparrow species reference",
+        "url": "https://explorer.audubon.org/explore/species/1184/clay-colored-sparrow/conservation-challenges?sidebar=collapse",
+        "supports": [
+          "Species ecology and conservation context"
+        ]
       }
     ]
   },
@@ -1607,6 +1744,58 @@
           "Nesting and development",
           "Diet",
           "Missouri occurrence"
+        ]
+      },
+      {
+        "organization": "Cornell Lab of Ornithology",
+        "title": "Henslow’s Sparrow identification",
+        "url": "https://www.allaboutbirds.org/guide/Henslows_Sparrow/id",
+        "supports": [
+          "Identification"
+        ]
+      },
+      {
+        "organization": "Cornell Lab of Ornithology",
+        "title": "Henslow’s Sparrow life history",
+        "url": "https://www.allaboutbirds.org/guide/Henslows_Sparrow/lifehistory",
+        "supports": [
+          "Habitat",
+          "Diet",
+          "Behavior",
+          "Nesting and development"
+        ]
+      },
+      {
+        "organization": "Missouri Department of Conservation",
+        "title": "Henslow’s Sparrow species reference",
+        "url": "https://mdc.mo.gov/discover-nature/places/diamond-grove-prairie-conservation-area",
+        "supports": [
+          "Species ecology and conservation context"
+        ]
+      },
+      {
+        "organization": "Missouri Department of Conservation",
+        "title": "Henslow’s Sparrow species reference",
+        "url": "https://mdc.mo.gov/discover-nature/places/osage-prairie-conservation-area",
+        "supports": [
+          "Species ecology and conservation context"
+        ]
+      },
+      {
+        "organization": "Missouri Bird Records Committee",
+        "title": "Missouri annotated bird checklist",
+        "url": "https://mobirds.org/Birds/MOChecklist.aspx",
+        "supports": [
+          "Missouri occurrence",
+          "Missouri season and abundance"
+        ]
+      },
+      {
+        "organization": "BirdLife International",
+        "title": "Henslow’s Sparrow conservation assessment",
+        "url": "https://datazone.birdlife.org/species/factsheet/henslows-sparrow-passerculus-henslowii",
+        "supports": [
+          "Global conservation assessment"
         ]
       }
     ]
@@ -1762,6 +1951,50 @@
           "Nesting and development",
           "Diet",
           "Missouri occurrence"
+        ]
+      },
+      {
+        "organization": "Cornell Lab of Ornithology",
+        "title": "Lincoln’s Sparrow identification",
+        "url": "https://www.allaboutbirds.org/guide/Lincolns_Sparrow/id",
+        "supports": [
+          "Identification"
+        ]
+      },
+      {
+        "organization": "Cornell Lab of Ornithology",
+        "title": "Lincoln’s Sparrow life history",
+        "url": "https://www.allaboutbirds.org/guide/Lincolns_Sparrow/lifehistory",
+        "supports": [
+          "Habitat",
+          "Diet",
+          "Behavior",
+          "Nesting and development"
+        ]
+      },
+      {
+        "organization": "Cornell Lab of Ornithology",
+        "title": "Lincoln’s Sparrow sounds",
+        "url": "https://www.allaboutbirds.org/guide/Lincolns_Sparrow/sounds",
+        "supports": [
+          "Voice and vocalizations"
+        ]
+      },
+      {
+        "organization": "Missouri Bird Records Committee",
+        "title": "Missouri annotated bird checklist",
+        "url": "https://mobirds.org/Birds/MOChecklist.aspx",
+        "supports": [
+          "Missouri occurrence",
+          "Missouri season and abundance"
+        ]
+      },
+      {
+        "organization": "BirdLife International",
+        "title": "Lincoln’s Sparrow conservation assessment",
+        "url": "https://datazone.birdlife.org/species/factsheet/lincolns-sparrow-melospiza-lincolnii",
+        "supports": [
+          "Global conservation assessment"
         ]
       }
     ]
@@ -2631,6 +2864,72 @@
           "Missouri occurrence",
           "Missouri season and abundance"
         ]
+      },
+      {
+        "organization": "Missouri Bird Records Committee",
+        "title": "Missouri annotated bird checklist",
+        "url": "https://mobirds.org/Birds/MOChecklist.aspx",
+        "supports": [
+          "Missouri occurrence",
+          "Missouri season and abundance"
+        ]
+      },
+      {
+        "organization": "Missouri Department of Conservation",
+        "title": "Missouri's Raptors",
+        "url": "https://mdc.mo.gov/magazines/conservationist/2009-01/missouris-raptors",
+        "supports": [
+          "Missouri occurrence",
+          "Identification",
+          "Habitat"
+        ]
+      },
+      {
+        "organization": "Cornell Lab of Ornithology",
+        "title": "Ferruginous Hawk identification",
+        "url": "https://www.allaboutbirds.org/guide/Ferruginous_Hawk/id",
+        "supports": [
+          "Identification"
+        ]
+      },
+      {
+        "organization": "Cornell Lab of Ornithology",
+        "title": "Ferruginous Hawk life history",
+        "url": "https://www.allaboutbirds.org/guide/Ferruginous_Hawk/lifehistory",
+        "supports": [
+          "Habitat",
+          "Diet",
+          "Behavior",
+          "Nesting and development"
+        ]
+      },
+      {
+        "organization": "Cornell Lab of Ornithology",
+        "title": "Ferruginous Hawk sounds",
+        "url": "https://www.allaboutbirds.org/guide/ferruginous_hawk/sounds",
+        "supports": [
+          "Voice and vocalizations"
+        ]
+      },
+      {
+        "organization": "BirdLife International",
+        "title": "Ferruginous Hawk conservation assessment",
+        "url": "https://datazone.birdlife.org/species/factsheet/ferruginous-hawk-buteo-regalis",
+        "supports": [
+          "Global conservation assessment"
+        ]
+      },
+      {
+        "organization": "National Audubon Society",
+        "title": "Ferruginous Hawk field guide",
+        "url": "https://www.audubon.org/field-guide/bird/ferruginous-hawk",
+        "supports": [
+          "Identification",
+          "Habitat",
+          "Behavior",
+          "Diet",
+          "Nesting and development"
+        ]
       }
     ]
   },
@@ -2668,6 +2967,63 @@
         "supports": [
           "Missouri occurrence",
           "Missouri season and abundance"
+        ]
+      },
+      {
+        "organization": "Missouri Bird Records Committee",
+        "title": "Missouri annotated bird checklist",
+        "url": "https://mobirds.org/Birds/MOChecklist.aspx",
+        "supports": [
+          "Missouri occurrence",
+          "Missouri season and abundance"
+        ]
+      },
+      {
+        "organization": "Missouri Department of Conservation",
+        "title": "Northern Goshawk species reference",
+        "url": "https://mdc.mo.gov/sites/default/files/2025-06/Missouris%20Raptors%202025_508.pdf",
+        "supports": [
+          "Species ecology and conservation context"
+        ]
+      },
+      {
+        "organization": "Cornell Lab of Ornithology",
+        "title": "Northern Goshawk species account",
+        "url": "https://www.allaboutbirds.org/guide/American_Goshawk/overview",
+        "supports": [
+          "Identification",
+          "Ecology and behavior"
+        ]
+      },
+      {
+        "organization": "Cornell Lab of Ornithology",
+        "title": "Northern Goshawk identification",
+        "url": "https://www.allaboutbirds.org/guide/American_Goshawk/id",
+        "supports": [
+          "Identification"
+        ]
+      },
+      {
+        "organization": "Cornell Lab of Ornithology",
+        "title": "Northern Goshawk life history",
+        "url": "https://www.allaboutbirds.org/guide/American_Goshawk/lifehistory",
+        "supports": [
+          "Habitat",
+          "Diet",
+          "Behavior",
+          "Nesting and development"
+        ]
+      },
+      {
+        "organization": "National Audubon Society",
+        "title": "Northern Goshawk field guide",
+        "url": "https://www.audubon.org/field-guide/bird/american-goshawk",
+        "supports": [
+          "Identification",
+          "Habitat",
+          "Behavior",
+          "Diet",
+          "Nesting and development"
         ]
       }
     ]
@@ -2718,6 +3074,66 @@
         "supports": [
           "Missouri occurrence",
           "Missouri season and abundance"
+        ]
+      },
+      {
+        "organization": "Missouri Bird Records Committee",
+        "title": "Missouri annotated bird checklist",
+        "url": "https://mobirds.org/Birds/MOChecklist.aspx",
+        "supports": [
+          "Missouri occurrence",
+          "Missouri season and abundance"
+        ]
+      },
+      {
+        "organization": "Missouri Department of Conservation",
+        "title": "Burrowing Owl species reference",
+        "url": "https://mdc.mo.gov/magazines/xplor/2022-11/show-me-ufos",
+        "supports": [
+          "Species ecology and conservation context"
+        ]
+      },
+      {
+        "organization": "Missouri Department of Conservation",
+        "title": "2026 Missouri conservation concern checklist",
+        "url": "https://mdc.mo.gov/sites/default/files/mo_nature/downloads/2019_SOCC.pdf",
+        "supports": [
+          "Missouri conservation ranking"
+        ]
+      },
+      {
+        "organization": "Cornell Lab of Ornithology",
+        "title": "Burrowing Owl identification",
+        "url": "https://www.allaboutbirds.org/guide/Burrowing_Owl/id",
+        "supports": [
+          "Identification"
+        ]
+      },
+      {
+        "organization": "Cornell Lab of Ornithology",
+        "title": "Burrowing Owl life history",
+        "url": "https://www.allaboutbirds.org/guide/Burrowing_Owl/lifehistory",
+        "supports": [
+          "Habitat",
+          "Diet",
+          "Behavior",
+          "Nesting and development"
+        ]
+      },
+      {
+        "organization": "Cornell Lab of Ornithology",
+        "title": "Burrowing Owl sounds",
+        "url": "https://www.allaboutbirds.org/guide/Burrowing_Owl/sounds",
+        "supports": [
+          "Voice and vocalizations"
+        ]
+      },
+      {
+        "organization": "BirdLife International",
+        "title": "Burrowing Owl conservation assessment",
+        "url": "https://datazone.birdlife.org/species/factsheet/burrowing-owl-athene-cunicularia",
+        "supports": [
+          "Global conservation assessment"
         ]
       }
     ]
@@ -4307,6 +4723,72 @@
           "Missouri occurrence",
           "Missouri season and abundance"
         ]
+      },
+      {
+        "organization": "Missouri Department of Conservation",
+        "title": "Cattle Egret field guide",
+        "url": "https://mdc.mo.gov/discover-nature/field-guide/western-cattle-egret",
+        "supports": [
+          "Identification",
+          "Habitat",
+          "Behavior",
+          "Diet",
+          "Nesting and development",
+          "Missouri occurrence"
+        ]
+      },
+      {
+        "organization": "Cornell Lab of Ornithology",
+        "title": "Cattle Egret life history",
+        "url": "https://www.allaboutbirds.org/guide/Western_Cattle_Egret/lifehistory",
+        "supports": [
+          "Habitat",
+          "Diet",
+          "Behavior",
+          "Nesting and development"
+        ]
+      },
+      {
+        "organization": "Cornell Lab of Ornithology",
+        "title": "Cattle Egret species account",
+        "url": "https://www.allaboutbirds.org/guide/Cattle_Egret",
+        "supports": [
+          "Identification",
+          "Ecology and behavior"
+        ]
+      },
+      {
+        "organization": "Cornell Lab of Ornithology",
+        "title": "Cattle Egret sounds",
+        "url": "https://www.allaboutbirds.org/guide/Cattle_Egret/sounds",
+        "supports": [
+          "Voice and vocalizations"
+        ]
+      },
+      {
+        "organization": "Missouri Bird Records Committee",
+        "title": "Missouri annotated bird checklist",
+        "url": "https://mobirds.org/Birds/MOChecklist.aspx",
+        "supports": [
+          "Missouri occurrence",
+          "Missouri season and abundance"
+        ]
+      },
+      {
+        "organization": "American Ornithological Society",
+        "title": "Taxonomic checklist update",
+        "url": "https://americanornithology.org/wp-content/uploads/2026/02/2026-A.pdf",
+        "supports": [
+          "Taxonomy"
+        ]
+      },
+      {
+        "organization": "BirdLife International",
+        "title": "Cattle Egret conservation assessment",
+        "url": "https://datazone.birdlife.org/species/factsheet/cattle-egret-bubulcus-ibis",
+        "supports": [
+          "Global conservation assessment"
+        ]
       }
     ]
   },
@@ -4344,6 +4826,51 @@
           "Nesting and development",
           "Diet",
           "Missouri occurrence"
+        ]
+      },
+      {
+        "organization": "Missouri Bird Records Committee",
+        "title": "Missouri annotated bird checklist",
+        "url": "https://mobirds.org/Birds/MOChecklist.aspx",
+        "supports": [
+          "Missouri occurrence",
+          "Missouri season and abundance"
+        ]
+      },
+      {
+        "organization": "Cornell Lab of Ornithology",
+        "title": "European Starling identification",
+        "url": "https://www.allaboutbirds.org/guide/European_Starling/id",
+        "supports": [
+          "Identification"
+        ]
+      },
+      {
+        "organization": "Cornell Lab of Ornithology",
+        "title": "European Starling life history",
+        "url": "https://www.allaboutbirds.org/guide/European_Starling/lifehistory",
+        "supports": [
+          "Habitat",
+          "Diet",
+          "Behavior",
+          "Nesting and development"
+        ]
+      },
+      {
+        "organization": "Cornell Lab of Ornithology",
+        "title": "European Starling species account",
+        "url": "https://www.allaboutbirds.org/guide/european_starling",
+        "supports": [
+          "Identification",
+          "Ecology and behavior"
+        ]
+      },
+      {
+        "organization": "BirdLife International",
+        "title": "European Starling conservation assessment",
+        "url": "https://datazone.birdlife.org/flyway/factsheet/black-sea-mediterranean",
+        "supports": [
+          "Global conservation assessment"
         ]
       }
     ]
@@ -4697,6 +5224,63 @@
           "Diet",
           "Missouri occurrence"
         ]
+      },
+      {
+        "organization": "Cornell Lab of Ornithology",
+        "title": "Herring Gull identification",
+        "url": "https://www.allaboutbirds.org/guide/Herring_Gull/id",
+        "supports": [
+          "Identification"
+        ]
+      },
+      {
+        "organization": "Cornell Lab of Ornithology",
+        "title": "Herring Gull life history",
+        "url": "https://www.allaboutbirds.org/guide/American_Herring_Gull/lifehistory",
+        "supports": [
+          "Habitat",
+          "Diet",
+          "Behavior",
+          "Nesting and development"
+        ]
+      },
+      {
+        "organization": "Cornell Lab of Ornithology",
+        "title": "Herring Gull sounds",
+        "url": "https://www.allaboutbirds.org/guide/American_Herring_Gull/sounds",
+        "supports": [
+          "Voice and vocalizations"
+        ]
+      },
+      {
+        "organization": "Cornell Lab of Ornithology",
+        "title": "Herring Gull species account",
+        "url": "https://www.allaboutbirds.org/guide/American_Herring_Gull",
+        "supports": [
+          "Identification",
+          "Ecology and behavior"
+        ]
+      },
+      {
+        "organization": "Missouri Bird Records Committee",
+        "title": "Missouri annotated bird checklist",
+        "url": "https://mobirds.org/Birds/MOChecklist.aspx",
+        "supports": [
+          "Missouri occurrence",
+          "Missouri season and abundance"
+        ]
+      },
+      {
+        "organization": "National Audubon Society",
+        "title": "Herring Gull field guide",
+        "url": "https://www.audubon.org/field-guide/bird/american-herring-gull",
+        "supports": [
+          "Identification",
+          "Habitat",
+          "Behavior",
+          "Diet",
+          "Nesting and development"
+        ]
       }
     ]
   },
@@ -4960,6 +5544,58 @@
           "Missouri occurrence",
           "Missouri season and abundance"
         ]
+      },
+      {
+        "organization": "Cornell Lab of Ornithology",
+        "title": "White Ibis identification",
+        "url": "https://www.allaboutbirds.org/guide/White_Ibis/id/",
+        "supports": [
+          "Identification"
+        ]
+      },
+      {
+        "organization": "Cornell Lab of Ornithology",
+        "title": "White Ibis life history",
+        "url": "https://www.allaboutbirds.org/guide/White_Ibis/lifehistory",
+        "supports": [
+          "Habitat",
+          "Diet",
+          "Behavior",
+          "Nesting and development"
+        ]
+      },
+      {
+        "organization": "Cornell Lab of Ornithology",
+        "title": "White Ibis sounds",
+        "url": "https://www.allaboutbirds.org/guide/White_Ibis/sounds",
+        "supports": [
+          "Voice and vocalizations"
+        ]
+      },
+      {
+        "organization": "Missouri Department of Conservation",
+        "title": "White Ibis species reference",
+        "url": "https://mdc.mo.gov/discover-nature/activities/birdwatching/missouri-birding-trail/bushwhacker-lake-conservation-area",
+        "supports": [
+          "Species ecology and conservation context"
+        ]
+      },
+      {
+        "organization": "Missouri Bird Records Committee",
+        "title": "Missouri annotated bird checklist",
+        "url": "https://mobirds.org/Birds/MOChecklist.aspx",
+        "supports": [
+          "Missouri occurrence",
+          "Missouri season and abundance"
+        ]
+      },
+      {
+        "organization": "BirdLife International",
+        "title": "White Ibis conservation assessment",
+        "url": "https://datazone.birdlife.org/species/factsheet/white-ibis-eudocimus-albus",
+        "supports": [
+          "Global conservation assessment"
+        ]
       }
     ]
   },
@@ -4972,6 +5608,58 @@
         "supports": [
           "Missouri occurrence",
           "Missouri season and abundance"
+        ]
+      },
+      {
+        "organization": "Cornell Lab of Ornithology",
+        "title": "Glossy Ibis identification",
+        "url": "https://www.allaboutbirds.org/guide/Glossy_Ibis/id",
+        "supports": [
+          "Identification"
+        ]
+      },
+      {
+        "organization": "Cornell Lab of Ornithology",
+        "title": "Glossy Ibis life history",
+        "url": "https://www.allaboutbirds.org/guide/Glossy_Ibis/lifehistory",
+        "supports": [
+          "Habitat",
+          "Diet",
+          "Behavior",
+          "Nesting and development"
+        ]
+      },
+      {
+        "organization": "Cornell Lab of Ornithology",
+        "title": "Glossy Ibis sounds",
+        "url": "https://www.allaboutbirds.org/guide/Glossy_Ibis/sounds",
+        "supports": [
+          "Voice and vocalizations"
+        ]
+      },
+      {
+        "organization": "Missouri Bird Records Committee",
+        "title": "Missouri annotated bird checklist",
+        "url": "https://mobirds.org/Birds/MOChecklist.aspx",
+        "supports": [
+          "Missouri occurrence",
+          "Missouri season and abundance"
+        ]
+      },
+      {
+        "organization": "BirdLife International",
+        "title": "Glossy Ibis conservation assessment",
+        "url": "https://datazone.birdlife.org/species/factsheet/glossy-ibis-plegadis-falcinellus",
+        "supports": [
+          "Global conservation assessment"
+        ]
+      },
+      {
+        "organization": "BirdLife International",
+        "title": "Glossy Ibis conservation assessment",
+        "url": "https://datazone.birdlife.org/site/factsheet/143-gizilagach",
+        "supports": [
+          "Global conservation assessment"
         ]
       }
     ]
@@ -5011,6 +5699,71 @@
           "Missouri occurrence",
           "Missouri season and abundance"
         ]
+      },
+      {
+        "organization": "Cornell Lab of Ornithology",
+        "title": "Brown Pelican identification",
+        "url": "https://www.allaboutbirds.org/guide/Brown_Pelican/id/",
+        "supports": [
+          "Identification"
+        ]
+      },
+      {
+        "organization": "Cornell Lab of Ornithology",
+        "title": "Brown Pelican life history",
+        "url": "https://www.allaboutbirds.org/guide/Brown_Pelican/lifehistory",
+        "supports": [
+          "Habitat",
+          "Diet",
+          "Behavior",
+          "Nesting and development"
+        ]
+      },
+      {
+        "organization": "Cornell Lab of Ornithology",
+        "title": "Brown Pelican sounds",
+        "url": "https://www.allaboutbirds.org/guide/Brown_Pelican/sounds",
+        "supports": [
+          "Voice and vocalizations"
+        ]
+      },
+      {
+        "organization": "Missouri Department of Conservation",
+        "title": "Brown Pelican field guide",
+        "url": "https://mdc.mo.gov/discover-nature/field-guide/american-white-pelican",
+        "supports": [
+          "Identification",
+          "Habitat",
+          "Behavior",
+          "Diet",
+          "Nesting and development",
+          "Missouri occurrence"
+        ]
+      },
+      {
+        "organization": "Missouri Bird Records Committee",
+        "title": "Missouri annotated bird checklist",
+        "url": "https://mobirds.org/Birds/MOChecklist.aspx",
+        "supports": [
+          "Missouri occurrence",
+          "Missouri season and abundance"
+        ]
+      },
+      {
+        "organization": "BirdLife International",
+        "title": "Brown Pelican conservation assessment",
+        "url": "https://datazone.birdlife.org/species/factsheet/brown-pelican-pelecanus-occidentalis",
+        "supports": [
+          "Global conservation assessment"
+        ]
+      },
+      {
+        "organization": "BirdLife International",
+        "title": "Brown Pelican conservation assessment",
+        "url": "https://datazone.birdlife.org/site/factsheet/30171-cape-romain-national-wildlife-refuge",
+        "supports": [
+          "Global conservation assessment"
+        ]
       }
     ]
   },
@@ -5024,6 +5777,72 @@
           "Missouri occurrence",
           "Missouri season and abundance"
         ]
+      },
+      {
+        "organization": "Cornell Lab of Ornithology",
+        "title": "Neotropic Cormorant identification",
+        "url": "https://www.allaboutbirds.org/guide/Neotropic_Cormorant/id/",
+        "supports": [
+          "Identification"
+        ]
+      },
+      {
+        "organization": "Cornell Lab of Ornithology",
+        "title": "Neotropic Cormorant life history",
+        "url": "https://www.allaboutbirds.org/guide/Neotropic_Cormorant/lifehistory",
+        "supports": [
+          "Habitat",
+          "Diet",
+          "Behavior",
+          "Nesting and development"
+        ]
+      },
+      {
+        "organization": "Cornell Lab of Ornithology",
+        "title": "Neotropic Cormorant species account",
+        "url": "https://www.allaboutbirds.org/guide/neotropic_cormorant",
+        "supports": [
+          "Identification",
+          "Ecology and behavior"
+        ]
+      },
+      {
+        "organization": "Missouri Department of Conservation",
+        "title": "Neotropic Cormorant field guide",
+        "url": "https://mdc.mo.gov/discover-nature/field-guide/double-crested-cormorant",
+        "supports": [
+          "Identification",
+          "Habitat",
+          "Behavior",
+          "Diet",
+          "Nesting and development",
+          "Missouri occurrence"
+        ]
+      },
+      {
+        "organization": "Missouri Bird Records Committee",
+        "title": "Missouri annotated bird checklist",
+        "url": "https://mobirds.org/Birds/MOChecklist.aspx",
+        "supports": [
+          "Missouri occurrence",
+          "Missouri season and abundance"
+        ]
+      },
+      {
+        "organization": "BirdLife International",
+        "title": "Neotropic Cormorant conservation assessment",
+        "url": "https://datazone.birdlife.org/species/factsheet/neotropic-cormorant-nannopterum-brasilianum",
+        "supports": [
+          "Global conservation assessment"
+        ]
+      },
+      {
+        "organization": "BirdLife International",
+        "title": "Neotropic Cormorant conservation assessment",
+        "url": "https://datazone.birdlife.org/site/factsheet/10146-ensenada-de-pabellones",
+        "supports": [
+          "Global conservation assessment"
+        ]
       }
     ]
   },
@@ -5036,6 +5855,70 @@
         "supports": [
           "Missouri occurrence",
           "Missouri season and abundance"
+        ]
+      },
+      {
+        "organization": "Cornell Lab of Ornithology",
+        "title": "Anhinga identification",
+        "url": "https://www.allaboutbirds.org/guide/Anhinga/id/",
+        "supports": [
+          "Identification"
+        ]
+      },
+      {
+        "organization": "Cornell Lab of Ornithology",
+        "title": "Anhinga life history",
+        "url": "https://www.allaboutbirds.org/guide/Anhinga/lifehistory",
+        "supports": [
+          "Habitat",
+          "Diet",
+          "Behavior",
+          "Nesting and development"
+        ]
+      },
+      {
+        "organization": "Cornell Lab of Ornithology",
+        "title": "Anhinga sounds",
+        "url": "https://www.allaboutbirds.org/guide/Anhinga/sounds",
+        "supports": [
+          "Voice and vocalizations"
+        ]
+      },
+      {
+        "organization": "Missouri Bird Records Committee",
+        "title": "Missouri annotated bird checklist",
+        "url": "https://mobirds.org/Birds/MOChecklist.aspx",
+        "supports": [
+          "Missouri occurrence",
+          "Missouri season and abundance"
+        ]
+      },
+      {
+        "organization": "Missouri Department of Conservation",
+        "title": "2026 Missouri conservation concern checklist",
+        "url": "https://mdc.mo.gov/sites/default/files/2025-12/2026%20SOCC%20Checklist.pdf",
+        "supports": [
+          "Missouri conservation ranking"
+        ]
+      },
+      {
+        "organization": "BirdLife International",
+        "title": "Anhinga conservation assessment",
+        "url": "https://datazone.birdlife.org/species/factsheet/anhinga-anhinga-anhinga",
+        "supports": [
+          "Global conservation assessment"
+        ]
+      },
+      {
+        "organization": "National Audubon Society",
+        "title": "Anhinga field guide",
+        "url": "https://www.audubon.org/field-guide/bird/anhinga",
+        "supports": [
+          "Identification",
+          "Habitat",
+          "Behavior",
+          "Diet",
+          "Nesting and development"
         ]
       }
     ]
@@ -5636,6 +6519,55 @@
           "Diet",
           "Missouri occurrence"
         ]
+      },
+      {
+        "organization": "Missouri Bird Records Committee",
+        "title": "Missouri annotated bird checklist",
+        "url": "https://mobirds.org/Birds/MOChecklist.aspx",
+        "supports": [
+          "Missouri occurrence",
+          "Missouri season and abundance"
+        ]
+      },
+      {
+        "organization": "Missouri Department of Conservation",
+        "title": "House Sparrow field guide",
+        "url": "https://mdc.mo.gov/discover-nature/field-guide/eurasian-tree-sparrow",
+        "supports": [
+          "Identification",
+          "Habitat",
+          "Behavior",
+          "Diet",
+          "Nesting and development",
+          "Missouri occurrence"
+        ]
+      },
+      {
+        "organization": "Cornell Lab of Ornithology",
+        "title": "House Sparrow identification",
+        "url": "https://www.allaboutbirds.org/guide/House_Sparrow/id",
+        "supports": [
+          "Identification"
+        ]
+      },
+      {
+        "organization": "Cornell Lab of Ornithology",
+        "title": "House Sparrow life history",
+        "url": "https://www.allaboutbirds.org/guide/house_sparrow/lifehistory",
+        "supports": [
+          "Habitat",
+          "Diet",
+          "Behavior",
+          "Nesting and development"
+        ]
+      },
+      {
+        "organization": "BirdLife International",
+        "title": "House Sparrow conservation assessment",
+        "url": "https://datazone.birdlife.org/country/factsheet/france",
+        "supports": [
+          "Global conservation assessment"
+        ]
       }
     ]
   },
@@ -5648,6 +6580,64 @@
         "supports": [
           "Missouri occurrence",
           "Missouri season and abundance"
+        ]
+      },
+      {
+        "organization": "Missouri Bird Records Committee",
+        "title": "Missouri annotated bird checklist",
+        "url": "https://mobirds.org/Birds/MOChecklist.aspx",
+        "supports": [
+          "Missouri occurrence",
+          "Missouri season and abundance"
+        ]
+      },
+      {
+        "organization": "Missouri Department of Conservation",
+        "title": "Rock Pigeon field guide",
+        "url": "https://mdc.mo.gov/discover-nature/field-guide/rock-pigeon-rock-dove",
+        "supports": [
+          "Identification",
+          "Habitat",
+          "Behavior",
+          "Diet",
+          "Nesting and development",
+          "Missouri occurrence"
+        ]
+      },
+      {
+        "organization": "Cornell Lab of Ornithology",
+        "title": "Rock Pigeon species account",
+        "url": "https://www.allaboutbirds.org/guide/Rock_Pigeon",
+        "supports": [
+          "Identification",
+          "Ecology and behavior"
+        ]
+      },
+      {
+        "organization": "Cornell Lab of Ornithology",
+        "title": "Rock Pigeon life history",
+        "url": "https://www.allaboutbirds.org/guide/Rock_Pigeon/lifehistory",
+        "supports": [
+          "Habitat",
+          "Diet",
+          "Behavior",
+          "Nesting and development"
+        ]
+      },
+      {
+        "organization": "Cornell Lab of Ornithology",
+        "title": "Rock Pigeon sounds",
+        "url": "https://www.allaboutbirds.org/guide/Rock_Pigeon/sounds",
+        "supports": [
+          "Voice and vocalizations"
+        ]
+      },
+      {
+        "organization": "BirdLife International",
+        "title": "Rock Pigeon conservation assessment",
+        "url": "https://datazone.birdlife.org/country/factsheet/Ethiopia",
+        "supports": [
+          "Global conservation assessment"
         ]
       }
     ]
