@@ -173,3 +173,178 @@
  .raptors-page .raptors-owl-portrait {container-type:inline-size;}
  .raptors-page .raptors-owl-portrait figcaption {bottom:max(0px,calc((100% - 3.2rem - 111.111cqw) / 2));}
 }
+
+/* Section 03 — Built to Hunt. Open parchment editorial spread, scoped to Raptors. */
+.raptors-page .raptors-adaptations {
+ --raptors-woodland:#4e5149;
+ --raptors-gold:#a08b61;
+ background:var(--ph-stone);color:var(--ph-ink);color-scheme:light;
+ padding:clamp(3rem,5.5vw,5.25rem) var(--ph-gutter) clamp(3rem,5.2vw,5rem);
+}
+.raptors-page .raptors-adaptations-inner {max-width:83rem;margin-inline:auto;min-width:0;}
+.raptors-page .raptors-adaptations-heading {max-width:56rem;margin:0 auto clamp(1.8rem,3vw,3rem);text-align:center;}
+.raptors-page .raptors-adaptations-kicker {
+ display:flex;align-items:center;justify-content:center;gap:clamp(.65rem,2vw,1.5rem);
+ color:var(--raptors-woodland);font:600 .73rem/1.5 var(--ph-sans);letter-spacing:.15em;text-transform:uppercase;margin:0 0 .85rem;
+}
+.raptors-page .raptors-adaptations-kicker::before,.raptors-page .raptors-adaptations-kicker::after {content:"";flex:1;max-width:9rem;border-top:1px solid var(--raptors-gold);}
+.raptors-page .raptors-adaptations-heading h2 {color:var(--ph-ink);font:400 clamp(2.6rem,5.9vw,5.25rem)/1.02 var(--ph-serif);letter-spacing:-.035em;margin:0;}
+.raptors-page .raptors-adaptations-subtitle {font:italic 400 clamp(1.22rem,2.25vw,2rem)/1.25 var(--ph-serif);color:var(--raptors-woodland);margin:.85rem 0 0;}
+.raptors-page .raptors-adaptations-spread {
+ display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr) minmax(0,1fr);
+ grid-template-areas:"talons hawk bills" "wings hawk feathers";
+ align-items:start;gap:clamp(1.7rem,3vw,2.85rem) clamp(1rem,2.45vw,2.25rem);
+}
+.raptors-page .raptors-adaptations-hawk {grid-area:hawk;align-self:center;margin:0;min-width:0;}
+.raptors-page .raptors-adaptations-hawk img {display:block;width:100%;height:auto;object-fit:contain;max-height:45rem;}
+.raptors-page .raptors-adaptation-study {min-width:0;}
+.raptors-page .raptors-study-talons {grid-area:talons;}
+.raptors-page .raptors-study-bills {grid-area:bills;}
+.raptors-page .raptors-study-wings {grid-area:wings;}
+.raptors-page .raptors-study-feathers {grid-area:feathers;}
+.raptors-page .raptors-adaptation-art {margin:0;min-width:0;}
+.raptors-page .raptors-adaptation-art img {display:block;width:100%;height:auto;object-fit:contain;}
+.raptors-page .raptors-adaptation-art figcaption,.raptors-page .raptors-adaptations-hawk figcaption {
+ text-align:center;color:var(--raptors-woodland);font:400 .83rem/1.5 var(--ph-sans);margin:.5rem 0 0;
+}
+.raptors-page .raptors-adaptation-copy {padding-top:1rem;}
+.raptors-page .raptors-adaptation-copy h3 {
+ font:400 clamp(1.4rem,2.12vw,1.93rem)/1.17 var(--ph-serif);color:var(--raptors-woodland);letter-spacing:-.015em;margin:0 0 .65rem;
+}
+.raptors-page .raptors-adaptation-copy h3::after {content:"";display:block;width:3rem;border-bottom:1px solid var(--raptors-gold);margin-top:.55rem;}
+.raptors-page .raptors-adaptation-copy p {font:400 clamp(.97rem,1.13vw,1.06rem)/1.68 var(--ph-sans);color:var(--ph-ink);margin:0;}
+/* Feather only peripheral artwork. Full, uncropped center image and independent studies;
+   unsupported browsers retain the original parchment artwork without a mask. */
+@supports ((mask-composite:intersect) or (-webkit-mask-composite:source-in)) {
+ .raptors-page .raptors-adaptation-art img,.raptors-page .raptors-adaptations-hawk img {
+  --raptor-fade-x:linear-gradient(90deg,transparent,#000 4%,#000 96%,transparent);
+  --raptor-fade-y:linear-gradient(180deg,transparent,#000 4%,#000 96%,transparent);
+  -webkit-mask-image:var(--raptor-fade-x),var(--raptor-fade-y);
+  -webkit-mask-composite:source-in;
+  mask-image:var(--raptor-fade-x),var(--raptor-fade-y);
+  mask-composite:intersect;
+ }
+ .raptors-page .raptors-adaptations-hawk img {
+  --raptor-fade-x:linear-gradient(90deg,transparent,#000 5%,#000 95%,transparent);
+  --raptor-fade-y:linear-gradient(180deg,transparent,#000 4%,#000 94%,transparent);
+ }
+}
+.raptors-page .raptors-adaptations-note {margin:clamp(2.15rem,4vw,3.4rem) auto 0;max-width:82ch;text-align:center;font:italic 400 .83rem/1.6 var(--ph-sans);color:var(--raptors-woodland);}
+.raptors-page .raptors-adaptations-references {max-width:69ch;margin:1.15rem auto 0;color:var(--ph-dark-muted);font:400 .86rem/1.65 var(--ph-sans);}
+.raptors-page .raptors-adaptations-references summary {cursor:pointer;min-height:44px;display:list-item;align-content:center;text-decoration:underline;text-underline-offset:.18em;}
+.raptors-page .raptors-adaptations-references summary:focus-visible {outline:2px solid var(--ph-ink);outline-offset:4px;}
+.raptors-page .raptors-adaptations-references ul {padding-left:1.2rem;}
+.raptors-page .raptors-adaptations-references li+li {margin-top:.3rem;}
+.raptors-page .raptors-adaptations-references a {color:var(--ph-ink);}
+@media(min-width:901px) {
+ .raptors-page .raptors-adaptation-art img {max-width:22rem;margin-inline:auto;}
+}
+@media(max-width:900px) {
+ .raptors-page .raptors-adaptations-spread {grid-template-columns:repeat(2,minmax(0,1fr));grid-template-areas:"hawk hawk" "talons bills" "wings feathers";max-width:46rem;margin-inline:auto;gap:2rem clamp(1rem,4vw,2.4rem);}
+ .raptors-page .raptors-adaptations-hawk {max-width:23rem;margin-inline:auto;width:100%;}
+}
+@media(max-width:600px) {
+ .raptors-page .raptors-adaptations-spread {grid-template-columns:minmax(0,1fr);grid-template-areas:"hawk" "talons" "bills" "wings" "feathers";max-width:32rem;gap:2.1rem;}
+ .raptors-page .raptors-adaptations-hawk {max-width:min(100%,18.5rem);}
+ .raptors-page .raptors-adaptation-copy h3 {font-size:1.7rem;}
+ .raptors-page .raptors-adaptation-copy p {font-size:1rem;}
+ .raptors-page .raptors-adaptations-kicker {font-size:.67rem;letter-spacing:.1em;}
+ .raptors-page .raptors-adaptations-note {text-align:left;}
+}
+
+/* Section 04 — The Art of the Hunt. One panorama and typography-led editorial topics. */
+.raptors-page .raptors-hunt {
+ --raptors-woodland:#4e5149;
+ --raptors-gold:#a08b61;
+ background:var(--ph-stone);color:var(--ph-ink);color-scheme:light;
+ padding:clamp(2.75rem,4.8vw,4.5rem) 0 clamp(3rem,5.2vw,5rem);
+}
+.raptors-page .raptors-hunt-inner {width:100%;max-width:calc(83rem + var(--ph-gutter) * 2);margin-inline:auto;padding-inline:var(--ph-gutter);min-width:0;}
+.raptors-page .raptors-hunt-heading {max-width:56rem;margin:0 auto clamp(1.35rem,2.65vw,2.4rem);text-align:center;}
+.raptors-page .raptors-hunt-kicker {
+ display:flex;align-items:center;justify-content:center;gap:clamp(.65rem,2vw,1.5rem);
+ color:var(--raptors-woodland);font:600 .73rem/1.5 var(--ph-sans);letter-spacing:.15em;text-transform:uppercase;margin:0 0 .85rem;
+}
+.raptors-page .raptors-hunt-kicker::before,.raptors-page .raptors-hunt-kicker::after {content:"";flex:1;max-width:9rem;border-top:1px solid var(--raptors-gold);}
+.raptors-page .raptors-hunt-heading h2 {color:var(--ph-ink);font:400 clamp(2.6rem,5.9vw,5.25rem)/1.02 var(--ph-serif);letter-spacing:-.035em;margin:0;}
+.raptors-page .raptors-hunt-subtitle {font:italic 400 clamp(1.22rem,2.25vw,2rem)/1.25 var(--ph-serif);color:var(--raptors-woodland);margin:.85rem 0 0;}
+.raptors-page .raptors-hunt-ornament {display:flex;justify-content:center;align-items:center;gap:.6rem;margin:1rem auto 0;color:var(--raptors-gold);}
+.raptors-page .raptors-hunt-ornament span {width:2.25rem;border-top:1px solid currentColor;opacity:.65;}
+.raptors-page .raptors-hunt-panorama {width:min(100%,100rem);margin:0 auto;min-width:0;}
+.raptors-page .raptors-hunt-photo-placeholder {
+ display:flex;flex-direction:column;align-items:center;justify-content:center;gap:.4rem;text-align:center;
+ background:#a08b6112;color:var(--raptors-woodland);aspect-ratio:4.45/1;min-height:10rem;
+ padding:1.3rem var(--ph-gutter);border-block:1px solid #a08b6140;
+}
+.raptors-page .raptors-hunt-photo-placeholder p {font:400 clamp(1.2rem,2.2vw,1.65rem)/1.3 var(--ph-serif);margin:0;}
+.raptors-page .raptors-hunt-photo-placeholder small {font:italic 400 .85rem/1.5 var(--ph-sans);max-width:40ch;}
+.raptors-page .raptors-hunt-panorama img {display:block;width:100%;height:auto;aspect-ratio:4.45/1;object-fit:cover;object-position:center;}
+.raptors-page .raptors-hunt-panorama figcaption {margin:.65rem auto 0;padding-inline:var(--ph-gutter);font:italic 400 .78rem/1.55 var(--ph-sans);color:var(--ph-dark-muted);text-align:center;}
+.raptors-page .raptors-hunt-panorama figcaption a {color:inherit;text-underline-offset:.18em;}
+.raptors-page .raptors-hunt-topics {max-width:68rem;margin:clamp(1.8rem,3.2vw,2.75rem) auto 0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));}
+.raptors-page .raptors-hunt-topics article {min-width:0;padding:0 clamp(1rem,3.35vw,3rem) clamp(1.4rem,2.4vw,2rem);}
+.raptors-page .raptors-hunt-topics article:nth-child(odd) {padding-left:0;}
+.raptors-page .raptors-hunt-topics article:nth-child(even) {padding-right:0;border-left:1px solid #a08b6159;}
+.raptors-page .raptors-hunt-topics article:nth-child(n+3) {border-top:1px solid #a08b6159;padding-top:clamp(1.4rem,2.4vw,2rem);padding-bottom:0;}
+.raptors-page .raptors-hunt-topics h3 {font:400 clamp(1.4rem,2.12vw,1.93rem)/1.17 var(--ph-serif);color:var(--raptors-woodland);letter-spacing:-.015em;margin:0 0 .65rem;}
+.raptors-page .raptors-hunt-topics p {font:400 clamp(.97rem,1.13vw,1.06rem)/1.7 var(--ph-sans);color:var(--ph-ink);max-width:56ch;margin:0;}
+.raptors-page .raptors-hunt-references {max-width:69ch;margin:clamp(1.5rem,3vw,2.5rem) auto 0;color:var(--ph-dark-muted);font:400 .86rem/1.65 var(--ph-sans);}
+.raptors-page .raptors-hunt-references summary {cursor:pointer;min-height:44px;display:list-item;align-content:center;text-decoration:underline;text-underline-offset:.18em;}
+.raptors-page .raptors-hunt-references summary:focus-visible {outline:2px solid var(--ph-ink);outline-offset:4px;}
+.raptors-page .raptors-hunt-references ul {padding-left:1.2rem;}
+.raptors-page .raptors-hunt-references li+li {margin-top:.3rem;}
+.raptors-page .raptors-hunt-references a {color:var(--ph-ink);}
+@media(max-width:600px){
+ .raptors-page .raptors-hunt-kicker {font-size:.67rem;letter-spacing:.1em;}
+ .raptors-page .raptors-hunt-photo-placeholder,.raptors-page .raptors-hunt-panorama img {aspect-ratio:16/9;}
+ .raptors-page .raptors-hunt-topics {grid-template-columns:minmax(0,1fr);margin-top:1.8rem;}
+ .raptors-page .raptors-hunt-topics article:nth-child(n) {padding:1.2rem 0;border:0;}
+ .raptors-page .raptors-hunt-topics article:first-child {padding-top:0;}
+ .raptors-page .raptors-hunt-topics article+article:nth-child(n) {border-top:1px solid #a08b6159;}
+ .raptors-page .raptors-hunt-topics article:last-child {padding-bottom:0;}
+ .raptors-page .raptors-hunt-topics h3 {font-size:1.7rem;}
+ .raptors-page .raptors-hunt-topics p {font-size:1rem;}
+}
+
+/* Closer Look — integrate the existing sensory anatomy plates into the dark editorial spread. */
+.raptors-page .raptors-sensory-anatomy {
+ background:transparent;color:var(--ph-ivory);color-scheme:dark;
+ border:0;border-block:1px solid #ded2b14d;outline:0;
+ padding:clamp(1.8rem,3vw,2.6rem) 0;
+}
+.raptors-page .raptors-anatomy-heading {color:var(--ph-accent);}
+.raptors-page .raptors-anatomy-heading::before,.raptors-page .raptors-anatomy-heading::after {border-color:var(--ph-accent);opacity:.45;}
+.raptors-page .raptors-anatomy-study+.raptors-anatomy-study {border-left:0;}
+.raptors-page .raptors-anatomy-study h4,.raptors-page .raptors-anatomy-focus {color:var(--ph-ivory);}
+.raptors-page .raptors-anatomy-species,.raptors-page .raptors-anatomy-art figcaption,.raptors-page .raptors-anatomy-review-note {color:var(--ph-muted);}
+.raptors-page .raptors-anatomy-art figcaption a {color:var(--ph-accent);}
+@media(min-width:1001px){
+ .raptors-page .raptors-anatomy-grid {gap:clamp(1.5rem,3.8vw,3.4rem);}
+ .raptors-page .raptors-anatomy-study {padding:0;}
+}
+@media(max-width:1000px){
+ .raptors-page .raptors-anatomy-study+.raptors-anatomy-study {border-top:1px solid #ded2b14d;}
+}
+
+/* Section 04B — contributor photo, preview crop preserves the bird and original watermark. */
+.raptors-page .raptors-hunt-contributor-photo {width:min(100%,68rem);}
+.raptors-page .raptors-hunt-contributor-photo img {aspect-ratio:1.88/1;object-position:left top;}
+@media(max-width:600px) {
+ .raptors-page .raptors-hunt-contributor-photo img {aspect-ratio:1/1;object-position:left top;}
+}
+
+/* Section 04 color refinement — maintain the black-and-cream editorial rhythm. */
+.raptors-page .raptors-hunt {
+ --raptors-woodland:var(--ph-accent);
+ --raptors-gold:var(--ph-accent);
+ background:var(--ph-ink);color:var(--ph-ivory);color-scheme:dark;
+}
+.raptors-page .raptors-hunt-heading h2,.raptors-page .raptors-hunt-topics h3 {color:var(--ph-ivory);}
+.raptors-page .raptors-hunt-topics p,.raptors-page .raptors-hunt-panorama figcaption,.raptors-page .raptors-hunt-references {color:var(--ph-muted);}
+.raptors-page .raptors-hunt-photo-placeholder {background:#ded2b10d;border-color:#ded2b140;}
+.raptors-page .raptors-hunt-topics article:nth-child(even),.raptors-page .raptors-hunt-topics article:nth-child(n+3) {border-color:#ded2b14d;}
+.raptors-page .raptors-hunt-references a {color:var(--ph-ivory);}
+.raptors-page .raptors-hunt-references summary:focus-visible {outline-color:var(--ph-accent);}
+@media(max-width:600px){
+ .raptors-page .raptors-hunt-topics article+article:nth-child(n) {border-color:#ded2b14d;}
+}
